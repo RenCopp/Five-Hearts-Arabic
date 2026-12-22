@@ -1,0 +1,16 @@
+dataset rows: 5800 scripts: 5099 strings: 701
+digit-parity flagged rows: 17 (reviewed idioms: 17 )
+policy counters: {'digit_idiom_reviewed': 17}
+script assets: build 512 plugin 512
+script resource cross-check done
+STRING build entries: 703 with ARABIC: 702 plugin entries: 702
+glossary rows: 34
+canonical term hits: {'يومان': 202, 'مال سوك': 75, 'مين جونغ': 58, 'غران': 21, 'أون بي': 78, 'سيونغ يي': 69, 'أوبا': 91, 'أيدول': 6, 'نهر هان': 7, 'سوق الطماطم': 10}
+TMX TUs: 5798
+LQA rows: 1617 {'minor': 813, 'major': 699, 'critical': 78, 'dismissed': 27}
+plugin.dist fonts: ['NotoSansArabic-Bold.ttf', 'NotoSansArabic-Medium.ttf', 'NotoSansArabic-Regular.ttf', 'NotoSansArabic-SemiBold.ttf']
+
+============================================================
+FAILS: 0
+WARNINGS: 0
+RESULT: PASS

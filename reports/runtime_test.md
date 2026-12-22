@@ -1,0 +1,39 @@
+# Runtime Test Log — Final Arabic Build (PC)
+
+Build under test: **Five Hearts Under One Roof — Arabic v1.0.0 (post-overhaul-review + final subtitle polish)**
+- Plugin DLL SHA-256: `768c4f026bb7fc32ae83e78465da4acd75c4f5488e8f10bf9e7dd87e09a50666`
+- Dataset SHA-256: `8641617ba7026350b3b62fdb464ec31416ac0825f406a60a7e2991a2a21d2fc3`
+- Environment: Windows PC, game at `D:\SteamLibrary\steamapps\common\Five Hearts Under One Roof`, BepInEx 5.4.23.6 (win x64), 2560×1440 fullscreen, launched with `FIVEHEARTS_FORCE_ARABIC=1`.
+- Deployed by `robocopy plugin\dist "<game>\BepInEx\plugins\FiveHeartsArabic" /MIR` (exit code 1 = files copied); deployed DLL and data hashes matched `plugin\dist` (including a sample runtime script `ALBUM_2305.json`).
+
+## 1. BepInEx log (final launch)
+```
+[Info   :Five Hearts Under One Roof - Arabic] Bundled Arabic data loaded: strings_ar.json=38874 chars, runtime script files=512
+[Info   :Five Hearts Under One Roof - Arabic] Harmony patches applied (ResourceManager.LoadResourceJson, TextManager.ParseJsonToDictionary x2, LocalizationSettings.SetLanguage, LocalizedFontAsset.Initialization, FontInitializer.UpdateFont, TMP_Text.set_text).
+[Info   :Five Hearts Under One Roof - Arabic] Registered TextManager.kDICT_LANGUAGE_PAIR_TEXT["Arabic"] = 5119
+[Info   :Five Hearts Under One Roof - Arabic] Added Arabic to LocalizationSettings.m_List (languages=18).
+[Info   :Five Hearts Under One Roof - Arabic] Active language: Arabic [Arabic plugin active]
+[Info   :Five Hearts Under One Roof - Arabic] Font fallbacks wired: Noto Sans Arabic -> 6 fallback font(s); main fonts=5.
+[Info   :Five Hearts Under One Roof - Arabic] Runtime script JSON served: Scripts/Story/OBJECT_100   (previous verification launch)
+[Info   :Five Hearts Under One Roof - Arabic] RTL shaping active (first text length=15, shaped length=15, activeMode=True).
+```
+No exceptions/errors in the log.
+
+## 2. Scenario results
+| # | Step | Observed | Evidence | Status |
+|---|---|---|---|---|
+| U1 | Launch with forced Arabic, wait for startup FMV | Startup FMV plays with Arabic skip button `تخطي` rendered/shaped correctly; game window title is Arabic `خمسة قلوب تحت سقف واحد`; menu reaches main screen | `reports/screenshots/01_launch_fmv_skip_arabic.png` | PASS |
+| U1b | Skip FMV → main menu | Main menu labels Arabic: `القصة`, `الترتيب`, `الألبوم`, `الإعدادات`, `متابعة` (+ `Discord` brand kept Latin) | `reports/screenshots/02_main_menu_arabic.png` | PASS |
+| U2 | Click `الألبوم` (Album) → profile card | Label `نمط الشخصية`; value `الحرفي الواقعي (ISTP)` rendered with correct parentheses/bidi; reviewed job title `موظفة بدوام جزئي في مقهى إنترنت` (feminine fix from strings_01 review) | `reports/screenshots/03_album_profile_mbti.png` | PASS (also confirms user-requested MBTI Arabic meaning) |
+| U4 | Album back → `الإعدادات` → open language dropdown | Settings labels Arabic (`إعدادات اللعبة`, `اللغة`, `الظهور`, `صوت يومان`, `مستوى الصوت`, `مفتاح الاختصار` …); dropdown shows `العربية` selected and autonyms `ENGLISH`, `한국어`, `中文(简体)`, `日本語`, `BAHASA INDONESIA`, `PORTUGUÊS` in their own scripts; Arabic label `العربية` is shaped correctly | `reports/screenshots/04_settings_arabic.png`, `reports/screenshots/05_settings_language_dropdown_arabic.png` | PASS |
+| U5 | Back to main menu → `القصة` | Story screen Arabic: title `القصة`, `افتح الفصل!`, chapter 1 title `مطلوب مستأجر` (reviewed STRING#100 fix), chapter 2–3 lock labels `يمكن الحصول عليه في الفصل 2/3` | `reports/screenshots/06_chapter_select_arabic.png` | PASS |
+| U5b | Select chapter 1 | Chapter map Arabic: `الفصل 1`, `مطلوب مستأجر`, progress bar `التقدم 25% 50% 75% 100%`, `الحالي`; baked English graphic `START CHAPTER` and Korean photo thumbnails remain as in the original assets (known limitation L1) | `reports/screenshots/07_chapter1_map_arabic.png` | PASS (with documented L1) |
+| U3 | Story dialogue subtitles (`OBJECT_100` prologue) | Arabic subtitle `الساعة 11؟؟؟` displayed on the story scene; BepInEx log served `Scripts/Story/OBJECT_100` (Arabic `OBJECT_100` subtitles, previously English — user confirmed “its good now translated” after the duplicate-TextAsset fix) | `reports/screenshots/08_story_object100_subtitle_arabic.png` (captured on the post-fix build; `OBJECT_100` text unchanged by the later polish except `#0` `آه~`) | PASS |
+| U6 | Stutter / expressive spot-check | Automated stutter rule check in `tools/merge_review_fixes.py`: 0 remaining; final subtitle scan: examples `W-When` → `م-متى وصلت إلى هنا؟`, `G-good` → `ح-حظا سعيدا!`, `S-stop` → `ت-توقف عن العبث....`, `O-oppa` → `أ-أوبا...؟`, `H-Hello` → `م-مرحبا!`, `Aaaaah!!!!!!` → `آآآآه!!!!!!` | `work/final_subs_review.txt`, `work/review/merge_report.json` | PASS |
+| U7 | Terminology spot-check | Validator: 0 forbidden variants, canonical forms present; glossary 34 rows; MBTI wording as user requested | `reports/validate_report.txt` (`RESULT: PASS`) | PASS |
+| U8 | Rollback: `tools\rollback.ps1` | First test with folder renamed inside `plugins\*.disabled` showed BepInEx still loads it (script fixed to move to `BepInEx\plugins_disabled\`). Re-test: `BepInEx\plugins` empty, game launches without plugin (English window title `Five Hearts Under One Roof`, no Arabic `تخطي` overlay, log has no FiveHeartsArabic plugin loaded); second run re-enables plugin; original file hashes match baseline | `reports/screenshots/09_rollback_plugin_disabled_fmv.png`, `reports/screenshots/10_rollback_plugin_disabled_menu.png`, `reports/rollback.md` | PASS |
+
+## 3. Notes
+- **Review build vs final polish:** screenshots 01–07 were captured on the complete post-review build (all 10 review chunks + manual fixes merged, `tools/validate.py` PASS). Afterwards, the final subtitle review pass found 15 small residuals (5 remaining `اه` interjections → `آه`, one `على ما يرام` → `حسنا`, boarding-house term consistency, `النجمات الجميلات والموهوبات`, two over-long captions shortened, etc.), which were merged as manual fixes, rebuilt, re-validated (`FAILS: 0`, `RESULT: PASS`) and redeployed. The final deployed build was launched once more: BepInEx log confirms `Bundled Arabic data loaded: strings_ar.json=38874 chars, runtime script files=512`, `Active language: Arabic`, font fallbacks wired, no exceptions; the game was then closed cleanly.
+- The final deployed plugin files match `plugin/dist` (DLL, `data/strings_ar.json`, script JSONs) — ready for the participant's own in-game check.
+- The temporary modal `إنهاء اللعبة؟` (Quit game confirmation) appeared once during navigation due to a test click landing on the quit path; it rendered Arabic correctly (`إنهاء اللعبة`, `هل تريد إنهاء اللعبة؟`, `إلغاء`, `تأكيد`) and is not a defect.

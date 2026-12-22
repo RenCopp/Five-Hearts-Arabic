@@ -1,0 +1,165 @@
+{
+ "locale": "ar",
+ "encoding": "UTF-8 (no BOM), Unicode NFC",
+ "script_entries": 5099,
+ "script_source_nonempty": 5096,
+ "script_arabic_nonempty": 5096,
+ "script_empty_source_rows": 3,
+ "script_missing_filled_from_new_translation": 185,
+ "string_rows": 701,
+ "string_source_nonempty": 701,
+ "string_arabic_nonempty": 701,
+ "string_resource_entries": 703,
+ "string_extra_language_name_5119": "العربية",
+ "script_assets_written": 512,
+ "tashkeel_rows_cleaned_scripts": 631,
+ "name_normalization_rows": 50,
+ "string_fix_rows": 78,
+ "ending_realigned_rows": 37,
+ "lqa_issue_rows": 1617,
+ "lqa_by_severity": {
+  "minor": 813,
+  "major": 699,
+  "critical": 78,
+  "dismissed": 27
+ },
+ "lqa_by_issue_type": {
+  "mt_literal": 209,
+  "mistranslation": 386,
+  "subtitle_length": 3,
+  "omission": 28,
+  "terminology": 52,
+  "tone": 36,
+  "terminology_inconsistency": 62,
+  "gender": 119,
+  "screening_false_positive": 27,
+  "punctuation": 83,
+  "grammar": 230,
+  "untranslated_latin": 30,
+  "orthography": 84,
+  "fluency": 111,
+  "mistranslation_terminology": 2,
+  "punctuation_mechanics": 6,
+  "addition": 4,
+  "choice_clarity": 29,
+  "interjection": 19,
+  "subtitle_shift_realignment": 37,
+  "stutter": 5,
+  "dialect": 4,
+  "terminology_grammar": 2,
+  "stutter_letter_mismatch": 4,
+  "awkward": 2,
+  "spelling": 20,
+  "register": 2,
+  "consistency": 2,
+  "stutter_lost": 7,
+  "clarity": 3,
+  "cjk_leftover": 1,
+  "expressive_loss": 4,
+  "mistranslation_tone": 1,
+  "elongation_loss": 1,
+  "acrostic_consistency": 2
+ },
+ "validation_flag_rows": 17,
+ "validation_flag_types": {
+  "digits_missing": 17
+ },
+ "subtitle_stats": {
+  "rows_with_timing": 4934,
+  "over_2_wrapped_lines": 11,
+  "over_42_per_line": 465,
+  "cps_violation": 2837,
+  "max_chars": 107,
+  "rows_over_84_chars": 9
+ },
+ "subtitle_examples_over_2_lines": [
+  [
+   "ALBUM_2007",
+   2,
+   77,
+   3,
+   3.799999999999997,
+   "لدينا هنا مخالف ثلاث مرات، وهناك مخالف سبع مرات!\n(مال سوك تمازح طاقم الإنتاج)"
+  ],
+  [
+   "ALBUM_2305",
+   8,
+   61,
+   3,
+   1.6999999999999993,
+   "س. ما هي أفضل ميزة لديك برأيك، الجسم أم الوجه؟\nجسدي بالتأكيد."
+  ],
+  [
+   "ALBUM_2401",
+   1,
+   93,
+   4,
+   2.5,
+   "أون بي، دعينا نتزوج بعد عشر سنوات - من يومان.\n(ملاحظة أعطاها يومان لأون بي عندما"
+  ],
+  [
+   "ALBUM_2404",
+   8,
+   107,
+   4,
+   1.8000000000000007,
+   "س: هل تفضل أن تعيش بمظهرك الحالي أو أن تحصل على 10 ملايين دولار ولكن وجها جديدا "
+  ],
+  [
+   "ALBUM_2404",
+   28,
+   94,
+   3,
+   3.6000000000000014,
+   "س: وأخيرا، رسالة إلى معجبيك؟\nإلى جميع المعجبين الذين وصلوا إلى هذا الحد لدعمي، ش"
+  ],
+  [
+   "ALBUM_2405",
+   11,
+   95,
+   3,
+   3.3999999999999986,
+   "أجل، تبدين مذهلة. أعني، ستبدين جميلة جدا وأنت تتدحرجين على الأرض. أنت في قمة أنا"
+  ],
+  [
+   "ENDING_7_09_2_0",
+   8,
+   88,
+   3,
+   1.9000000000000021,
+   "انظر، هذا هو السبب الذي يجعلني أستمر في إخبار المدير بأننا بحاجة إلى المزيد من ا"
+  ],
+  [
+   "EPILOGUE_3_20_1_0",
+   1,
+   88,
+   3,
+   2.5,
+   "أون بي، لنتزوج بعد عشر سنوات - من يومان.\n(ملاحظة أعطاها يومان لأون بي عندما كانا"
+  ],
+  [
+   "OBJECT_501",
+   0,
+   88,
+   3,
+   6.6,
+   "واو، حصلت الجدة على موافقة من الرئيس. (هذا هو اقتراح استراتيجية العمل الذي كتبته"
+  ],
+  [
+   "OBJECT_602",
+   1,
+   93,
+   3,
+   1.2000000000000002,
+   "أون بي، دعينا نتزوج بعد عشر سنوات - من يومان. (ملاحظة أعطاها يومان لأون بي عندما"
+  ],
+  [
+   "SELECT_3_16_2_3",
+   12,
+   88,
+   3,
+   2.8000000000000007,
+   "[مال سوك: اشتر بعض النبيذ عندما تأتي! حفلة للاحتفال بقدوم أون بي] / يبدو أنك تصا"
+  ]
+ ]
+}
