@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_14_4_2_0" begin="00:00:01.000" end="00:00:01.700" style="ar">هاه؟</p>
+    <p xml:id="SELECT_3_14_4_2_1" begin="00:00:02.300" end="00:00:03.500" style="ar">لماذا نختبئ...!</p>
+    <p xml:id="SELECT_3_14_4_2_2" begin="00:00:03.500" end="00:00:05.300" style="ar">لقد شعرت فقط وكأن...</p>
+    <p xml:id="SELECT_3_14_4_2_3" begin="00:00:26.500" end="00:00:27.500" style="ar">إيك!!! / آآآه!!</p>
+    <p xml:id="SELECT_3_14_4_2_4" begin="00:00:28.000" end="00:00:29.500" style="ar">الشباب</p>
+    <p xml:id="SELECT_3_14_4_2_5" begin="00:00:29.500" end="00:00:31.000" style="ar">بالتأكيد لديهم أصوات قوية.</p>
+    <p xml:id="SELECT_3_14_4_2_6" begin="00:00:31.000" end="00:00:32.400" style="ar">أوه، مرحبا...</p>
+    <p xml:id="SELECT_3_14_4_2_7" begin="00:00:33.100" end="00:00:35.300" style="ar">ماذا تفعلان هنا؟</p>
+    <p xml:id="SELECT_3_14_4_2_8" begin="00:00:35.300" end="00:00:36.800" style="ar">في عطلة نهاية الأسبوع؟</p>
+    <p xml:id="SELECT_3_14_4_2_9" begin="00:00:37.300" end="00:00:39.000" style="ar">لقد أتينا لاستلام بعض الوثائق</p>
+    <p xml:id="SELECT_3_14_4_2_10" begin="00:00:39.000" end="00:00:40.500" style="ar">ولم ندرك...</p>
+    <p xml:id="SELECT_3_14_4_2_11" begin="00:00:40.800" end="00:00:43.800" style="ar">كان عليكما أن تأتيا معا، أليس كذلك؟</p>
+    <p xml:id="SELECT_3_14_4_2_12" begin="00:00:43.800" end="00:00:45.000" style="ar">المدير دونغ؟</p>
+    <p xml:id="SELECT_3_14_4_2_13" begin="00:00:46.000" end="00:00:47.300" style="ar">بالطبع لا.</p>
+    <p xml:id="SELECT_3_14_4_2_14" begin="00:00:50.170" end="00:00:52.000" style="ar">فقط ركز على عملك يا حارس الأمن.</p>
+    <p xml:id="SELECT_3_14_4_2_15" begin="00:00:52.400" end="00:00:53.600" style="ar">دعنا نذهب، يومان.</p>
+    <p xml:id="SELECT_3_14_4_2_16" begin="00:00:56.800" end="00:00:59.500" style="ar">لا ينبغي لك أن تتحدث مع من هو أكبر منك سنا بهذه الطريقة.</p>
+  </div></body>
+</tt>

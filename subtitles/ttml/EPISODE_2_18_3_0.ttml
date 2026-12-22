@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_18_3_0_0" begin="00:00:02.800" end="00:00:05.000" style="ar">تفضل، تناول مشروبا أثناء عملك!</p>
+    <p xml:id="EPISODE_2_18_3_0_1" begin="00:00:06.100" end="00:00:08.900" style="ar">دعونا نرى...</p>
+    <p xml:id="EPISODE_2_18_3_0_2" begin="00:00:09.700" end="00:00:12.700" style="ar">أوه، رائع! شكرا، سأستمتع بهذا. / يبدو لذيذا! شكرا!</p>
+    <p xml:id="EPISODE_2_18_3_0_3" begin="00:00:12.700" end="00:00:15.600" style="ar">بالمناسبة، كيف يمكنني تقديم الإيصال لهذا؟</p>
+    <p xml:id="EPISODE_2_18_3_0_4" begin="00:00:15.600" end="00:00:17.500" style="ar">آه، منعش!</p>
+    <p xml:id="EPISODE_2_18_3_0_5" begin="00:00:18.500" end="00:00:22.000" style="ar">أنتم الشباب لديكم حقا ذوق رفيع هذه الأيام!</p>
+    <p xml:id="EPISODE_2_18_3_0_6" begin="00:00:23.500" end="00:00:25.000" style="ar">شكرا! سأستمتع بهذا!</p>
+    <p xml:id="EPISODE_2_18_3_0_7" begin="00:00:26.300" end="00:00:28.100" style="ar">فقط احسبه على حسابي.</p>
+    <p xml:id="EPISODE_2_18_3_0_8" begin="00:00:29.300" end="00:00:30.900" style="ar">تمام!</p>
+    <p xml:id="EPISODE_2_18_3_0_9" begin="00:00:31.800" end="00:00:33.400" style="ar">تفضل يا مدير.</p>
+    <p xml:id="EPISODE_2_18_3_0_10" begin="00:00:38.300" end="00:00:39.200" style="ar">واو، هذا حلو!</p>
+    <p xml:id="EPISODE_2_18_3_0_11" begin="00:00:39.600" end="00:00:41.600" style="ar">ألست من محبي الشاي المثلج؟</p>
+    <p xml:id="EPISODE_2_18_3_0_12" begin="00:00:41.700" end="00:00:44.300" style="ar">إيه، إنه أفضل من شيء مرير، على ما أعتقد.</p>
+    <p xml:id="EPISODE_2_18_3_0_13" begin="00:00:44.500" end="00:00:45.700" style="ar">شكرا لك، سأستمتع به.</p>
+  </div></body>
+</tt>

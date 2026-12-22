@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_5_15_0_5_0" begin="00:00:04.900" end="00:00:07.800" style="ar">آه! آسف! الغرفة فوضوية جدا...</p>
+    <p xml:id="SELECT_5_15_0_5_1" begin="00:00:08.200" end="00:00:10.600" style="ar">لا بأس!</p>
+    <p xml:id="SELECT_5_15_0_5_2" begin="00:00:13.300" end="00:00:16.100" style="ar">يومان، يبدو أنك شخص لطيف جدا...</p>
+    <p xml:id="SELECT_5_15_0_5_3" begin="00:00:16.800" end="00:00:19.000" style="ar">أنت تتألق أكثر بكثير من</p>
+    <p xml:id="SELECT_5_15_0_5_4" begin="00:00:19.200" end="00:00:21.300" style="ar">الأضواء التي رأيتها في نامسان...</p>
+    <p xml:id="SELECT_5_15_0_5_5" begin="00:00:22.200" end="00:00:24.900" style="ar">إن التواجد بقربك يجعلني</p>
+    <p xml:id="SELECT_5_15_0_5_6" begin="00:00:24.900" end="00:00:27.100" style="ar">أشعر وكأنني أشرق أيضا.</p>
+    <p xml:id="SELECT_5_15_0_5_7" begin="00:00:28.600" end="00:00:30.200" style="ar">لكن الأمر نفسه ينطبق عليك يا سيونغ يي! أنت متألقة أيضا!</p>
+    <p xml:id="SELECT_5_15_0_5_8" begin="00:00:30.800" end="00:00:31.800" style="ar">لا...</p>
+    <p xml:id="SELECT_5_15_0_5_9" begin="00:00:32.400" end="00:00:34.600" style="ar">السبب الوحيد لوجودي هنا الآن هو</p>
+    <p xml:id="SELECT_5_15_0_5_10" begin="00:00:34.600" end="00:00:36.600" style="ar">بفضلك يا يومان.</p>
+    <p xml:id="SELECT_5_15_0_5_11" begin="00:00:37.700" end="00:00:40.800" style="ar">والبعض الآخر يخرج بسهولة ويحب</p>
+    <p xml:id="SELECT_5_15_0_5_12" begin="00:00:41.200" end="00:00:43.000" style="ar">لكنني شعرت بأنني غير مهمة</p>
+    <p xml:id="SELECT_5_15_0_5_13" begin="00:00:43.000" end="00:00:46.500" style="ar">كأنني لا أستطيع الوجود إلا في هذه الغرفة.</p>
+    <p xml:id="SELECT_5_15_0_5_14" begin="00:00:47.300" end="00:00:49.700" style="ar">لكنك تستمر في دفعي للاعتقاد</p>
+    <p xml:id="SELECT_5_15_0_5_15" begin="00:00:50.300" end="00:00:51.600" style="ar">أنه يمكن أن أكون محبوبة</p>
+    <p xml:id="SELECT_5_15_0_5_16" begin="00:00:51.600" end="00:00:54.400" style="ar">خارج هذه الغرفة أيضا.</p>
+    <p xml:id="SELECT_5_15_0_5_17" begin="00:00:55.400" end="00:00:57.300" style="ar">أريد أن أكون معك، يومان!</p>
+    <p xml:id="SELECT_5_15_0_5_18" begin="00:00:59.200" end="00:01:00.800" style="ar">سيونغ يي...أنا...</p>
+    <p xml:id="SELECT_5_15_0_5_19" begin="00:01:06.400" end="00:01:08.100" style="ar">لا يهم</p>
+    <p xml:id="SELECT_5_15_0_5_20" begin="00:01:08.300" end="00:01:09.900" style="ar">ما تشعر به، يومان.</p>
+    <p xml:id="SELECT_5_15_0_5_21" begin="00:01:10.400" end="00:01:11.600" style="ar">سوف أحبك دائما</p>
+    <p xml:id="SELECT_5_15_0_5_22" begin="00:01:11.600" end="00:01:14.900" style="ar">مهما كان قرارك.</p>
+  </div></body>
+</tt>

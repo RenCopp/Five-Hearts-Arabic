@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_23_1_2_0" begin="00:00:00.500" end="00:00:03.600" style="ar">سيونغ يي، نحن بحاجة فقط إلى الصعود إلى هنا.</p>
+    <p xml:id="SELECT_4_23_1_2_1" begin="00:00:04.400" end="00:00:06.200" style="ar">هناك الكثير من السلالم!</p>
+    <p xml:id="SELECT_4_23_1_2_2" begin="00:00:06.700" end="00:00:08.000" style="ar">سيكون الأمر مملا إذا صعدنا فقط</p>
+    <p xml:id="SELECT_4_23_1_2_3" begin="00:00:08.000" end="00:00:09.800" style="ar">إذن ما رأيك أن نلعب حجر ورقة مقص أثناء الصعود؟</p>
+    <p xml:id="SELECT_4_23_1_2_4" begin="00:00:09.800" end="00:00:11.000" style="ar">تمام!</p>
+    <p xml:id="SELECT_4_23_1_2_5" begin="00:00:11.400" end="00:00:13.000" style="ar">حجر ورقة مقص!</p>
+    <p xml:id="SELECT_4_23_1_2_6" begin="00:00:13.000" end="00:00:14.000" style="ar">نعم!</p>
+    <p xml:id="SELECT_4_23_1_2_7" begin="00:00:15.400" end="00:00:17.200" style="ar">حجر ورقة مقص!</p>
+    <p xml:id="SELECT_4_23_1_2_8" begin="00:00:17.200" end="00:00:18.300" style="ar">نعم!</p>
+    <p xml:id="SELECT_4_23_1_2_9" begin="00:00:18.300" end="00:00:19.100" style="ar">تبا!</p>
+    <p xml:id="SELECT_4_23_1_2_10" begin="00:00:19.100" end="00:00:20.700" style="ar">حجر ورقة مقص!</p>
+    <p xml:id="SELECT_4_23_1_2_11" begin="00:00:21.000" end="00:00:22.400" style="ar">نعم!</p>
+    <p xml:id="SELECT_4_23_1_2_12" begin="00:00:22.600" end="00:00:24.200" style="ar">حجر ورقة مقص!</p>
+    <p xml:id="SELECT_4_23_1_2_13" begin="00:00:24.300" end="00:00:25.600" style="ar">نعم!</p>
+    <p xml:id="SELECT_4_23_1_2_14" begin="00:00:27.000" end="00:00:29.700" style="ar">ليس من الممتع الصعود بمفردك.</p>
+    <p xml:id="SELECT_4_23_1_2_15" begin="00:00:29.700" end="00:00:31.400" style="ar">دعنا نذهب معا.</p>
+    <p xml:id="SELECT_4_23_1_2_16" begin="00:00:31.400" end="00:00:32.500" style="ar">يبدو جيدا!</p>
+    <p xml:id="SELECT_4_23_1_2_17" begin="00:00:37.300" end="00:00:39.900" style="ar">واو، هناك الكثير من السلالم...</p>
+    <p xml:id="SELECT_4_23_1_2_18" begin="00:00:40.000" end="00:00:42.500" style="ar">سيونغ يي، أوشكنا على الوصول!</p>
+    <p xml:id="SELECT_4_23_1_2_19" begin="00:00:44.000" end="00:00:46.200" style="ar">هاه؟ سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_20" begin="00:00:47.000" end="00:00:47.900" style="ar">سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_21" begin="00:00:49.000" end="00:00:49.900" style="ar">سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_22" begin="00:00:50.000" end="00:00:51.400" style="ar">نعم يا يومان!</p>
+    <p xml:id="SELECT_4_23_1_2_23" begin="00:00:51.400" end="00:00:53.000" style="ar">لا يمكنك الصعود وحدك.</p>
+    <p xml:id="SELECT_4_23_1_2_24" begin="00:00:53.000" end="00:00:54.600" style="ar">أوه، الزهور كانت جميلة جدا...</p>
+    <p xml:id="SELECT_4_23_1_2_25" begin="00:00:54.600" end="00:00:55.600" style="ar">دعونا نستمر.</p>
+    <p xml:id="SELECT_4_23_1_2_26" begin="00:00:55.600" end="00:00:56.300" style="ar">حسنا...</p>
+    <p xml:id="SELECT_4_23_1_2_27" begin="00:01:02.400" end="00:01:04.300" style="ar">سيونغ يي! ما رأيك؟</p>
+    <p xml:id="SELECT_4_23_1_2_28" begin="00:01:04.900" end="00:01:06.300" style="ar">الهواء نقي وجميل، أليس كذلك؟</p>
+    <p xml:id="SELECT_4_23_1_2_29" begin="00:01:06.600" end="00:01:09.000" style="ar">بمجرد وصولنا إلى القمة، سيكون المنظر الليلي مذهلا</p>
+    <p xml:id="SELECT_4_23_1_2_30" begin="00:01:09.000" end="00:01:11.100" style="ar">هناك الكثير مما يمكن رؤيته!</p>
+    <p xml:id="SELECT_4_23_1_2_31" begin="00:01:11.900" end="00:01:12.900" style="ar">أوه؟</p>
+    <p xml:id="SELECT_4_23_1_2_32" begin="00:01:13.800" end="00:01:15.400" style="ar">...سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_33" begin="00:01:15.800" end="00:01:17.200" style="ar">سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_34" begin="00:01:19.000" end="00:01:20.600" style="ar">سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_35" begin="00:01:25.100" end="00:01:26.700" style="ar">أوه، أين أنت؟</p>
+    <p xml:id="SELECT_4_23_1_2_36" begin="00:01:31.000" end="00:01:32.500" style="ar">سيونغ يي!</p>
+    <p xml:id="SELECT_4_23_1_2_37" begin="00:01:32.500" end="00:01:33.300" style="ar">أوه، يومان!</p>
+    <p xml:id="SELECT_4_23_1_2_38" begin="00:01:33.300" end="00:01:36.900" style="ar">انظر إلى كل أقفال الحب هذه!</p>
+    <p xml:id="SELECT_4_23_1_2_39" begin="00:01:36.900" end="00:01:40.500" style="ar">لا يمكنك أن تختفي هكذا!</p>
+    <p xml:id="SELECT_4_23_1_2_40" begin="00:01:41.000" end="00:01:42.700" style="ar">أنا أعرف اسمك فقط</p>
+    <p xml:id="SELECT_4_23_1_2_41" begin="00:01:42.700" end="00:01:45.100" style="ar">لقد كنت قلقة جدا من أنني فقدتك!</p>
+    <p xml:id="SELECT_4_23_1_2_42" begin="00:01:45.200" end="00:01:46.500" style="ar">آسفة...</p>
+    <p xml:id="SELECT_4_23_1_2_43" begin="00:01:47.000" end="00:01:49.300" style="ar">لقد شتتني الفراشات والطيور</p>
+    <p xml:id="SELECT_4_23_1_2_44" begin="00:01:49.500" end="00:01:52.800" style="ar">وانتهى بي الأمر هنا...</p>
+    <p xml:id="SELECT_4_23_1_2_45" begin="00:01:53.000" end="00:01:56.300" style="ar">لقد كنت قلقا جدا، ولم أكن أدرك حتى أنني كنت أصرخ...</p>
+  </div></body>
+</tt>

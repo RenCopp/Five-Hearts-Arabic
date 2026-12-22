@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_21_1_2_0" begin="00:00:01.300" end="00:00:01.900" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_4_21_1_2_1" begin="00:00:02.100" end="00:00:03.900" style="ar">لقد انحل الجوريوم مرة أخرى.</p>
+    <p xml:id="SELECT_4_21_1_2_2" begin="00:00:04.500" end="00:00:05.500" style="ar">أوه...</p>
+    <p xml:id="SELECT_4_21_1_2_3" begin="00:00:06.000" end="00:00:08.000" style="ar">ألا تستطيع ربط هذا بشكل صحيح؟</p>
+    <p xml:id="SELECT_4_21_1_2_4" begin="00:00:08.000" end="00:00:09.400" style="ar">آسف...</p>
+    <p xml:id="SELECT_4_21_1_2_5" begin="00:00:14.300" end="00:00:16.000" style="ar">لا، لا بأس.</p>
+    <p xml:id="SELECT_4_21_1_2_6" begin="00:00:18.000" end="00:00:19.400" style="ar">دعني أريك كيفية ربطه.</p>
+    <p xml:id="SELECT_4_21_1_2_7" begin="00:00:19.800" end="00:00:20.800" style="ar">شاهد بعناية.</p>
+    <p xml:id="SELECT_4_21_1_2_8" begin="00:00:21.900" end="00:00:23.300" style="ar">أوه، يا إلهي...</p>
+    <p xml:id="SELECT_4_21_1_2_9" begin="00:00:30.300" end="00:00:32.600" style="ar">فهمت، فهمت.</p>
+  </div></body>
+</tt>

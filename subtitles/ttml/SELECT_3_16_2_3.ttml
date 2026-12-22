@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_16_2_3_0" begin="00:00:01.200" end="00:00:02.800" style="ar">هل يمكنني حقا أن أفعل هذا؟</p>
+    <p xml:id="SELECT_3_16_2_3_1" begin="00:00:02.800" end="00:00:03.900" style="ar">أنا أشعر وكأنني</p>
+    <p xml:id="SELECT_3_16_2_3_2" begin="00:00:03.900" end="00:00:06.000" style="ar">لم أكن عونا كبيرا اليوم...</p>
+    <p xml:id="SELECT_3_16_2_3_3" begin="00:00:06.300" end="00:00:07.500" style="ar">لا!</p>
+    <p xml:id="SELECT_3_16_2_3_4" begin="00:00:07.500" end="00:00:09.400" style="ar">مجرد وجودك بجانبي</p>
+    <p xml:id="SELECT_3_16_2_3_5" begin="00:00:09.400" end="00:00:11.200" style="ar">كان يطمئنني حقا</p>
+    <p xml:id="SELECT_3_16_2_3_6" begin="00:00:11.700" end="00:00:13.600" style="ar">إذن من فضلك اجعلني مديرك!</p>
+    <p xml:id="SELECT_3_16_2_3_7" begin="00:00:13.700" end="00:00:14.800" style="ar">إذا كان ذلك يعني</p>
+    <p xml:id="SELECT_3_16_2_3_8" begin="00:00:14.800" end="00:00:17.300" style="ar">أنني أستطيع رؤيتك كثيرا، فسأحب ذلك.</p>
+    <p xml:id="SELECT_3_16_2_3_9" begin="00:00:17.800" end="00:00:19.100" style="ar">شكرا لك.</p>
+    <p xml:id="SELECT_3_16_2_3_10" begin="00:00:19.100" end="00:00:20.500" style="ar">يومان أوبا...!</p>
+    <p xml:id="SELECT_3_16_2_3_11" begin="00:00:22.500" end="00:00:24.400" style="ar">أوه، انتظر ثانية!</p>
+    <p xml:id="SELECT_3_16_2_3_12" begin="00:00:24.400" end="00:00:27.200" style="ar">[مال سوك: اشتر بعض النبيذ عندما تأتي! حفلة للاحتفال بقدوم أون بي] / يبدو أنك تصالحتما...</p>
+    <p xml:id="SELECT_3_16_2_3_13" begin="00:00:27.900" end="00:00:28.900" style="ar">هل نتوجه إلى الداخل؟</p>
+  </div></body>
+</tt>

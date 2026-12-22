@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_12_0_0_0" begin="00:00:01.400" end="00:00:02.200" style="ar">مرحبا~</p>
+    <p xml:id="EPISODE_4_12_0_0_1" begin="00:00:17.900" end="00:00:21.400" style="ar">أنا آسف لتخويفك كثيرا بالأمس.</p>
+    <p xml:id="EPISODE_4_12_0_0_2" begin="00:00:21.400" end="00:00:23.900" style="ar">لم أكن في كامل وعيي أيضا...</p>
+    <p xml:id="EPISODE_4_12_0_0_3" begin="00:00:24.000" end="00:00:26.000" style="ar">ما اسمك؟</p>
+    <p xml:id="EPISODE_4_12_0_0_4" begin="00:00:26.200" end="00:00:27.500" style="ar">جو سيونغ...</p>
+    <p xml:id="EPISODE_4_12_0_0_5" begin="00:00:27.400" end="00:00:28.600" style="ar">جو سيونغ...</p>
+    <p xml:id="EPISODE_4_12_0_0_6" begin="00:00:29.400" end="00:00:31.400" style="ar">منذ متى وأنت هنا؟</p>
+    <p xml:id="EPISODE_4_12_0_0_7" begin="00:00:32.300" end="00:00:34.800" style="ar">منذ أن كنت صغيرة جدا...</p>
+    <p xml:id="EPISODE_4_12_0_0_8" begin="00:00:34.800" end="00:00:36.800" style="ar">لقد كنت خائفة حقا، أليس كذلك؟</p>
+    <p xml:id="EPISODE_4_12_0_0_9" begin="00:00:37.000" end="00:00:38.400" style="ar">لقد كنت خائفة جدا</p>
+    <p xml:id="EPISODE_4_12_0_0_10" begin="00:00:38.700" end="00:00:41.000" style="ar">لكن بعد تناول البيرة وبعض النوم، أشعر بتحسن.</p>
+    <p xml:id="EPISODE_4_12_0_0_11" begin="00:00:42.000" end="00:00:43.000" style="ar">بيرة...؟</p>
+    <p xml:id="EPISODE_4_12_0_0_12" begin="00:00:43.000" end="00:00:44.000" style="ar">ما هي البيرة؟</p>
+    <p xml:id="EPISODE_4_12_0_0_13" begin="00:00:45.000" end="00:00:46.000" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_4_12_0_0_14" begin="00:00:46.200" end="00:00:48.300" style="ar">ألا تعرف ما هي البيرة؟ إنها كحول!</p>
+    <p xml:id="EPISODE_4_12_0_0_15" begin="00:00:50.000" end="00:00:52.400" style="ar">لم أكن بالخارج أبدا</p>
+    <p xml:id="EPISODE_4_12_0_0_16" begin="00:00:52.400" end="00:00:53.900" style="ar">لذا لا أعلم... آسفة.</p>
+    <p xml:id="EPISODE_4_12_0_0_17" begin="00:00:53.900" end="00:00:54.900" style="ar">لذا...</p>
+    <p xml:id="EPISODE_4_12_0_0_18" begin="00:00:54.900" end="00:00:59.800" style="ar">هل كنت في تلك الغرفة طوال هذا الوقت؟ ولم تخرج منها أبدا؟</p>
+    <p xml:id="EPISODE_4_12_0_0_19" begin="00:00:59.800" end="00:01:02.800" style="ar">واو... كيف أكلت حينها؟</p>
+    <p xml:id="EPISODE_4_12_0_0_20" begin="00:01:03.400" end="00:01:05.300" style="ar">لم تكن تعيش على الحليب فقط، أليس كذلك؟</p>
+    <p xml:id="EPISODE_4_12_0_0_21" begin="00:01:05.900" end="00:01:07.200" style="ar">وماذا عن الملابس؟</p>
+    <p xml:id="EPISODE_4_12_0_0_22" begin="00:01:08.000" end="00:01:11.000" style="ar">كيف لم أعلم أنك هنا؟</p>
+    <p xml:id="EPISODE_4_12_0_0_23" begin="00:01:13.000" end="00:01:14.500" style="ar">اممم...</p>
+    <p xml:id="EPISODE_4_12_0_0_24" begin="00:01:14.500" end="00:01:18.700" style="ar">هل هذا المكان مخصص فقط لأشخاص مثلي؟</p>
+    <p xml:id="EPISODE_4_12_0_0_25" begin="00:01:19.000" end="00:01:19.700" style="ar">ماذا؟</p>
+    <p xml:id="EPISODE_4_12_0_0_26" begin="00:01:20.100" end="00:01:23.000" style="ar">أنا لا</p>
+    <p xml:id="EPISODE_4_12_0_0_27" begin="00:01:23.000" end="00:01:25.100" style="ar">أتألق بشكل ساطع</p>
+    <p xml:id="EPISODE_4_12_0_0_28" begin="00:01:25.100" end="00:01:26.700" style="ar">مثل الآخرين هنا...</p>
+    <p xml:id="EPISODE_4_12_0_0_29" begin="00:01:26.700" end="00:01:29.900" style="ar">أشعر وكأنني لا أنتمي...</p>
+    <p xml:id="EPISODE_4_12_0_0_30" begin="00:01:30.000" end="00:01:32.100" style="ar">مهلا، هذا هراء...</p>
+    <p xml:id="EPISODE_4_12_0_0_31" begin="00:01:32.700" end="00:01:35.100" style="ar">لقد كنت خائفة جدا من الخروج</p>
+    <p xml:id="EPISODE_4_12_0_0_32" begin="00:01:35.100" end="00:01:38.000" style="ar">لذلك بقيت هنا.</p>
+    <p xml:id="EPISODE_4_12_0_0_33" begin="00:01:39.900" end="00:01:43.400" style="ar">لكنني أريد البقاء في منزل يومان في المستقبل.</p>
+    <p xml:id="EPISODE_4_12_0_0_34" begin="00:01:43.400" end="00:01:45.400" style="ar">ماذا علي أن أفعل...؟</p>
+    <p xml:id="EPISODE_4_12_0_0_35" begin="00:01:48.500" end="00:01:49.400" style="ar">ربما يتوجب عليك ذلك</p>
+    <p xml:id="EPISODE_4_12_0_0_36" begin="00:01:49.400" end="00:01:51.300" style="ar">الخروج عاجلا أم آجلا.</p>
+    <p xml:id="EPISODE_4_12_0_0_37" begin="00:01:52.800" end="00:01:55.000" style="ar">إذن هذا ليس ممكنا، أليس كذلك؟</p>
+    <p xml:id="EPISODE_4_12_0_0_38" begin="00:01:55.200" end="00:01:58.300" style="ar">ماذا عن التدرب على الخروج قليلا؟</p>
+    <p xml:id="EPISODE_4_12_0_0_39" begin="00:01:58.300" end="00:01:59.000" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_4_12_0_0_40" begin="00:02:01.000" end="00:02:02.000" style="ar">تعالي معي.</p>
+    <p xml:id="EPISODE_4_12_0_0_41" begin="00:02:03.200" end="00:02:06.000" style="ar">التجول!</p>
+  </div></body>
+</tt>

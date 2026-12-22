@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_1_00_0_0_0" begin="00:00:04.400" end="00:00:05.000" style="ar">ماذا...؟</p>
+    <p xml:id="EPISODE_1_00_0_0_1" begin="00:00:10.000" end="00:00:11.600" style="ar">أوف، إنه صاخب جدا!</p>
+    <p xml:id="EPISODE_1_00_0_0_2" begin="00:00:11.600" end="00:00:13.100" style="ar">لقد أيقظتني!</p>
+    <p xml:id="EPISODE_1_00_0_0_3" begin="00:00:13.300" end="00:00:14.000" style="ar">لماذا تهتم</p>
+    <p xml:id="EPISODE_1_00_0_0_4" begin="00:00:15.000" end="00:00:16.700" style="ar">إن كان يضبط المنبه أم لا؟</p>
+    <p xml:id="EPISODE_1_00_0_0_5" begin="00:00:17.300" end="00:00:18.500" style="ar">هل نمت جيدا؟</p>
+    <p xml:id="EPISODE_1_00_0_0_6" begin="00:00:19.200" end="00:00:20.300" style="ar">أهلا يا يومان!</p>
+    <p xml:id="EPISODE_1_00_0_0_7" begin="00:00:20.700" end="00:00:22.200" style="ar">لماذا تضبط المنبه</p>
+    <p xml:id="EPISODE_1_00_0_0_8" begin="00:00:22.200" end="00:00:24.300" style="ar">إن كنت لا تستطيع حتى النهوض؟</p>
+    <p xml:id="EPISODE_1_00_0_0_9" begin="00:00:25.200" end="00:00:28.000" style="ar">إنها ليست المرة الأولى، فما المشكلة في ذلك؟</p>
+    <p xml:id="EPISODE_1_00_0_0_10" begin="00:00:28.000" end="00:00:29.300" style="ar">إذن فما المشكلة؟</p>
+    <p xml:id="EPISODE_1_00_0_0_11" begin="00:00:35.000" end="00:00:36.100" style="ar">أوه، لقد أخفتني!</p>
+    <p xml:id="EPISODE_1_00_0_0_12" begin="00:00:38.000" end="00:00:38.600" style="ar">...يومان!</p>
+    <p xml:id="EPISODE_1_00_0_0_13" begin="00:00:38.600" end="00:00:40.400" style="ar">أسرع وانهض!</p>
+    <p xml:id="EPISODE_1_00_0_0_14" begin="00:00:40.800" end="00:00:42.000" style="ar">ماذا يحدث هنا؟!</p>
+    <p xml:id="EPISODE_1_00_0_0_15" begin="00:00:42.000" end="00:00:45.000" style="ar">من أنتم جميعا، ولماذا أنتم في بيتي؟!</p>
+    <p xml:id="EPISODE_1_00_0_0_16" begin="00:00:58.100" end="00:00:59.000" style="ar">مستحيل...</p>
+    <p xml:id="EPISODE_1_00_0_0_17" begin="00:01:04.400" end="00:01:05.400" style="ar">أوف...!</p>
+    <p xml:id="EPISODE_1_00_0_0_18" begin="00:01:06.800" end="00:01:07.800" style="ar">لقد رحلوا...</p>
+    <p xml:id="EPISODE_1_00_0_0_19" begin="00:01:18.000" end="00:01:19.000" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_1_00_0_0_20" begin="00:01:19.400" end="00:01:20.500" style="ar">مرحبا يا ابني</p>
+    <p xml:id="EPISODE_1_00_0_0_21" begin="00:01:20.500" end="00:01:21.700" style="ar">هل أنت مستيقظ؟</p>
+    <p xml:id="EPISODE_1_00_0_0_22" begin="00:01:21.700" end="00:01:23.300" style="ar">إلى أين تذهبان يا أمي؟ يا أبي؟</p>
+    <p xml:id="EPISODE_1_00_0_0_23" begin="00:01:24.000" end="00:01:27.000" style="ar">أمي وأبي سيذهبان في رحلة عمل لمدة شهرين.</p>
+    <p xml:id="EPISODE_1_00_0_0_24" begin="00:01:27.000" end="00:01:29.700" style="ar">تفضل، هذا شيء لك. اعتن بنفسك.</p>
+    <p xml:id="EPISODE_1_00_0_0_25" begin="00:01:31.000" end="00:01:32.200" style="ar">رحلة عمل أخرى؟</p>
+    <p xml:id="EPISODE_1_00_0_0_26" begin="00:01:32.500" end="00:01:35.000" style="ar">يومان، لا أعتقد</p>
+    <p xml:id="EPISODE_1_00_0_0_27" begin="00:01:35.000" end="00:01:36.500" style="ar">يمكنك التعامل مع هذا ولكن...</p>
+    <p xml:id="EPISODE_1_00_0_0_28" begin="00:01:36.500" end="00:01:39.400" style="ar">إنه في الثلاثين تقريبا</p>
+    <p xml:id="EPISODE_1_00_0_0_29" begin="00:01:40.000" end="00:01:42.500" style="ar">لا يزال يقوم بالأعمال المنزلية من أجل مصروف الجيب!</p>
+    <p xml:id="EPISODE_1_00_0_0_30" begin="00:01:42.500" end="00:01:43.800" style="ar">اعتن بالمنزل!</p>
+    <p xml:id="EPISODE_1_00_0_0_31" begin="00:01:44.000" end="00:01:45.200" style="ar">حسنا، علينا أن نذهب الآن.</p>
+    <p xml:id="EPISODE_1_00_0_0_32" begin="00:01:45.800" end="00:01:47.300" style="ar">وداعا~</p>
+    <p xml:id="EPISODE_1_00_0_0_33" begin="00:01:47.300" end="00:01:48.100" style="ar">أم...!</p>
+    <p xml:id="EPISODE_1_00_0_0_34" begin="00:01:48.900" end="00:01:49.500" style="ar">أب!!</p>
+    <p xml:id="EPISODE_1_00_0_0_35" begin="00:01:56.200" end="00:01:58.200" style="ar">...بيت داخلي؟</p>
+  </div></body>
+</tt>

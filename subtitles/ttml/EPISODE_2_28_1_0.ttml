@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_28_1_0_1" begin="00:00:04.470" end="00:00:06.200" style="ar">لم يكن شيئا.</p>
+    <p xml:id="EPISODE_2_28_1_0_2" begin="00:00:06.200" end="00:00:08.600" style="ar">بدا الأمر وكأنك ترتجل</p>
+    <p xml:id="EPISODE_2_28_1_0_3" begin="00:00:08.900" end="00:00:11.000" style="ar">ولكن تم إعداده بشكل جيد...</p>
+    <p xml:id="EPISODE_2_28_1_0_4" begin="00:00:11.400" end="00:00:13.700" style="ar">لا بد أنك من النوع &quot;J&quot; في نمط شخصية MBTI!</p>
+    <p xml:id="EPISODE_2_28_1_0_5" begin="00:00:14.300" end="00:00:15.700" style="ar">MBTI الخاص بي؟</p>
+  </div></body>
+</tt>

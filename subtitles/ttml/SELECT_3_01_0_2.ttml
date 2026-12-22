@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_01_0_2_0" begin="00:00:03.100" end="00:00:04.800" style="ar">أوه، غو مال سوك!</p>
+    <p xml:id="SELECT_3_01_0_2_1" begin="00:00:05.100" end="00:00:05.800" style="ar">أوه...!</p>
+    <p xml:id="SELECT_3_01_0_2_2" begin="00:00:05.800" end="00:00:07.000" style="ar">ماذا، هل أخفتك؟</p>
+    <p xml:id="SELECT_3_01_0_2_3" begin="00:00:07.600" end="00:00:09.100" style="ar">...لا، لم أكن خائفة!</p>
+    <p xml:id="SELECT_3_01_0_2_4" begin="00:00:09.100" end="00:00:10.000" style="ar">لم تكوني خائفة؟</p>
+    <p xml:id="SELECT_3_01_0_2_5" begin="00:00:10.500" end="00:00:12.000" style="ar">هل كان يجب أن أخلع المزيد؟</p>
+    <p xml:id="SELECT_3_01_0_2_6" begin="00:00:12.900" end="00:00:14.400" style="ar">ت-توقف عن العبث....</p>
+    <p xml:id="SELECT_3_01_0_2_7" begin="00:00:14.400" end="00:00:15.600" style="ar">لماذا اتصلت بي؟!</p>
+    <p xml:id="SELECT_3_01_0_2_8" begin="00:00:15.800" end="00:00:17.300" style="ar">اذهب لشراء بعض الشامبو.</p>
+    <p xml:id="SELECT_3_01_0_2_9" begin="00:00:17.900" end="00:00:19.100" style="ar">هل نفد بالفعل؟</p>
+    <p xml:id="SELECT_3_01_0_2_10" begin="00:00:19.600" end="00:00:21.700" style="ar">هناك ثلاث نساء هنا. بالطبع، نفد الشامبو.</p>
+    <p xml:id="SELECT_3_01_0_2_11" begin="00:00:23.100" end="00:00:24.100" style="ar">اذهب بسرعة!</p>
+    <p xml:id="SELECT_3_01_0_2_12" begin="00:00:24.100" end="00:00:25.900" style="ar">وهذا جزء من واجباتك باعتبارك مالك المنزل المشترك.</p>
+    <p xml:id="SELECT_3_01_0_2_13" begin="00:00:26.300" end="00:00:27.900" style="ar">ولم تدفع حتى الإيجار.</p>
+    <p xml:id="SELECT_3_01_0_2_14" begin="00:00:28.100" end="00:00:29.800" style="ar">اذهب الآن! اللعنة...</p>
+    <p xml:id="SELECT_3_01_0_2_15" begin="00:00:30.800" end="00:00:31.400" style="ar">يومان!</p>
+    <p xml:id="SELECT_3_01_0_2_16" begin="00:00:31.400" end="00:00:33.900" style="ar">واشتر النوع الذي يحتوي على 0.2% ديكسبانثينول!</p>
+    <p xml:id="SELECT_3_01_0_2_17" begin="00:00:33.900" end="00:00:35.300" style="ar">لا تشتري شيئا غريبا!</p>
+    <p xml:id="SELECT_3_01_0_2_18" begin="00:00:36.400" end="00:00:40.000" style="ar">ما هو البانثينول؟ هذا سخيف...</p>
+  </div></body>
+</tt>

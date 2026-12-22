@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_06_3_1_0" begin="00:00:00.600" end="00:00:01.400" style="ar">أوبا!</p>
+    <p xml:id="SELECT_3_06_3_1_1" begin="00:00:01.400" end="00:00:02.800" style="ar">هذه الشخصية تشبهك!</p>
+    <p xml:id="SELECT_3_06_3_1_2" begin="00:00:03.800" end="00:00:04.900" style="ar">هذا؟</p>
+    <p xml:id="SELECT_3_06_3_1_3" begin="00:00:05.200" end="00:00:05.900" style="ar">نعم!</p>
+    <p xml:id="SELECT_3_06_3_1_4" begin="00:00:06.700" end="00:00:09.100" style="ar">الملامح... غريبة رغم ذلك.</p>
+    <p xml:id="SELECT_3_06_3_1_5" begin="00:00:09.600" end="00:00:11.200" style="ar">بالضبط!</p>
+    <p xml:id="SELECT_3_06_3_1_6" begin="00:00:12.300" end="00:00:13.600" style="ar">هاها...</p>
+    <p xml:id="SELECT_3_06_3_1_7" begin="00:00:14.000" end="00:00:15.200" style="ar">أوبا، أسرع وادفع!</p>
+    <p xml:id="SELECT_3_06_3_1_8" begin="00:00:31.900" end="00:00:33.000" style="ar">فهمتها!</p>
+    <p xml:id="SELECT_3_06_3_1_9" begin="00:00:33.000" end="00:00:35.000" style="ar">وووهو!!</p>
+  </div></body>
+</tt>

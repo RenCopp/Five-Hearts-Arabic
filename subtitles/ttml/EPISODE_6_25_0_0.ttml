@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_25_0_0_0" begin="00:00:16.200" end="00:00:18.800" style="ar">لا أستطيع الاستمرار في المماطلة هكذا.</p>
+    <p xml:id="EPISODE_6_25_0_0_1" begin="00:00:19.100" end="00:00:21.600" style="ar">غدا سأخبرها بما أشعر به.</p>
+  </div></body>
+</tt>

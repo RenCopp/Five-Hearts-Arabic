@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_11_2_0_0" begin="00:00:01.100" end="00:00:02.400" style="ar">انتظر دقيقة...!</p>
+    <p xml:id="EPISODE_3_11_2_0_1" begin="00:00:03.200" end="00:00:04.700" style="ar">ماذا يحدث هنا؟</p>
+    <p xml:id="EPISODE_3_11_2_0_2" begin="00:00:07.200" end="00:00:09.700" style="ar">نحن بحاجة إلى التدرب بجد حتى الأسبوع المقبل~</p>
+    <p xml:id="EPISODE_3_11_2_0_3" begin="00:00:09.700" end="00:00:11.000" style="ar">تمام؟</p>
+    <p xml:id="EPISODE_3_11_2_0_4" begin="00:00:12.600" end="00:00:14.000" style="ar">دعنا نذهب. / اذهب~</p>
+  </div></body>
+</tt>

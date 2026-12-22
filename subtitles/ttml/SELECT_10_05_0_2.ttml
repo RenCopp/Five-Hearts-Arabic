@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_10_05_0_2_0" begin="00:00:04.900" end="00:00:06.300" style="ar">هل تواجه مشكلة؟</p>
+    <p xml:id="SELECT_10_05_0_2_1" begin="00:00:06.900" end="00:00:07.700" style="ar">نعم...</p>
+    <p xml:id="SELECT_10_05_0_2_2" begin="00:00:07.700" end="00:00:09.450" style="ar">لا أعرف ماذا أفعل.</p>
+    <p xml:id="SELECT_10_05_0_2_3" begin="00:00:09.930" end="00:00:11.500" style="ar">أنا بحاجة حقا إلى أن أتقن هذا...</p>
+    <p xml:id="SELECT_10_05_0_2_4" begin="00:00:12.000" end="00:00:12.800" style="ar">همم...</p>
+    <p xml:id="SELECT_10_05_0_2_5" begin="00:00:12.800" end="00:00:14.500" style="ar">هل تريد أن تريني كتابك؟</p>
+    <p xml:id="SELECT_10_05_0_2_6" begin="00:00:17.300" end="00:00:18.300" style="ar">لماذا هذه المرة؟</p>
+    <p xml:id="SELECT_10_05_0_2_7" begin="00:00:18.600" end="00:00:19.600" style="ar">بسبب المنحة الدراسية؟</p>
+    <p xml:id="SELECT_10_05_0_2_8" begin="00:00:19.600" end="00:00:21.300" style="ar">هذا جزء منه...</p>
+    <p xml:id="SELECT_10_05_0_2_9" begin="00:00:21.600" end="00:00:23.500" style="ar">ولكنني بحاجة إلى البدء في كسب المال، مثلك تماما!</p>
+    <p xml:id="SELECT_10_05_0_2_10" begin="00:00:24.400" end="00:00:25.700" style="ar">هل تفكر في شركة معينة؟</p>
+    <p xml:id="SELECT_10_05_0_2_11" begin="00:00:26.900" end="00:00:28.000" style="ar">همم...</p>
+    <p xml:id="SELECT_10_05_0_2_12" begin="00:00:28.400" end="00:00:29.200" style="ar">هذا سر!</p>
+  </div></body>
+</tt>

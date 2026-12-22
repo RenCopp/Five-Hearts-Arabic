@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_28_2_0_0" begin="00:00:02.300" end="00:00:03.800" style="ar">خذ المزيد!</p>
+    <p xml:id="EPISODE_2_28_2_0_1" begin="00:00:04.500" end="00:00:05.500" style="ar">واو...</p>
+    <p xml:id="EPISODE_2_28_2_0_2" begin="00:00:05.500" end="00:00:09.000" style="ar">مينغ مينغ، أنت دائما تهتمين بمشاعر الآخرين!</p>
+    <p xml:id="EPISODE_2_28_2_0_3" begin="00:00:10.100" end="00:00:11.400" style="ar">ما هو MBTI الخاص بك؟</p>
+    <p xml:id="EPISODE_2_28_2_0_4" begin="00:00:11.600" end="00:00:14.000" style="ar">إنه غير موجود في ملفك الشخصي بعد.</p>
+    <p xml:id="EPISODE_2_28_2_0_5" begin="00:00:14.300" end="00:00:16.300" style="ar">برأيك، ما هو؟</p>
+  </div></body>
+</tt>

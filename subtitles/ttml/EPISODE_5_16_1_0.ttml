@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_5_16_1_0_0" begin="00:00:02.000" end="00:00:02.900" style="ar">أنت هنا؟</p>
+    <p xml:id="EPISODE_5_16_1_0_1" begin="00:00:03.300" end="00:00:04.800" style="ar">لقد كنت أنتظرك.</p>
+    <p xml:id="EPISODE_5_16_1_0_2" begin="00:00:06.000" end="00:00:09.300" style="ar">نعم... ماذا كنت تريد التحدث عنه؟</p>
+    <p xml:id="EPISODE_5_16_1_0_3" begin="00:00:11.100" end="00:00:12.400" style="ar">يومان، أنت تعرف ذلك</p>
+    <p xml:id="EPISODE_5_16_1_0_4" begin="00:00:12.400" end="00:00:15.500" style="ar">أفضل العقلانية على العواطف، أليس كذلك؟</p>
+    <p xml:id="EPISODE_5_16_1_0_5" begin="00:00:15.500" end="00:00:16.500" style="ar">نعم أنا أعلم.</p>
+    <p xml:id="EPISODE_5_16_1_0_6" begin="00:00:17.100" end="00:00:18.700" style="ar">أنا أكره الأشياء الطفولية.</p>
+    <p xml:id="EPISODE_5_16_1_0_7" begin="00:00:18.700" end="00:00:20.300" style="ar">وأنا أحب أن أكون وحدي.</p>
+    <p xml:id="EPISODE_5_16_1_0_8" begin="00:00:20.300" end="00:00:22.400" style="ar">الاستقلال يناسبني.</p>
+    <p xml:id="EPISODE_5_16_1_0_9" begin="00:00:22.400" end="00:00:23.400" style="ar">وأنا أعلم ذلك أيضا.</p>
+    <p xml:id="EPISODE_5_16_1_0_10" begin="00:00:24.700" end="00:00:26.000" style="ar">الرجال...</p>
+    <p xml:id="EPISODE_5_16_1_0_11" begin="00:00:26.000" end="00:00:28.800" style="ar">لقد كانوا دائما جزءا صغيرا من حياتي</p>
+    <p xml:id="EPISODE_5_16_1_0_12" begin="00:00:28.800" end="00:00:31.100" style="ar">لا يستحق التدخل في حياتي المهنية.</p>
+    <p xml:id="EPISODE_5_16_1_0_13" begin="00:00:32.600" end="00:00:34.200" style="ar">ولكن مقابلتك يا يومان</p>
+    <p xml:id="EPISODE_5_16_1_0_14" begin="00:00:34.200" end="00:00:36.500" style="ar">أولوياتي تظل تهتز.</p>
+    <p xml:id="EPISODE_5_16_1_0_15" begin="00:00:37.600" end="00:00:39.700" style="ar">أحب أن أكون منطقيا وعقلانيا</p>
+    <p xml:id="EPISODE_5_16_1_0_16" begin="00:00:39.700" end="00:00:41.400" style="ar">ولكن عندما أكون معك</p>
+    <p xml:id="EPISODE_5_16_1_0_17" begin="00:00:41.400" end="00:00:44.000" style="ar">أصبح عاطفيا، مثل النار.</p>
+    <p xml:id="EPISODE_5_16_1_0_18" begin="00:00:44.400" end="00:00:45.400" style="ar">المديرة...</p>
+    <p xml:id="EPISODE_5_16_1_0_19" begin="00:00:47.500" end="00:00:48.900" style="ar">ولكن المشكلة هي</p>
+    <p xml:id="EPISODE_5_16_1_0_20" begin="00:00:48.900" end="00:00:51.700" style="ar">أنا لا أكره هذا الجانب من نفسي بقدر ما كنت أعتقد.</p>
+    <p xml:id="EPISODE_5_16_1_0_21" begin="00:00:52.700" end="00:00:55.700" style="ar">هذا مفاجئ جدا...</p>
+    <p xml:id="EPISODE_5_16_1_0_22" begin="00:00:55.700" end="00:00:57.600" style="ar">أعتقد أنني بحاجة إلى بعض الوقت لمعالجة الأمر.</p>
+    <p xml:id="EPISODE_5_16_1_0_23" begin="00:00:57.600" end="00:00:59.100" style="ar">حسنا.</p>
+    <p xml:id="EPISODE_5_16_1_0_24" begin="00:00:59.300" end="00:01:02.700" style="ar">لكنني لست صبورة جدا، لذا لا تستغرق وقتا طويلا.</p>
+    <p xml:id="EPISODE_5_16_1_0_25" begin="00:01:03.400" end="00:01:04.500" style="ar">تمام</p>
+    <p xml:id="EPISODE_5_16_1_0_26" begin="00:01:04.500" end="00:01:06.200" style="ar">سأخرج الآن...</p>
+    <p xml:id="EPISODE_5_16_1_0_27" begin="00:01:06.600" end="00:01:09.400" style="ar">...بالمناسبة، هل تم الانتهاء من التقرير الذي طلبته؟</p>
+    <p xml:id="EPISODE_5_16_1_0_28" begin="00:01:10.000" end="00:01:12.900" style="ar">سأحصل عليه بحلول الغد...</p>
+    <p xml:id="EPISODE_5_16_1_0_29" begin="00:01:13.400" end="00:01:14.500" style="ar">تأكد من إنجازه.</p>
+  </div></body>
+</tt>

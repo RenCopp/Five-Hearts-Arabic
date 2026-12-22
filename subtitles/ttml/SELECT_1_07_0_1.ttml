@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_07_0_1_0" begin="00:00:00.400" end="00:00:02.200" style="ar">لماذا تستمر في العيش وأنت ستموت على أي حال؟</p>
+    <p xml:id="SELECT_1_07_0_1_1" begin="00:00:03.000" end="00:00:03.500" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_1_07_0_1_2" begin="00:00:03.900" end="00:00:06.500" style="ar">أنت تعمل فقط في شركة والدك لكسب لقمة العيش.</p>
+    <p xml:id="SELECT_1_07_0_1_3" begin="00:00:08.100" end="00:00:08.900" style="ar">ماذا قلت؟</p>
+    <p xml:id="SELECT_1_07_0_1_4" begin="00:00:09.200" end="00:00:11.600" style="ar">هذه المحادثة كلها مضيعة لوقتي.</p>
+    <p xml:id="SELECT_1_07_0_1_5" begin="00:00:12.000" end="00:00:14.200" style="ar">أراك لاحقا، مال سوك.</p>
+    <p xml:id="SELECT_1_07_0_1_6" begin="00:00:14.300" end="00:00:16.600" style="ar">نعم، إذا نجحت، فسوف تكرمنا بوجبة دسمة لاحقا!</p>
+    <p xml:id="SELECT_1_07_0_1_7" begin="00:00:17.100" end="00:00:18.600" style="ar">سأخذ سيرتي الذاتية~</p>
+    <p xml:id="SELECT_1_07_0_1_8" begin="00:00:22.200" end="00:00:23.500" style="ar">... يا رجل، أنا متوتر.</p>
+  </div></body>
+</tt>

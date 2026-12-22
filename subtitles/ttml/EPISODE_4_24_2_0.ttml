@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_24_2_0_0" begin="00:00:01.600" end="00:00:03.800" style="ar">من غير المعقول أنه لا يزال هناك عملاء مثل هؤلاء...</p>
+    <p xml:id="EPISODE_4_24_2_0_1" begin="00:00:04.200" end="00:00:05.700" style="ar">إذن، كيف تشعر في الآونة الأخيرة؟</p>
+    <p xml:id="EPISODE_4_24_2_0_2" begin="00:00:05.700" end="00:00:07.800" style="ar">من الجميل أن تكون بجواري، أليس كذلك؟</p>
+    <p xml:id="EPISODE_4_24_2_0_3" begin="00:00:08.000" end="00:00:09.200" style="ar">آه، ما الذي تتحدث عنه...!</p>
+    <p xml:id="EPISODE_4_24_2_0_4" begin="00:00:09.200" end="00:00:10.300" style="ar">هيا~</p>
+    <p xml:id="EPISODE_4_24_2_0_5" begin="00:00:10.300" end="00:00:13.100" style="ar">من الرائع قضاء الوقت مع الفتيات الجميلات.</p>
+    <p xml:id="EPISODE_4_24_2_0_6" begin="00:00:13.800" end="00:00:14.900" style="ar">لذا؟</p>
+    <p xml:id="EPISODE_4_24_2_0_7" begin="00:00:15.000" end="00:00:16.200" style="ar">من تحب أكثر؟</p>
+  </div></body>
+</tt>

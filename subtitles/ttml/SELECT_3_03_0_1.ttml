@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_03_0_1_0" begin="00:00:03.600" end="00:00:06.600" style="ar">لم أر أحدا مثله هنا من قبل...</p>
+    <p xml:id="SELECT_3_03_0_1_1" begin="00:00:08.200" end="00:00:09.200" style="ar">لو سمحت!</p>
+    <p xml:id="SELECT_3_03_0_1_2" begin="00:00:09.600" end="00:00:12.100" style="ar">هاه؟ لو سمحت! لو سمحت!</p>
+    <p xml:id="SELECT_3_03_0_1_3" begin="00:00:17.300" end="00:00:19.800" style="ar">ماذا؟ مطرقة؟</p>
+    <p xml:id="SELECT_3_03_0_1_4" begin="00:00:22.500" end="00:00:24.100" style="ar">لماذا يوجد مطرقة هنا...؟</p>
+    <p xml:id="SELECT_3_03_0_1_5" begin="00:00:26.200" end="00:00:28.600" style="ar">ينبغي لي أن أحذر الآخرين.</p>
+    <p xml:id="SELECT_3_03_0_1_6" begin="00:00:29.100" end="00:00:30.700" style="ar">يبدو أن هذا الشخص خطير...</p>
+  </div></body>
+</tt>

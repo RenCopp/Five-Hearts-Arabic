@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_20_1_0_0" begin="00:00:00.800" end="00:00:03.500" style="ar">واو... كم هو جميل حين أراه عن قرب!</p>
+    <p xml:id="EPISODE_4_20_1_0_1" begin="00:00:08.100" end="00:00:09.200" style="ar">هل تريدين تجربته؟</p>
+    <p xml:id="EPISODE_4_20_1_0_2" begin="00:00:09.400" end="00:00:10.900" style="ar">هناك مكان يمكنك استئجاره منه!</p>
+    <p xml:id="EPISODE_4_20_1_0_3" begin="00:00:11.500" end="00:00:12.950" style="ar">أجربه؟</p>
+    <p xml:id="EPISODE_4_20_1_0_4" begin="00:00:12.950" end="00:00:14.640" style="ar">مجانا؟</p>
+    <p xml:id="EPISODE_4_20_1_0_5" begin="00:00:14.900" end="00:00:16.140" style="ar">إذا كنت ترتدي الهانبوك وترقص</p>
+    <p xml:id="EPISODE_4_20_1_0_6" begin="00:00:16.140" end="00:00:17.340" style="ar">سيقرضونه لك مجانا.</p>
+    <p xml:id="EPISODE_4_20_1_0_7" begin="00:00:17.400" end="00:00:18.400" style="ar">رقص؟</p>
+    <p xml:id="EPISODE_4_20_1_0_8" begin="00:00:18.800" end="00:00:20.970" style="ar">لا أعرف كيف أرقص...؟</p>
+    <p xml:id="EPISODE_4_20_1_0_9" begin="00:00:21.300" end="00:00:22.560" style="ar">دعونا نذهب لنغير ملابسنا أولا!</p>
+    <p xml:id="EPISODE_4_20_1_0_10" begin="00:00:26.600" end="00:00:27.300" style="ar">كيف أبدو؟</p>
+    <p xml:id="EPISODE_4_20_1_0_11" begin="00:00:27.300" end="00:00:28.300" style="ar">سيونغ يي، عليك أن ترقصي!</p>
+    <p xml:id="EPISODE_4_20_1_0_12" begin="00:00:28.900" end="00:00:30.400" style="ar">إذا لم ترقصي، يجب عليك إرجاعه!</p>
+    <p xml:id="EPISODE_4_20_1_0_13" begin="00:00:30.400" end="00:00:31.100" style="ar">أوه!</p>
+    <p xml:id="EPISODE_4_20_1_0_14" begin="00:00:39.500" end="00:00:40.700" style="ar">لماذا تضحك؟</p>
+    <p xml:id="EPISODE_4_20_1_0_15" begin="00:00:40.700" end="00:00:43.400" style="ar">آسف، لم أكن أعتقد أنك ستصدقني فعليا.</p>
+    <p xml:id="EPISODE_4_20_1_0_16" begin="00:00:43.400" end="00:00:44.800" style="ar">هل كانت هذه مزحة؟؟</p>
+    <p xml:id="EPISODE_4_20_1_0_17" begin="00:00:44.800" end="00:00:45.900" style="ar">أوه... يبدو أن القيح قد خرج.</p>
+  </div></body>
+</tt>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_25_1_3_0" begin="00:00:00.500" end="00:00:01.500" style="ar">هل انتهيت من الكتابة؟</p>
+    <p xml:id="SELECT_4_25_1_3_1" begin="00:00:01.500" end="00:00:03.000" style="ar">نعم! لقد انتهيت!</p>
+    <p xml:id="SELECT_4_25_1_3_2" begin="00:00:03.000" end="00:00:04.000" style="ar">ماذا كتبت؟</p>
+    <p xml:id="SELECT_4_25_1_3_3" begin="00:00:04.000" end="00:00:05.500" style="ar">إنه سر!</p>
+    <p xml:id="SELECT_4_25_1_3_4" begin="00:00:11.600" end="00:00:12.500" style="ar">هل انتهيت؟</p>
+    <p xml:id="SELECT_4_25_1_3_5" begin="00:00:12.500" end="00:00:13.500" style="ar">نعم، كل شيء جاهز!</p>
+    <p xml:id="SELECT_4_25_1_3_6" begin="00:00:13.500" end="00:00:15.500" style="ar">يتعين علينا النزول مشيا على الأقدام، هل تستطيع ذلك؟</p>
+    <p xml:id="SELECT_4_25_1_3_7" begin="00:00:15.500" end="00:00:16.900" style="ar">لا مانع لدي!</p>
+    <p xml:id="SELECT_4_25_1_3_8" begin="00:00:16.900" end="00:00:17.600" style="ar">دعنا نذهب!</p>
+    <p xml:id="SELECT_4_25_1_3_9" begin="00:00:17.600" end="00:00:18.000" style="ar">تمام.</p>
+    <p xml:id="SELECT_4_25_1_3_10" begin="00:00:23.100" end="00:00:28.200" style="ar">أنا فضولي...</p>
+  </div></body>
+</tt>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_22_0_0_0" begin="00:00:03.400" end="00:00:05.700" style="ar">منزل أون بي~</p>
+    <p xml:id="EPISODE_6_22_0_0_1" begin="00:00:06.400" end="00:00:07.300" style="ar">اذهبي واغتسلي ثم ارتاحي قليلا.</p>
+    <p xml:id="EPISODE_6_22_0_0_2" begin="00:00:07.400" end="00:00:09.300" style="ar">حسنا، سأذهب للاستحمام.</p>
+    <p xml:id="EPISODE_6_22_0_0_3" begin="00:00:14.800" end="00:00:16.600" style="ar">هل لديك لحظة؟</p>
+    <p xml:id="EPISODE_6_22_0_0_4" begin="00:00:17.800" end="00:00:18.400" style="ar">أوه...</p>
+    <p xml:id="EPISODE_6_22_0_0_5" begin="00:00:19.000" end="00:00:20.400" style="ar">أردت أن تتحدثي اليوم.</p>
+  </div></body>
+</tt>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_5_15_0_1_0" begin="00:00:02.400" end="00:00:03.600" style="ar">لماذا أنت هنا في الخارج؟</p>
+    <p xml:id="SELECT_5_15_0_1_1" begin="00:00:04.200" end="00:00:05.500" style="ar">إنه أمر محبط.</p>
+    <p xml:id="SELECT_5_15_0_1_2" begin="00:00:06.100" end="00:00:07.500" style="ar">هل هذا صحيح؟</p>
+    <p xml:id="SELECT_5_15_0_1_3" begin="00:00:07.500" end="00:00:09.600" style="ar">لقد أحببت دائما المجيء إلى هنا.</p>
+    <p xml:id="SELECT_5_15_0_1_4" begin="00:00:09.900" end="00:00:11.700" style="ar">قلت إنه يساعدك على التنفس.</p>
+    <p xml:id="SELECT_5_15_0_1_5" begin="00:00:12.100" end="00:00:13.100" style="ar">أعطني يدك.</p>
+    <p xml:id="SELECT_5_15_0_1_6" begin="00:00:13.600" end="00:00:14.500" style="ar">يدي؟</p>
+    <p xml:id="SELECT_5_15_0_1_7" begin="00:00:14.500" end="00:00:16.500" style="ar">هيا، أعطني يدك.</p>
+    <p xml:id="SELECT_5_15_0_1_8" begin="00:00:21.800" end="00:00:22.900" style="ar">صحيح.</p>
+    <p xml:id="SELECT_5_15_0_1_9" begin="00:00:24.000" end="00:00:24.700" style="ar">أظن</p>
+    <p xml:id="SELECT_5_15_0_1_10" begin="00:00:24.700" end="00:00:26.800" style="ar">أنا حقا معجب بك.</p>
+    <p xml:id="SELECT_5_15_0_1_11" begin="00:00:26.800" end="00:00:27.800" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_5_15_0_1_12" begin="00:00:29.500" end="00:00:31.200" style="ar">لو لم أفعل هذا</p>
+    <p xml:id="SELECT_5_15_0_1_13" begin="00:00:31.200" end="00:00:33.000" style="ar">كنا سنبقى أصدقاء إلى الأبد.</p>
+    <p xml:id="SELECT_5_15_0_1_14" begin="00:00:33.800" end="00:00:35.700" style="ar">سأزور منزلك في بعض الأحيان</p>
+    <p xml:id="SELECT_5_15_0_1_15" begin="00:00:35.700" end="00:00:38.000" style="ar">وكنت تأتي إلى غرفة الكمبيوتر بين الحين والآخر.</p>
+    <p xml:id="SELECT_5_15_0_1_16" begin="00:00:38.800" end="00:00:41.400" style="ar">لكن أن أمسك يدك هكذا</p>
+    <p xml:id="SELECT_5_15_0_1_17" begin="00:00:41.400" end="00:00:42.700" style="ar">أشعر أن قلبي ينبض بسرعة...</p>
+    <p xml:id="SELECT_5_15_0_1_18" begin="00:00:43.600" end="00:00:45.200" style="ar">هذا ليس ما يشعر به الأصدقاء، أليس كذلك؟</p>
+    <p xml:id="SELECT_5_15_0_1_19" begin="00:00:45.600" end="00:00:47.100" style="ar">مهلا، جو مال سوك...</p>
+    <p xml:id="SELECT_5_15_0_1_20" begin="00:00:47.800" end="00:00:48.800" style="ar">لا أعرف!</p>
+    <p xml:id="SELECT_5_15_0_1_21" begin="00:00:49.200" end="00:00:51.000" style="ar">لا أريد أن أكون مجرد صديق لك بعد الآن!</p>
+    <p xml:id="SELECT_5_15_0_1_22" begin="00:00:51.600" end="00:00:54.200" style="ar">مهلا، أنت صديقي الوحيد...!</p>
+    <p xml:id="SELECT_5_15_0_1_23" begin="00:00:54.600" end="00:00:56.500" style="ar">لا تجيب على أي شيء الآن.</p>
+    <p xml:id="SELECT_5_15_0_1_24" begin="00:00:57.800" end="00:00:58.500" style="ar">و...</p>
+    <p xml:id="SELECT_5_15_0_1_25" begin="00:00:58.500" end="00:01:01.000" style="ar">لديك مخاط على أنفك.</p>
+    <p xml:id="SELECT_5_15_0_1_26" begin="00:01:02.800" end="00:01:03.800" style="ar">مخاط؟</p>
+    <p xml:id="SELECT_5_15_0_1_27" begin="00:01:07.000" end="00:01:08.500" style="ar">حقا؟ يا إلهي...</p>
+    <p xml:id="SELECT_5_15_0_1_28" begin="00:01:08.500" end="00:01:10.400" style="ar">مال سوك ماذا...</p>
+  </div></body>
+</tt>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_21_0_2_0" begin="00:00:00.500" end="00:00:01.000" style="ar">واو، مستحيل!</p>
+    <p xml:id="SELECT_1_21_0_2_1" begin="00:00:01.600" end="00:00:02.800" style="ar">كيف التقيت بك بهذه الطريقة؟</p>
+    <p xml:id="SELECT_1_21_0_2_2" begin="00:00:02.900" end="00:00:05.500" style="ar">لقد تعلمت كل حركات الرقص الخاصة بك!</p>
+    <p xml:id="SELECT_1_21_0_2_3" begin="00:00:05.500" end="00:00:06.800" style="ar">هل تريد أن ترى؟</p>
+    <p xml:id="SELECT_1_21_0_2_4" begin="00:00:06.800" end="00:00:10.800" style="ar">مثل قوس قزح في السماء الزرقاء، أذبني بعيدا</p>
+    <p xml:id="SELECT_1_21_0_2_5" begin="00:00:10.800" end="00:00:14.800" style="ar">آيس كريم فانيليا حلو حلو، كريم كريم</p>
+    <p xml:id="SELECT_1_21_0_2_6" begin="00:00:14.800" end="00:00:16.700" style="ar">أوه، شكرا...!</p>
+    <p xml:id="SELECT_1_21_0_2_7" begin="00:00:16.800" end="00:00:21.000" style="ar">لكنني لم أنته بعد! لم أنته بعد! أوه...!</p>
+    <p xml:id="SELECT_1_21_0_2_8" begin="00:00:24.000" end="00:00:28.300" style="ar">أين يمكن أن يكون~ لا أراه على الإطلاق~</p>
+    <p xml:id="SELECT_1_21_0_2_9" begin="00:00:30.500" end="00:00:31.900" style="ar">لا أستطيع العثور عليه~</p>
+    <p xml:id="SELECT_1_21_0_2_10" begin="00:00:32.600" end="00:00:34.500" style="ar">أين هو~</p>
+  </div></body>
+</tt>

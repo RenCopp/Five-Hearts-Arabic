@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_602_0" begin="00:00:03.500" end="00:00:06.200" style="ar">هل كتبت هذا حقا؟</p>
+    <p xml:id="OBJECT_602_1" begin="00:00:06.200" end="00:00:07.400" style="ar">أون بي، دعينا نتزوج بعد عشر سنوات - من يومان. (ملاحظة أعطاها يومان لأون بي عندما كانا طفلين.)</p>
+    <p xml:id="OBJECT_602_2" begin="00:00:07.400" end="00:00:10.300" style="ar">لا أتذكر أي شيء من ذلك...</p>
+  </div></body>
+</tt>

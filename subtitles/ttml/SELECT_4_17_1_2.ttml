@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_1_2_0" begin="00:00:00.600" end="00:00:01.800" style="ar">هل سبق لك أن كنت على الأرجوحة؟</p>
+    <p xml:id="SELECT_4_17_1_2_1" begin="00:00:01.800" end="00:00:05.200" style="ar">نعم! كنت أركبها في الملعب القريب من منزلي!</p>
+    <p xml:id="SELECT_4_17_1_2_2" begin="00:00:05.400" end="00:00:07.000" style="ar">هل تريدين مني أن أدفعك؟</p>
+    <p xml:id="SELECT_4_17_1_2_3" begin="00:00:07.000" end="00:00:08.700" style="ar">هاه؟ قد أكون ثقيلة...</p>
+    <p xml:id="SELECT_4_17_1_2_4" begin="00:00:08.700" end="00:00:09.600" style="ar">لا بأس!</p>
+    <p xml:id="SELECT_4_17_1_2_5" begin="00:00:13.500" end="00:00:14.500" style="ar">ها أنت ذا...</p>
+    <p xml:id="SELECT_4_17_1_2_6" begin="00:00:22.600" end="00:00:24.900" style="ar">واو، لقد مر وقت طويل منذ أن كنت في نهر هان...</p>
+    <p xml:id="SELECT_4_17_1_2_7" begin="00:00:26.100" end="00:00:27.000" style="ar">هاه؟</p>
+    <p xml:id="SELECT_4_17_1_2_8" begin="00:00:28.700" end="00:00:30.800" style="ar">ما بك؟ هل أنت بخير؟</p>
+    <p xml:id="SELECT_4_17_1_2_9" begin="00:00:30.800" end="00:00:32.900" style="ar">عذرا، لقد تشتت انتباهي! هل أنت بخير؟</p>
+    <p xml:id="SELECT_4_17_1_2_10" begin="00:00:32.900" end="00:00:36.500" style="ar">أوه، أنا بخير! أنا فقط خرقاء.</p>
+    <p xml:id="SELECT_4_17_1_2_11" begin="00:00:36.500" end="00:00:38.900" style="ar">إنه ليس خطؤك يا يومان!</p>
+  </div></body>
+</tt>

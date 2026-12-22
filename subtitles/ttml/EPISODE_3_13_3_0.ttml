@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_13_3_0_0" begin="00:00:03.040" end="00:00:04.100" style="ar">في الحقيقة...</p>
+    <p xml:id="EPISODE_3_13_3_0_1" begin="00:00:04.100" end="00:00:06.920" style="ar">لم أكن على وفاق مع الآخرين في الآونة الأخيرة،</p>
+    <p xml:id="EPISODE_3_13_3_0_2" begin="00:00:06.920" end="00:00:08.800" style="ar">وكنت خائفة من المجيء وحدي</p>
+    <p xml:id="EPISODE_3_13_3_0_3" begin="00:00:08.800" end="00:00:12.000" style="ar">لقد كذبت بشأن وجود مدير. عذرا يا يومان.</p>
+    <p xml:id="EPISODE_3_13_3_0_4" begin="00:00:12.500" end="00:00:13.700" style="ar">لا تقلق بشأن ذلك! أليس كثيرا</p>
+    <p xml:id="EPISODE_3_13_3_0_5" begin="00:00:13.900" end="00:00:17.900" style="ar">أن تنفق مين جونغ أموالها من عملها بدوام جزئي</p>
+    <p xml:id="EPISODE_3_13_3_0_6" begin="00:00:17.900" end="00:00:19.400" style="ar">على مصاريف المجموعة؟</p>
+    <p xml:id="EPISODE_3_13_3_0_7" begin="00:00:19.400" end="00:00:20.600" style="ar">لا بأس، حقا.</p>
+    <p xml:id="EPISODE_3_13_3_0_8" begin="00:00:21.300" end="00:00:23.200" style="ar">شكرا على الملابس!</p>
+    <p xml:id="EPISODE_3_13_3_0_9" begin="00:00:23.200" end="00:00:25.050" style="ar">دعني أشتري لك قهوة!</p>
+    <p xml:id="EPISODE_3_13_3_0_10" begin="00:00:25.100" end="00:00:26.400" style="ar">هذا يبدو رائعا، هاها.</p>
+    <p xml:id="EPISODE_3_13_3_0_11" begin="00:00:26.900" end="00:00:27.700" style="ar">أوه...</p>
+    <p xml:id="EPISODE_3_13_3_0_12" begin="00:00:28.900" end="00:00:31.500" style="ar">ألست مينغ مينغ من فرقة ميلك جيرلز؟</p>
+    <p xml:id="EPISODE_3_13_3_0_13" begin="00:00:34.500" end="00:00:35.300" style="ar">أوه...</p>
+    <p xml:id="EPISODE_3_13_3_0_14" begin="00:00:35.300" end="00:00:37.900" style="ar">نعم، هذا أنا! مرحبا~</p>
+    <p xml:id="EPISODE_3_13_3_0_15" begin="00:00:39.500" end="00:00:40.700" style="ar">واو..</p>
+    <p xml:id="EPISODE_3_13_3_0_16" begin="00:00:41.000" end="00:00:42.350" style="ar">شكرا لأنك رددت تحيتي...</p>
+    <p xml:id="EPISODE_3_13_3_0_17" begin="00:00:43.400" end="00:00:44.500" style="ar">كان ينبغي لي أن أحييك في وقت سابق...</p>
+    <p xml:id="EPISODE_3_13_3_0_18" begin="00:00:44.600" end="00:00:45.000" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_3_13_3_0_19" begin="00:00:47.000" end="00:00:48.900" style="ar">أوه...</p>
+    <p xml:id="EPISODE_3_13_3_0_20" begin="00:00:48.900" end="00:00:51.000" style="ar">هل يمكننا التقاط صورة معا؟</p>
+  </div></body>
+</tt>

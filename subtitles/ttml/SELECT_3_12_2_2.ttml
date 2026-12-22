@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_12_2_2_0" begin="00:00:05.000" end="00:00:07.100" style="ar">ماذا تنظر إليه!</p>
+    <p xml:id="SELECT_3_12_2_2_1" begin="00:00:07.800" end="00:00:09.700" style="ar">هنا، خذ هذا...</p>
+    <p xml:id="SELECT_3_12_2_2_2" begin="00:00:10.800" end="00:00:11.600" style="ar">أنا آسف...</p>
+    <p xml:id="SELECT_3_12_2_2_3" begin="00:00:11.600" end="00:00:15.000" style="ar">أردت أن أعرض لكم الممارسة اليوم...</p>
+    <p xml:id="SELECT_3_12_2_2_4" begin="00:00:15.000" end="00:00:16.000" style="ar">لا تعتذر!</p>
+    <p xml:id="SELECT_3_12_2_2_5" begin="00:00:16.600" end="00:00:18.300" style="ar">هل هم دائما هكذا؟؟</p>
+    <p xml:id="SELECT_3_12_2_2_6" begin="00:00:18.800" end="00:00:21.800" style="ar">لماذا؟ أوه..! هنا...</p>
+    <p xml:id="SELECT_3_12_2_2_7" begin="00:00:22.100" end="00:00:24.400" style="ar">سأغير ملابسي بسرعة!</p>
+  </div></body>
+</tt>

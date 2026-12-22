@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_01_0_0_0" begin="00:00:01.900" end="00:00:03.700" style="ar">انظر إلى هذا، لقد اهترأ كله بالفعل.</p>
+    <p xml:id="EPISODE_6_01_0_0_1" begin="00:00:05.300" end="00:00:09.100" style="ar">انظر، انظر! قلت إنك ستزيله خلال يومين، لكنه لا يزال موجودا!</p>
+    <p xml:id="EPISODE_6_01_0_0_2" begin="00:00:09.300" end="00:00:11.500" style="ar">أوف، سأخلعه الآن...</p>
+    <p xml:id="EPISODE_6_01_0_0_3" begin="00:00:11.800" end="00:00:14.900" style="ar">حقا، ألا تعرف مدى أهمية الوعود؟</p>
+    <p xml:id="EPISODE_6_01_0_0_4" begin="00:00:16.600" end="00:00:18.400" style="ar">ما هو المهم بالنسبة لشخص مثلك؟</p>
+    <p xml:id="EPISODE_6_01_0_0_5" begin="00:00:18.600" end="00:00:19.300" style="ar">حسنا، بالنسبة لي...</p>
+  </div></body>
+</tt>

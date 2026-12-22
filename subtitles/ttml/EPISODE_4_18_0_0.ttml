@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_18_0_0_0" begin="00:00:05.500" end="00:00:06.300" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_4_18_0_0_1" begin="00:00:06.500" end="00:00:07.170" style="ar">أوه!</p>
+    <p xml:id="EPISODE_4_18_0_0_2" begin="00:00:07.170" end="00:00:08.160" style="ar">مال سوك؟</p>
+    <p xml:id="EPISODE_4_18_0_0_3" begin="00:00:08.600" end="00:00:10.000" style="ar">هاه...؟ تلك الفتاة من الأمس؟</p>
+    <p xml:id="EPISODE_4_18_0_0_4" begin="00:00:12.700" end="00:00:14.200" style="ar">لماذا هي مختبئة عني؟</p>
+    <p xml:id="EPISODE_4_18_0_0_5" begin="00:00:14.700" end="00:00:15.800" style="ar">ماذا فعلت حتى؟ لا يصدق.</p>
+    <p xml:id="EPISODE_4_18_0_0_6" begin="00:00:15.800" end="00:00:18.300" style="ar">هيا، إن لم يكن لديك ما تفعله، هل ترغب في الذهاب معي إلى مقهى الكمبيوتر؟</p>
+    <p xml:id="EPISODE_4_18_0_0_7" begin="00:00:20.500" end="00:00:22.800" style="ar">هل يجب علينا أن نذهب...؟</p>
+  </div></body>
+</tt>

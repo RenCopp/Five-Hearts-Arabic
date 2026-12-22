@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_07_0_3_0" begin="00:00:01.100" end="00:00:03.300" style="ar">أنا لست جيدة في التنظيف...</p>
+    <p xml:id="SELECT_1_07_0_3_1" begin="00:00:03.300" end="00:00:04.400" style="ar">لذا، لا بأس...</p>
+    <p xml:id="SELECT_1_07_0_3_2" begin="00:00:04.800" end="00:00:06.700" style="ar">أنت رجل، أظهر بعض الشجاعة.</p>
+    <p xml:id="SELECT_1_07_0_3_3" begin="00:00:07.000" end="00:00:07.700" style="ar">هاه؟</p>
+    <p xml:id="SELECT_1_07_0_3_4" begin="00:00:08.200" end="00:00:10.000" style="ar">لا بأس...</p>
+    <p xml:id="SELECT_1_07_0_3_5" begin="00:00:10.000" end="00:00:14.300" style="ar">هل أصبتك؟ اعتدل!</p>
+    <p xml:id="SELECT_1_07_0_3_6" begin="00:00:14.400" end="00:00:17.600" style="ar">يا رجل، لماذا تخيف الطفل؟ توقف عن هذا!</p>
+    <p xml:id="SELECT_1_07_0_3_7" begin="00:00:18.200" end="00:00:19.900" style="ar">خذ هذا واخرج.</p>
+    <p xml:id="SELECT_1_07_0_3_8" begin="00:00:20.100" end="00:00:23.900" style="ar">شكرا لك، مال سوك، أنا خارج من هنا!</p>
+  </div></body>
+</tt>

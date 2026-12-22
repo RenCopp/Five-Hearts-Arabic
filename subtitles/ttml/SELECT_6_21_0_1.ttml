@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_6_21_0_1_0" begin="00:00:00.700" end="00:00:02.800" style="ar">هل هي جميلة حقا؟</p>
+    <p xml:id="SELECT_6_21_0_1_1" begin="00:00:03.200" end="00:00:04.600" style="ar">نعم! جميلة جدا! إنها رائعة!</p>
+    <p xml:id="SELECT_6_21_0_1_2" begin="00:00:04.600" end="00:00:06.700" style="ar">هممم... حقا؟ يبدو أنها لن تستسلم؟</p>
+    <p xml:id="SELECT_6_21_0_1_3" begin="00:00:07.300" end="00:00:10.300" style="ar">لا، على الإطلاق.</p>
+    <p xml:id="SELECT_6_21_0_1_4" begin="00:00:10.500" end="00:00:11.800" style="ar">همم...</p>
+    <p xml:id="SELECT_6_21_0_1_5" begin="00:00:12.400" end="00:00:13.300" style="ar">حقا؟ حسنا...</p>
+    <p xml:id="SELECT_6_21_0_1_6" begin="00:00:14.400" end="00:00:16.800" style="ar">هل فكرت في مقابلة شخص آخر؟</p>
+    <p xml:id="SELECT_6_21_0_1_7" begin="00:00:16.800" end="00:00:18.200" style="ar">أنا محبط جدا! أريد فقط بعض الحليب!</p>
+    <p xml:id="SELECT_6_21_0_1_8" begin="00:00:20.000" end="00:00:21.000" style="ar">مهلا...انتظر!</p>
+    <p xml:id="SELECT_6_21_0_1_9" begin="00:00:21.500" end="00:00:22.800" style="ar">مهلا، جو أون بي!</p>
+    <p xml:id="SELECT_6_21_0_1_10" begin="00:00:23.000" end="00:00:24.300" style="ar">انتظر!</p>
+  </div></body>
+</tt>

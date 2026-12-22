@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_202_0" begin="00:00:00.800" end="00:00:02.000" style="ar">مرحبا!</p>
+    <p xml:id="OBJECT_202_1" begin="00:00:02.000" end="00:00:03.900" style="ar">...</p>
+    <p xml:id="OBJECT_202_2" begin="00:00:03.900" end="00:00:05.500" style="ar">مرحبا يا سونباي!</p>
+    <p xml:id="OBJECT_202_3" begin="00:00:06.600" end="00:00:07.800" style="ar">ماذا قلت؟</p>
+    <p xml:id="OBJECT_202_4" begin="00:00:07.800" end="00:00:10.700" style="ar">أوه، أنا يومان، ابتداء من اليوم!</p>
+    <p xml:id="OBJECT_202_5" begin="00:00:10.700" end="00:00:13.200" style="ar">أوه، أنت الموظف الجديد~ مرحبا~</p>
+    <p xml:id="OBJECT_202_6" begin="00:00:13.200" end="00:00:15.500" style="ar">سأعمل بجد وأتعلم منك!</p>
+    <p xml:id="OBJECT_202_7" begin="00:00:16.600" end="00:00:18.900" style="ar">لكن هذه ليست مدرسة، بل شركة، أليس كذلك؟</p>
+    <p xml:id="OBJECT_202_8" begin="00:00:19.300" end="00:00:22.300" style="ar">نعم... أنا مشغول نوعا ما الآن.</p>
+    <p xml:id="OBJECT_202_9" begin="00:00:22.300" end="00:00:24.200" style="ar">أوه، أنا آسف!</p>
+    <p xml:id="OBJECT_202_10" begin="00:00:24.200" end="00:00:24.800" style="ar">بالمناسبة.</p>
+    <p xml:id="OBJECT_202_11" begin="00:00:24.800" end="00:00:26.400" style="ar">من الآن فصاعدا، قم بإرسال الرسائل عبر دردشة الشركة.</p>
+    <p xml:id="OBJECT_202_12" begin="00:00:26.400" end="00:00:27.600" style="ar">لا تتحدث بصوت عال.</p>
+    <p xml:id="OBJECT_202_13" begin="00:00:28.500" end="00:00:29.500" style="ar">نعم...</p>
+  </div></body>
+</tt>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_31_1_3_0" begin="00:00:01.350" end="00:00:02.350" style="ar">مقاس...؟</p>
+    <p xml:id="SELECT_2_31_1_3_1" begin="00:00:04.300" end="00:00:05.400" style="ar">امزح فقط~...</p>
+    <p xml:id="SELECT_2_31_1_3_2" begin="00:00:05.400" end="00:00:07.000" style="ar">حقا؟</p>
+    <p xml:id="SELECT_2_31_1_3_3" begin="00:00:07.000" end="00:00:08.000" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_2_31_1_3_4" begin="00:00:08.300" end="00:00:10.200" style="ar">أنا أحب الأشياء الكبيرة.</p>
+    <p xml:id="SELECT_2_31_1_3_5" begin="00:00:10.200" end="00:00:12.900" style="ar">هل هناك شيء يمكن أن يتغلب علي؟</p>
+    <p xml:id="SELECT_2_31_1_3_6" begin="00:00:13.300" end="00:00:16.400" style="ar">واو، عندما تقول &quot;أن يتغلب علي&quot;، هل تقصد...</p>
+    <p xml:id="SELECT_2_31_1_3_7" begin="00:00:17.000" end="00:00:18.000" style="ar">أوه، توقف!</p>
+    <p xml:id="SELECT_2_31_1_3_8" begin="00:00:18.000" end="00:00:19.700" style="ar">أقصد الأيدي الكبيرة!</p>
+    <p xml:id="SELECT_2_31_1_3_9" begin="00:00:19.900" end="00:00:24.500" style="ar">يداي كبيرتان، لذلك أحتاج إلى شخص لديه يدين أكبر.</p>
+    <p xml:id="SELECT_2_31_1_3_10" begin="00:00:26.200" end="00:00:28.000" style="ar">أرني يديك.</p>
+    <p xml:id="SELECT_2_31_1_3_11" begin="00:00:30.000" end="00:00:31.000" style="ar">أوه، حسنا...</p>
+    <p xml:id="SELECT_2_31_1_3_12" begin="00:00:32.200" end="00:00:34.300" style="ar">لماذا يديك هكذا؟</p>
+    <p xml:id="SELECT_2_31_1_3_13" begin="00:00:34.700" end="00:00:35.500" style="ar">ماذا تقصد؟</p>
+    <p xml:id="SELECT_2_31_1_3_14" begin="00:00:36.900" end="00:00:38.500" style="ar">بصراحة، أنا فقط لا أريد</p>
+    <p xml:id="SELECT_2_31_1_3_15" begin="00:00:39.600" end="00:00:41.900" style="ar">أي شخص مثل والدي.</p>
+    <p xml:id="SELECT_2_31_1_3_16" begin="00:00:42.500" end="00:00:46.200" style="ar">معظم الناس يريدون شخصا مثل والدهم.</p>
+    <p xml:id="SELECT_2_31_1_3_17" begin="00:00:46.200" end="00:00:47.400" style="ar">لقد انتهيت من الأكل!</p>
+    <p xml:id="SELECT_2_31_1_3_18" begin="00:00:48.750" end="00:00:50.300" style="ar">شكرا على الوجبة، يومان.</p>
+    <p xml:id="SELECT_2_31_1_3_19" begin="00:00:51.000" end="00:00:53.000" style="ar">واعتن بهذا المنزل المشترك من الآن فصاعدا.</p>
+  </div></body>
+</tt>

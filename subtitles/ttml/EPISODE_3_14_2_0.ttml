@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_14_2_0_0" begin="00:00:04.000" end="00:00:05.500" style="ar">هاه؟ ماذا يحدث!</p>
+    <p xml:id="EPISODE_3_14_2_0_1" begin="00:00:08.400" end="00:00:10.000" style="ar">ماذا؟ هل تعرفهم؟</p>
+    <p xml:id="EPISODE_3_14_2_0_2" begin="00:00:10.200" end="00:00:11.300" style="ar">لا؟</p>
+    <p xml:id="EPISODE_3_14_2_0_3" begin="00:00:11.300" end="00:00:14.100" style="ar">لكن أعتقد أنني رأيت هذا الشخص هذا الصباح أيضا...</p>
+    <p xml:id="EPISODE_3_14_2_0_4" begin="00:00:14.100" end="00:00:15.100" style="ar">أوه حقا؟</p>
+    <p xml:id="EPISODE_3_14_2_0_5" begin="00:00:15.800" end="00:00:17.600" style="ar">لا ينبغي لكما البقاء بالخارج لوقت متأخر.</p>
+    <p xml:id="EPISODE_3_14_2_0_6" begin="00:00:17.600" end="00:00:19.700" style="ar">إذا كنتما ستخرجان في الليل، سآتيكما.</p>
+    <p xml:id="EPISODE_3_14_2_0_7" begin="00:00:20.300" end="00:00:22.300" style="ar">عن ماذا تتحدث بحق؟</p>
+    <p xml:id="EPISODE_3_14_2_0_8" begin="00:00:22.300" end="00:00:23.700" style="ar">هل تعتقد أنني طفل؟</p>
+    <p xml:id="EPISODE_3_14_2_0_9" begin="00:00:27.100" end="00:00:28.600" style="ar">هذا يشبه يومان كثيرا-دائما ما يسهر على مصلحتنا!</p>
+    <p xml:id="EPISODE_3_14_2_0_10" begin="00:00:29.100" end="00:00:30.400" style="ar">ولكن بجدية، أون بي...</p>
+    <p xml:id="EPISODE_3_14_2_0_11" begin="00:00:30.400" end="00:00:32.800" style="ar">إذا اكتشف أمي وأبي الأمر هذه المرة، فلن أتمكن حقا من التغطية عليك.</p>
+    <p xml:id="EPISODE_3_14_2_0_12" begin="00:00:34.100" end="00:00:35.300" style="ar">أوف، أنا حقا بحاجة إلى مشروب...</p>
+    <p xml:id="EPISODE_3_14_2_0_13" begin="00:00:36.500" end="00:00:37.200" style="ar">مشروبات؟</p>
+    <p xml:id="EPISODE_3_14_2_0_14" begin="00:00:37.500" end="00:00:38.500" style="ar">يبدو جيدا!</p>
+    <p xml:id="EPISODE_3_14_2_0_15" begin="00:00:38.500" end="00:00:40.000" style="ar">أوبا، هل نذهب لشرب شيء ما؟</p>
+  </div></body>
+</tt>

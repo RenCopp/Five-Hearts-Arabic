@@ -1,0 +1,21 @@
+Five Hearts Under One Roof - Arabic Localization Patch
+=======================================================
+
+This installer adds an unofficial, non-destructive Arabic (MSA) localization
+patch to your existing copy of Five Hearts Under One Roof (Steam AppID 3021100).
+
+* No original game files are modified or redistributed. The patch only adds a
+  BepInEx loader and the FiveHeartsArabic plugin (runtime data, fonts, DLL).
+* The localized text, glossary, TMX, LQA reports and tooling in this package
+  are provided free of charge for personal use with a legitimately owned copy
+  of the game.
+* Third-party components included unmodified:
+  - BepInEx 5.4.23.6 (LGPL-2.1) - https://github.com/BepInEx/BepInEx
+  - Harmony / 0Harmony (MIT), bundled with BepInEx
+  - Noto Sans Arabic fonts (SIL Open Font License 1.1) - see OFL.txt
+* Game content, characters and media remain the property of their respective
+  rights holders. This package is not affiliated with or endorsed by them.
+
+To uninstall: use "Apps & features" / the Start Menu uninstaller, or run
+rollback.ps1 from the installed ArabicLocalization folder. Disabling the
+plugin is reversible and leaves your game exactly as before installation.

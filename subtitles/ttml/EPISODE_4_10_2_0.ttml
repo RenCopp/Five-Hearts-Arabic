@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_10_2_0_0" begin="00:00:01.600" end="00:00:03.400" style="ar">أون بي، هل أنت بخير؟ ماذا يحدث؟</p>
+    <p xml:id="EPISODE_4_10_2_0_1" begin="00:00:03.600" end="00:00:04.700" style="ar">ماذا يحدث؟؟</p>
+    <p xml:id="EPISODE_4_10_2_0_2" begin="00:00:04.800" end="00:00:07.200" style="ar">رأسي يؤلمني، ماذا يحدث؟</p>
+    <p xml:id="EPISODE_4_10_2_0_3" begin="00:00:07.200" end="00:00:08.300" style="ar">أختي، أوبا يتصرف بغرابة</p>
+    <p xml:id="EPISODE_4_10_2_0_4" begin="00:00:08.500" end="00:00:09.900" style="ar">وهذه الفتاة أيضا!!!</p>
+    <p xml:id="EPISODE_4_10_2_0_5" begin="00:00:10.000" end="00:00:11.700" style="ar">ما الأمر مع هذه الغرفة!</p>
+    <p xml:id="EPISODE_4_10_2_0_6" begin="00:00:11.700" end="00:00:12.700" style="ar">ومن هو هذا الشخص؟</p>
+    <p xml:id="EPISODE_4_10_2_0_7" begin="00:00:12.900" end="00:00:15.300" style="ar">أليس هذه هي الغرفة التي لا يمكننا الدخول إليها؟</p>
+    <p xml:id="EPISODE_4_10_2_0_8" begin="00:00:15.600" end="00:00:18.000" style="ar">أليس هذا هو لعبة الديناصور التي فقدتها منذ زمن طويل؟</p>
+    <p xml:id="EPISODE_4_10_2_0_9" begin="00:00:18.500" end="00:00:20.700" style="ar">ولماذا لديها صورة عائلتك؟</p>
+    <p xml:id="EPISODE_4_10_2_0_10" begin="00:00:20.800" end="00:00:22.400" style="ar">أرجوك أعدها، فهي مهمة لي.</p>
+    <p xml:id="EPISODE_4_10_2_0_11" begin="00:00:23.000" end="00:00:25.000" style="ar">أليست هذه القفازات خاصة بيومان أيضا؟</p>
+    <p xml:id="EPISODE_4_10_2_0_12" begin="00:00:25.100" end="00:00:27.900" style="ar">لا تلمسها! إنها مهمة. / ماذا... حقا؟</p>
+    <p xml:id="EPISODE_4_10_2_0_13" begin="00:00:28.400" end="00:00:29.500" style="ar">من فضلك غادر...</p>
+    <p xml:id="EPISODE_4_10_2_0_14" begin="00:00:30.200" end="00:00:31.200" style="ar">الجميع، من فضلكم غادروا...</p>
+    <p xml:id="EPISODE_4_10_2_0_15" begin="00:00:31.300" end="00:00:34.200" style="ar">ما هذا؟ من الواضح أنه من أغراض يومان، لماذا تدعي أنه ملكها؟</p>
+    <p xml:id="EPISODE_4_10_2_0_16" begin="00:00:35.000" end="00:00:36.700" style="ar">الجميع، دعونا نغادر!</p>
+    <p xml:id="EPISODE_4_10_2_0_17" begin="00:00:37.000" end="00:00:38.000" style="ar">نعم، لنخرج! اخرج! اخرج!</p>
+  </div></body>
+</tt>

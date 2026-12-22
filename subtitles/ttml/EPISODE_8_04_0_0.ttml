@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_8_04_0_0_0" begin="00:00:00.300" end="00:00:02.700" style="ar">لماذا أنا؟</p>
+    <p xml:id="EPISODE_8_04_0_0_1" begin="00:00:03.600" end="00:00:07.000" style="ar">أعني، هناك الكثير من النجمات الجميلات والموهوبات...</p>
+    <p xml:id="EPISODE_8_04_0_0_2" begin="00:00:07.100" end="00:00:08.800" style="ar">لماذا اخترت أن تحبني؟</p>
+  </div></body>
+</tt>

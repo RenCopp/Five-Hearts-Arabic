@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ENDING_5_16_4_0_0" begin="00:00:01.000" end="00:00:02.800" style="ar">سيونغ يي! هل أنت هناك؟</p>
+    <p xml:id="ENDING_5_16_4_0_1" begin="00:00:03.500" end="00:00:06.200" style="ar">سيونغ يي؟ سأدخل، حسنا؟</p>
+    <p xml:id="ENDING_5_16_4_0_2" begin="00:00:10.300" end="00:00:11.300" style="ar">سيونغ يي؟</p>
+    <p xml:id="ENDING_5_16_4_0_3" begin="00:00:12.000" end="00:00:14.000" style="ar">ما الأمر مع تلك الملابس؟</p>
+    <p xml:id="ENDING_5_16_4_0_4" begin="00:00:14.000" end="00:00:14.800" style="ar">أوه؟</p>
+    <p xml:id="ENDING_5_16_4_0_5" begin="00:00:15.300" end="00:00:16.500" style="ar">محفظة مال سوك.</p>
+    <p xml:id="ENDING_5_16_4_0_6" begin="00:00:17.300" end="00:00:18.300" style="ar">اللعنة...</p>
+    <p xml:id="ENDING_5_16_4_0_7" begin="00:00:19.900" end="00:00:22.200" style="ar">سيونغ يي؟ سيونغ يي!</p>
+    <p xml:id="ENDING_5_16_4_0_8" begin="00:00:25.400" end="00:00:26.900" style="ar">أين ذهبت؟</p>
+    <p xml:id="ENDING_5_16_4_0_9" begin="00:00:27.900" end="00:00:29.300" style="ar">هل كانت لصة طيلة هذا الوقت؟</p>
+    <p xml:id="ENDING_5_16_4_0_10" begin="00:00:41.000" end="00:00:46.300" style="ar">[مطلوب / سيونغ يي (23 سنة)]</p>
+  </div></body>
+</tt>

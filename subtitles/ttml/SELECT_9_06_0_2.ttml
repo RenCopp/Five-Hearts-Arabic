@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_9_06_0_2_0" begin="00:00:00.500" end="00:00:02.200" style="ar">وجوههم جميلة حقا أيضا.</p>
+    <p xml:id="SELECT_9_06_0_2_1" begin="00:00:02.600" end="00:00:04.000" style="ar">نعم نعم</p>
+    <p xml:id="SELECT_9_06_0_2_2" begin="00:00:04.300" end="00:00:07.800" style="ar">حتى لو كانت شخصيتهم غريبة بعض الشيء، فهم جذابون بلا شك.</p>
+    <p xml:id="SELECT_9_06_0_2_3" begin="00:00:10.100" end="00:00:13.000" style="ar">هذا ما سمعت الناس يقولونه!</p>
+    <p xml:id="SELECT_9_06_0_2_4" begin="00:00:14.200" end="00:00:16.500" style="ar">لذا فأنا لست الوحيد الذي يعتقد ذلك.</p>
+    <p xml:id="SELECT_9_06_0_2_5" begin="00:00:16.600" end="00:00:18.200" style="ar">أنت صادق بشكل منعش.</p>
+    <p xml:id="SELECT_9_06_0_2_6" begin="00:00:18.500" end="00:00:20.800" style="ar">هل هذا ما يسمونه الجيل زد؟</p>
+  </div></body>
+</tt>

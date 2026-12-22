@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_02_0_0_0" begin="00:00:03.800" end="00:00:05.600" style="ar">أين هم...</p>
+    <p xml:id="EPISODE_2_02_0_0_1" begin="00:00:14.300" end="00:00:16.000" style="ar">آآآآه!!!!!!</p>
+    <p xml:id="EPISODE_2_02_0_0_2" begin="00:00:16.000" end="00:00:17.100" style="ar">آآآآه!!!!</p>
+    <p xml:id="EPISODE_2_02_0_0_3" begin="00:00:19.260" end="00:00:20.000" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_2_02_0_0_4" begin="00:00:20.900" end="00:00:22.000" style="ar">مال سوك؟</p>
+    <p xml:id="EPISODE_2_02_0_0_5" begin="00:00:22.500" end="00:00:24.100" style="ar">لماذا تؤرجحين تلك المكنسة في كل مكان؟!</p>
+    <p xml:id="EPISODE_2_02_0_0_6" begin="00:00:24.100" end="00:00:26.000" style="ar">اعتقدت أنك لص!</p>
+    <p xml:id="EPISODE_2_02_0_0_7" begin="00:00:26.500" end="00:00:29.000" style="ar">لقد أرعبتني حتى الموت.../لماذا تركت الباب مفتوحا؟!؟!</p>
+    <p xml:id="EPISODE_2_02_0_0_8" begin="00:00:29.300" end="00:00:31.500" style="ar">اعتقدت أن هناك لص في المنزل...</p>
+    <p xml:id="EPISODE_2_02_0_0_9" begin="00:00:31.600" end="00:00:33.500" style="ar">هل تركت الباب مفتوحا عندما دخلت؟</p>
+    <p xml:id="EPISODE_2_02_0_0_10" begin="00:00:33.600" end="00:00:36.100" style="ar">م-متى وصلت إلى هنا؟</p>
+    <p xml:id="EPISODE_2_02_0_0_11" begin="00:00:36.000" end="00:00:38.400" style="ar">لقد أتيت مباشرة بعد الانتهاء من وظيفتي بدوام جزئي</p>
+    <p xml:id="EPISODE_2_02_0_0_12" begin="00:00:38.400" end="00:00:41.300" style="ar">أردت أن نشرب كأسا من البيرة لأنك نجحت في المقابلة.</p>
+    <p xml:id="EPISODE_2_02_0_0_13" begin="00:00:44.500" end="00:00:47.500" style="ar">ما هذا؟ هل هذا هو القرص المضغوط الموقع؟</p>
+    <p xml:id="EPISODE_2_02_0_0_14" begin="00:00:47.800" end="00:00:49.500" style="ar">من مينغ مينغ؟</p>
+    <p xml:id="EPISODE_2_02_0_0_15" begin="00:00:50.100" end="00:00:51.600" style="ar">لا أعلم، لكنني لا أشعر بأي ألفة تجاهها.</p>
+    <p xml:id="EPISODE_2_02_0_0_16" begin="00:00:51.900" end="00:00:52.900" style="ar">حقا؟</p>
+    <p xml:id="EPISODE_2_02_0_0_17" begin="00:00:53.200" end="00:00:55.300" style="ar">ألا تحب الفتيات عادة الفتيات الجميلات؟</p>
+    <p xml:id="EPISODE_2_02_0_0_18" begin="00:00:55.200" end="00:00:57.500" style="ar">ما الجميل فيها؟!</p>
+    <p xml:id="EPISODE_2_02_0_0_19" begin="00:00:57.600" end="00:00:59.500" style="ar">لكنها جميلة حقا!</p>
+    <p xml:id="EPISODE_2_02_0_0_20" begin="00:00:59.500" end="00:01:00.000" style="ar">أوه، صحيح.</p>
+    <p xml:id="EPISODE_2_02_0_0_21" begin="00:01:00.000" end="00:01:03.700" style="ar">لقد التقيت مينغ مينغ في وقت سابق!</p>
+    <p xml:id="EPISODE_2_02_0_0_22" begin="00:01:04.000" end="00:01:07.000" style="ar">توقف عن قول الهراء.</p>
+    <p xml:id="EPISODE_2_02_0_0_23" begin="00:01:06.500" end="00:01:07.780" style="ar">أنا جاد جدا...</p>
+    <p xml:id="EPISODE_2_02_0_0_24" begin="00:01:07.780" end="00:01:09.600" style="ar">كانت ترتدي قبعة ثم طارت...</p>
+    <p xml:id="EPISODE_2_02_0_0_25" begin="00:01:09.600" end="00:01:12.200" style="ar">يومان، عد إلى الواقع!</p>
+    <p xml:id="EPISODE_2_02_0_0_26" begin="00:01:13.000" end="00:01:14.500" style="ar">إلى متى ستعيش في الأحلام؟</p>
+    <p xml:id="EPISODE_2_02_0_0_27" begin="00:01:14.500" end="00:01:16.130" style="ar">أنا جاد!</p>
+    <p xml:id="EPISODE_2_02_0_0_28" begin="00:01:16.130" end="00:01:18.900" style="ar">قلت إنها كانت ترتدي قبعة فطارت!</p>
+    <p xml:id="EPISODE_2_02_0_0_29" begin="00:01:19.000" end="00:01:20.400" style="ar">وكانت حقا مينغ مينغ!</p>
+  </div></body>
+</tt>

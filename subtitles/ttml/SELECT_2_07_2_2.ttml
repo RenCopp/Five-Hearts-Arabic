@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_07_2_2_0" begin="00:00:04.700" end="00:00:06.400" style="ar">مهلا، ماذا تفعل! هل أنت مجنون؟</p>
+    <p xml:id="SELECT_2_07_2_2_1" begin="00:00:06.400" end="00:00:07.000" style="ar">هاه؟</p>
+    <p xml:id="SELECT_2_07_2_2_2" begin="00:00:07.400" end="00:00:08.700" style="ar">إنه 400 دولار أمريكي في الشهر.</p>
+    <p xml:id="SELECT_2_07_2_2_3" begin="00:00:08.900" end="00:00:10.700" style="ar">لا يهمني~ ليس لدي المال!</p>
+    <p xml:id="SELECT_2_07_2_2_4" begin="00:00:10.700" end="00:00:13.300" style="ar">هذا المكان قريب من كل شيء، وأنا أحب هذا المكان حقا.</p>
+  </div></body>
+</tt>

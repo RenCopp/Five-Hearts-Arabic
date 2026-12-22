@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_3_2_0" begin="00:00:00.700" end="00:00:03.300" style="ar">يبدو الأمر وكأنه نزهة، إنه مثير.</p>
+    <p xml:id="SELECT_4_17_3_2_1" begin="00:00:03.800" end="00:00:04.700" style="ar">نزهة...؟</p>
+    <p xml:id="SELECT_4_17_3_2_2" begin="00:00:04.700" end="00:00:06.300" style="ar">ما هي النزهة؟</p>
+    <p xml:id="SELECT_4_17_3_2_3" begin="00:00:06.300" end="00:00:07.200" style="ar">بالون؟</p>
+    <p xml:id="SELECT_4_17_3_2_4" begin="00:00:08.200" end="00:00:09.900" style="ar">الرامن أصبح طريا! تناوله بسرعة!</p>
+    <p xml:id="SELECT_4_17_3_2_5" begin="00:00:09.900" end="00:00:11.400" style="ar">شكرا على الطعام!</p>
+    <p xml:id="SELECT_4_17_3_2_6" begin="00:00:13.100" end="00:00:15.900" style="ar">بالمناسبة، كان هناك رجل أوقفني وقال،</p>
+    <p xml:id="SELECT_4_17_3_2_7" begin="00:00:16.300" end="00:00:18.800" style="ar">هل تريدين أن تأتي إلى بيتي لتناول الرامن؟</p>
+    <p xml:id="SELECT_4_17_3_2_8" begin="00:00:19.000" end="00:00:20.100" style="ar">أليس هو مجنونا!</p>
+    <p xml:id="SELECT_4_17_3_2_9" begin="00:00:21.900" end="00:00:22.900" style="ar">يومان</p>
+    <p xml:id="SELECT_4_17_3_2_10" begin="00:00:22.900" end="00:00:25.200" style="ar">ألا يمكننا أن نأكل الرامن في المنزل؟</p>
+    <p xml:id="SELECT_4_17_3_2_11" begin="00:00:25.200" end="00:00:26.000" style="ar">هاه؟</p>
+    <p xml:id="SELECT_4_17_3_2_12" begin="00:00:26.500" end="00:00:30.300" style="ar">أعني، لقد قلت أن تناول الرامن في المنزل كان مجنونا...</p>
+    <p xml:id="SELECT_4_17_3_2_13" begin="00:00:30.500" end="00:00:31.800" style="ar">حسنا... في الوقت الحاضر</p>
+    <p xml:id="SELECT_4_17_3_2_14" begin="00:00:31.800" end="00:00:35.000" style="ar">إنها عبارة تعني &quot;أريد أن أقضي المزيد من الوقت معك&quot;...</p>
+    <p xml:id="SELECT_4_17_3_2_15" begin="00:00:35.700" end="00:00:37.300" style="ar">أوه، فهمت!</p>
+    <p xml:id="SELECT_4_17_3_2_16" begin="00:00:37.300" end="00:00:40.700" style="ar">يومان، هل تريد أن تأكل الرامن في غرفتي لاحقا؟</p>
+  </div></body>
+</tt>

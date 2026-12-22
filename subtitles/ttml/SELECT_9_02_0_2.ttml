@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_9_02_0_2_0" begin="00:00:00.700" end="00:00:02.300" style="ar">ماذا؟ هيا، إنه فقط للمتعة، أليس كذلك؟</p>
+    <p xml:id="SELECT_9_02_0_2_1" begin="00:00:02.500" end="00:00:04.100" style="ar">الجميع يتصرفون بعفوية هذه الأيام، حتى مع رؤسائهم.</p>
+    <p xml:id="SELECT_9_02_0_2_2" begin="00:00:04.800" end="00:00:09.000" style="ar">دعونا نرى مدى &quot;المتعة&quot; خارج العمل.</p>
+    <p xml:id="SELECT_9_02_0_2_3" begin="00:00:11.200" end="00:00:12.100" style="ar">ماذا...</p>
+    <p xml:id="SELECT_9_02_0_2_4" begin="00:00:13.000" end="00:00:15.000" style="ar">أوف، يا له من تصرف متخلف.</p>
+  </div></body>
+</tt>

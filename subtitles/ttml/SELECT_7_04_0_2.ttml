@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_7_04_0_2_0" begin="00:00:00.700" end="00:00:03.000" style="ar">هل تتحدث عن ذلك الوقت عندما وصفتك ب&quot;العلامة السوداء&quot; وطلبت منك المغادرة؟</p>
+    <p xml:id="SELECT_7_04_0_2_1" begin="00:00:03.300" end="00:00:04.400" style="ar">هل قلت ذلك؟</p>
+    <p xml:id="SELECT_7_04_0_2_2" begin="00:00:04.700" end="00:00:06.000" style="ar">نعم، ألا تتذكر؟</p>
+    <p xml:id="SELECT_7_04_0_2_3" begin="00:00:06.000" end="00:00:08.700" style="ar">لقد طلبت مني أن أبتعد لأنني كنت &quot;علامة سوداء&quot;.</p>
+    <p xml:id="SELECT_7_04_0_2_4" begin="00:00:08.900" end="00:00:09.700" style="ar">تتذكر جيدا.</p>
+    <p xml:id="SELECT_7_04_0_2_5" begin="00:00:10.200" end="00:00:13.700" style="ar">إذن لماذا لا تستخدم تلك الذاكرة الحادة... لتتذكر مناسباتنا؟</p>
+    <p xml:id="SELECT_7_04_0_2_6" begin="00:00:14.200" end="00:00:18.400" style="ar">أحب ذلك عندما لا تنسى وتبذل جهدا.</p>
+  </div></body>
+</tt>

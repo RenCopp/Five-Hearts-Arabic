@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_501_0" begin="00:00:02.400" end="00:00:09.000" style="ar">واو، حصلت الجدة على موافقة من الرئيس. (هذا هو اقتراح استراتيجية العمل الذي كتبته الجدة.)</p>
+  </div></body>
+</tt>

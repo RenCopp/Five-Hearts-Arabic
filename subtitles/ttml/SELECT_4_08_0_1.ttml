@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_08_0_1_0" begin="00:00:00.300" end="00:00:01.900" style="ar">أوه، أون بي، هل أنت مستيقظة؟</p>
+    <p xml:id="SELECT_4_08_0_1_1" begin="00:00:01.900" end="00:00:02.850" style="ar">نعم.</p>
+    <p xml:id="SELECT_4_08_0_1_2" begin="00:00:02.850" end="00:00:04.200" style="ar">أوبا، ماذا تفعل ولا تنام؟</p>
+    <p xml:id="SELECT_4_08_0_1_3" begin="00:00:04.700" end="00:00:06.600" style="ar">هل نذهب إلى الداخل؟</p>
+    <p xml:id="SELECT_4_08_0_1_4" begin="00:00:06.600" end="00:00:07.300" style="ar">تمام.</p>
+    <p xml:id="SELECT_4_08_0_1_5" begin="00:00:09.900" end="00:00:10.800" style="ar">هل أنت بخير؟</p>
+    <p xml:id="SELECT_4_08_0_1_6" begin="00:00:11.200" end="00:00:12.200" style="ar">آسف...</p>
+    <p xml:id="SELECT_4_08_0_1_7" begin="00:00:12.200" end="00:00:14.700" style="ar">أشعر بالتوتر قليلا عندما أكون بين الناس...</p>
+    <p xml:id="SELECT_4_08_0_1_8" begin="00:00:14.700" end="00:00:15.700" style="ar">أوه...</p>
+    <p xml:id="SELECT_4_08_0_1_9" begin="00:00:19.200" end="00:00:21.000" style="ar">هل كان هناك شخص مثلك في المنزل؟</p>
+    <p xml:id="SELECT_4_08_0_1_10" begin="00:00:21.000" end="00:00:22.700" style="ar">ما اسمك؟</p>
+    <p xml:id="SELECT_4_08_0_1_11" begin="00:00:24.400" end="00:00:26.100" style="ar">لماذا لا تتكلم؟</p>
+    <p xml:id="SELECT_4_08_0_1_12" begin="00:00:26.100" end="00:00:28.600" style="ar">لماذا لم تأتي إلى الحفلة في وقت سابق؟</p>
+    <p xml:id="SELECT_4_08_0_1_13" begin="00:00:30.360" end="00:00:32.200" style="ar">أوبا، من هذا الشخص؟</p>
+    <p xml:id="SELECT_4_08_0_1_14" begin="00:00:33.100" end="00:00:35.500" style="ar">أون بي، عودي إلى النوم</p>
+    <p xml:id="SELECT_4_08_0_1_15" begin="00:00:35.500" end="00:00:37.600" style="ar">وسأشرح ذلك غدا.</p>
+    <p xml:id="SELECT_4_08_0_1_16" begin="00:00:37.600" end="00:00:38.400" style="ar">لماذا؟</p>
+    <p xml:id="SELECT_4_08_0_1_17" begin="00:00:38.400" end="00:00:39.640" style="ar">ألا يمكنك أن تخبرني الآن؟</p>
+    <p xml:id="SELECT_4_08_0_1_18" begin="00:00:40.020" end="00:00:41.400" style="ar">هل هي صديقتك؟</p>
+    <p xml:id="SELECT_4_08_0_1_19" begin="00:00:41.800" end="00:00:42.900" style="ar">إنها ليست...</p>
+    <p xml:id="SELECT_4_08_0_1_20" begin="00:00:42.900" end="00:00:44.250" style="ar">دعونا نخرج الآن.</p>
+    <p xml:id="SELECT_4_08_0_1_21" begin="00:00:44.900" end="00:00:46.900" style="ar">إنها ليست صديقتك، أليس كذلك؟</p>
+    <p xml:id="SELECT_4_08_0_1_22" begin="00:00:47.000" end="00:00:48.400" style="ar">لا.</p>
+    <p xml:id="SELECT_4_08_0_1_23" begin="00:00:48.570" end="00:00:50.800" style="ar">ولكن من فضلك أبق الأمر سرا عن الجميع.</p>
+    <p xml:id="SELECT_4_08_0_1_24" begin="00:00:51.380" end="00:00:52.250" style="ar">سر؟</p>
+    <p xml:id="SELECT_4_08_0_1_25" begin="00:00:52.600" end="00:00:54.380" style="ar">إذا احتفظت به</p>
+    <p xml:id="SELECT_4_08_0_1_26" begin="00:00:54.380" end="00:00:55.440" style="ar">ماذا ستعطيني؟</p>
+    <p xml:id="SELECT_4_08_0_1_27" begin="00:00:56.000" end="00:00:57.700" style="ar">حسنا، حسنا، ماذا تريد؟</p>
+    <p xml:id="SELECT_4_08_0_1_28" begin="00:00:57.700" end="00:00:59.000" style="ar">أريد قسيمة أمنية!</p>
+    <p xml:id="SELECT_4_08_0_1_29" begin="00:00:59.000" end="00:01:00.000" style="ar">تماما مثل قسيمة يومان!</p>
+    <p xml:id="SELECT_4_08_0_1_30" begin="00:01:00.000" end="00:01:02.600" style="ar">حسنا، سأعطيك قسيمة أمنية! قسيمة أمنية! حسنا!</p>
+    <p xml:id="SELECT_4_08_0_1_31" begin="00:01:02.600" end="00:01:03.700" style="ar">نعم!</p>
+  </div></body>
+</tt>

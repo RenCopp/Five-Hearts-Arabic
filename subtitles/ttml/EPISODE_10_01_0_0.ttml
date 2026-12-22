@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_10_01_0_0_0" begin="00:00:00.600" end="00:00:02.600" style="ar">واو، الطقس مثالي اليوم...</p>
+    <p xml:id="EPISODE_10_01_0_0_1" begin="00:00:03.000" end="00:00:04.500" style="ar">لقد كان لطيفا تماما</p>
+    <p xml:id="EPISODE_10_01_0_0_2" begin="00:00:04.500" end="00:00:06.600" style="ar">عندما التقينا لأول مرة، أليس كذلك؟</p>
+    <p xml:id="EPISODE_10_01_0_0_3" begin="00:00:06.600" end="00:00:09.400" style="ar">بصراحة، كنت متوترة طول اليوم. هل تتذكر ذلك؟</p>
+    <p xml:id="EPISODE_10_01_0_0_4" begin="00:00:09.400" end="00:00:10.800" style="ar">أراهن أنك لم تستطع ملاحظة ذلك، أليس كذلك؟</p>
+    <p xml:id="EPISODE_10_01_0_0_5" begin="00:00:10.900" end="00:00:11.750" style="ar">هل كنت متوترة؟</p>
+    <p xml:id="EPISODE_10_01_0_0_6" begin="00:00:11.750" end="00:00:12.500" style="ar">بالطبع!</p>
+    <p xml:id="EPISODE_10_01_0_0_7" begin="00:00:12.500" end="00:00:13.800" style="ar">لقد كنت متوترة للغاية.</p>
+    <p xml:id="EPISODE_10_01_0_0_8" begin="00:00:14.000" end="00:00:16.100" style="ar">لدرجة أنني حين ذهبنا لاحقا إلى صالة الألعاب...</p>
+    <p xml:id="EPISODE_10_01_0_0_9" begin="00:00:16.100" end="00:00:18.100" style="ar">لم أستطع حتى إظهار نصف مهاراتي هناك.</p>
+    <p xml:id="EPISODE_10_01_0_0_10" begin="00:00:18.600" end="00:00:20.600" style="ar">هل تتذكر ماذا فعلنا هناك؟</p>
+  </div></body>
+</tt>

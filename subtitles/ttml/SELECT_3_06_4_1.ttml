@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_06_4_1_0" begin="00:00:00.500" end="00:00:02.700" style="ar">على الأقل الأراجيح لا تزال هنا~</p>
+    <p xml:id="SELECT_3_06_4_1_1" begin="00:00:05.200" end="00:00:06.200" style="ar">هل تريد أن تجرب؟</p>
+    <p xml:id="SELECT_3_06_4_1_2" begin="00:00:06.700" end="00:00:08.100" style="ar">لا، اجلس، أوبا.</p>
+    <p xml:id="SELECT_3_06_4_1_3" begin="00:00:08.100" end="00:00:08.800" style="ar">أنا؟</p>
+    <p xml:id="SELECT_3_06_4_1_4" begin="00:00:08.900" end="00:00:09.900" style="ar">نعم!</p>
+    <p xml:id="SELECT_3_06_4_1_5" begin="00:00:11.000" end="00:00:12.660" style="ar">سأدفعك.</p>
+    <p xml:id="SELECT_3_06_4_1_6" begin="00:00:22.400" end="00:00:23.200" style="ar">غو أون بي.</p>
+    <p xml:id="SELECT_3_06_4_1_7" begin="00:00:23.200" end="00:00:24.600" style="ar">هل عدت إلى كوريا من أجل هذا؟</p>
+    <p xml:id="SELECT_3_06_4_1_8" begin="00:00:24.600" end="00:00:25.600" style="ar">لا!</p>
+    <p xml:id="SELECT_3_06_4_1_9" begin="00:00:25.600" end="00:00:27.000" style="ar">لقد عدت لأتزوجك!</p>
+  </div></body>
+</tt>

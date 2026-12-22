@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ALBUM_2300_0" begin="00:00:00.500" end="00:00:03.000" style="ar">وأخيرا، هل لديك شعار شخصي؟</p>
+    <p xml:id="ALBUM_2300_1" begin="00:00:03.500" end="00:00:04.500" style="ar">نعم، لدي!</p>
+    <p xml:id="ALBUM_2300_2" begin="00:00:05.000" end="00:00:06.600" style="ar">دعونا نحافظ على التوازن!</p>
+    <p xml:id="ALBUM_2300_3" begin="00:00:07.300" end="00:00:08.500" style="ar">ماذا يعني ذلك؟</p>
+    <p xml:id="ALBUM_2300_4" begin="00:00:08.800" end="00:00:10.600" style="ar">هل تطلب مني أن آخذ الأمر ببساطة؟</p>
+    <p xml:id="ALBUM_2300_5" begin="00:00:11.000" end="00:00:13.000" style="ar">لم أقصد ذلك بهذه الطريقة...</p>
+    <p xml:id="ALBUM_2300_6" begin="00:00:13.000" end="00:00:15.000" style="ar">لا بد أن يكون هناك سبب وراء ذلك.</p>
+    <p xml:id="ALBUM_2300_7" begin="00:00:15.800" end="00:00:18.800" style="ar">تفضل، اشرح.</p>
+    <p xml:id="ALBUM_2300_8" begin="00:00:19.000" end="00:00:20.400" style="ar">حسنا...</p>
+    <p xml:id="ALBUM_2300_9" begin="00:00:20.700" end="00:00:23.000" style="ar">وهذا يعني عدم القيام بالكثير أو القليل...</p>
+    <p xml:id="ALBUM_2300_10" begin="00:00:23.000" end="00:00:26.500" style="ar">فهل تخطط للقيام بالقدر الكافي من العمل؟</p>
+    <p xml:id="ALBUM_2300_11" begin="00:00:26.500" end="00:00:28.000" style="ar">نعم بالضبط!</p>
+    <p xml:id="ALBUM_2300_12" begin="00:00:28.300" end="00:00:32.000" style="ar">أعتقد أن التوازن هو مفتاح الكمال!</p>
+    <p xml:id="ALBUM_2300_13" begin="00:00:32.000" end="00:00:34.800" style="ar">أريد أن أكون شخصا يحافظ على التوازن</p>
+    <p xml:id="ALBUM_2300_14" begin="00:00:35.400" end="00:00:38.000" style="ar">لا كثيرا ولا قليلا.</p>
+    <p xml:id="ALBUM_2300_15" begin="00:00:41.000" end="00:00:43.000" style="ar">همم...</p>
+    <p xml:id="ALBUM_2300_16" begin="00:00:43.000" end="00:00:45.800" style="ar">هذا كل شيء بالنسبة لمقابلة اليوم.</p>
+    <p xml:id="ALBUM_2300_17" begin="00:00:46.300" end="00:00:47.500" style="ar">شكرا للجميع.</p>
+    <p xml:id="ALBUM_2300_18" begin="00:00:47.500" end="00:00:49.000" style="ar">شكرا لك~</p>
+    <p xml:id="ALBUM_2300_19" begin="00:00:49.000" end="00:00:51.000" style="ar">شكرا~</p>
+  </div></body>
+</tt>

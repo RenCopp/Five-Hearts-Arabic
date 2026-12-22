@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_23_0_3_0" begin="00:00:04.500" end="00:00:06.500" style="ar">أوه؟ أخي...؟</p>
+    <p xml:id="SELECT_1_23_0_3_1" begin="00:00:07.000" end="00:00:10.500" style="ar">مرحبا يومان، هل كانت المقابلة جيدة؟</p>
+    <p xml:id="SELECT_1_23_0_3_2" begin="00:00:11.000" end="00:00:13.500" style="ar">نعم لقد طلبوا مني أن أبدأ من الغد...</p>
+    <p xml:id="SELECT_1_23_0_3_3" begin="00:00:15.700" end="00:00:16.300" style="ar">حقا؟</p>
+    <p xml:id="SELECT_1_23_0_3_4" begin="00:00:17.400" end="00:00:18.200" style="ar">هذا سيء للغاية...</p>
+    <p xml:id="SELECT_1_23_0_3_5" begin="00:00:19.000" end="00:00:19.400" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_1_23_0_3_6" begin="00:00:20.800" end="00:00:21.600" style="ar">لا شيء</p>
+    <p xml:id="SELECT_1_23_0_3_7" begin="00:00:23.000" end="00:00:24.000" style="ar">أحسنت</p>
+    <p xml:id="SELECT_1_23_0_3_8" begin="00:00:25.000" end="00:00:26.300" style="ar">فقط اذهب إلى الداخل.</p>
+    <p xml:id="SELECT_1_23_0_3_9" begin="00:00:27.300" end="00:00:28.300" style="ar">حسنا...</p>
+  </div></body>
+</tt>

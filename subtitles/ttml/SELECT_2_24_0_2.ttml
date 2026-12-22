@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_24_0_2_0" begin="00:00:01.200" end="00:00:04.700" style="ar">آه، آخر شيء أريده هو أن أقابله في طريقي إلى المنزل...</p>
+    <p xml:id="SELECT_2_24_0_2_1" begin="00:00:07.500" end="00:00:08.500" style="ar">يومان.</p>
+    <p xml:id="SELECT_2_24_0_2_2" begin="00:00:09.000" end="00:00:10.700" style="ar">هاه؟ أخي؟</p>
+    <p xml:id="SELECT_2_24_0_2_3" begin="00:00:12.500" end="00:00:13.900" style="ar">هل عدت للتو من العمل؟</p>
+    <p xml:id="SELECT_2_24_0_2_4" begin="00:00:14.300" end="00:00:15.000" style="ar">نعم...</p>
+    <p xml:id="SELECT_2_24_0_2_5" begin="00:00:17.800" end="00:00:19.100" style="ar">لقد حجزت لك مقعدا بجانبي...</p>
+    <p xml:id="SELECT_2_24_0_2_6" begin="00:00:19.600" end="00:00:21.000" style="ar">يا للأسف...</p>
+    <p xml:id="SELECT_2_24_0_2_7" begin="00:00:22.400" end="00:00:23.600" style="ar">كيف يسير العمل؟</p>
+    <p xml:id="SELECT_2_24_0_2_8" begin="00:00:25.300" end="00:00:26.600" style="ar">هل حصلت على أي...</p>
+    <p xml:id="SELECT_2_24_0_2_9" begin="00:00:26.600" end="00:00:27.600" style="ar">زملاء عمل جذابون؟</p>
+    <p xml:id="SELECT_2_24_0_2_10" begin="00:00:27.600" end="00:00:30.100" style="ar">أنا لا ألاحظ حقا...</p>
+    <p xml:id="SELECT_2_24_0_2_11" begin="00:00:30.000" end="00:00:31.000" style="ar">حقا؟</p>
+    <p xml:id="SELECT_2_24_0_2_12" begin="00:00:32.500" end="00:00:33.600" style="ar">هل تريد بعض الطعام؟</p>
+    <p xml:id="SELECT_2_24_0_2_13" begin="00:00:34.300" end="00:00:35.900" style="ar">لا...! أنا بخير...!</p>
+    <p xml:id="SELECT_2_24_0_2_14" begin="00:00:35.900" end="00:00:37.600" style="ar">ينبغي عليك أن تذهب إلى الداخل.</p>
+    <p xml:id="SELECT_2_24_0_2_15" begin="00:00:37.900" end="00:00:40.000" style="ar">مهلا، أحضرت النقانق...!</p>
+    <p xml:id="SELECT_2_24_0_2_16" begin="00:00:40.500" end="00:00:41.900" style="ar">لقد اشتريتهم لك!</p>
+    <p xml:id="SELECT_2_24_0_2_17" begin="00:00:43.800" end="00:00:44.800" style="ar">عليك اللعنة...</p>
+    <p xml:id="SELECT_2_24_0_2_18" begin="00:00:48.000" end="00:00:49.000" style="ar">هي!</p>
+  </div></body>
+</tt>

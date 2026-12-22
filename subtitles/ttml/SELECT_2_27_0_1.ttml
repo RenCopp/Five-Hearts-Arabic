@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_27_0_1_0" begin="00:00:11.700" end="00:00:15.700" style="ar">واو... لا بد أنك تحب البيتزا حقا.</p>
+    <p xml:id="SELECT_2_27_0_1_1" begin="00:00:18.400" end="00:00:21.200" style="ar">عندما أشعر بالتوتر، فإن الطعام الدهني هو الأفضل.</p>
+    <p xml:id="SELECT_2_27_0_1_2" begin="00:00:21.200" end="00:00:24.500" style="ar">حقا؟ أيها المدير دونغ، هل تشعر بالتوتر أيضا؟</p>
+    <p xml:id="SELECT_2_27_0_1_3" begin="00:00:25.500" end="00:00:27.000" style="ar">بالطبع أفعل.</p>
+    <p xml:id="SELECT_2_27_0_1_4" begin="00:00:27.000" end="00:00:30.300" style="ar">لكنك تبدو دائما</p>
+    <p xml:id="SELECT_2_27_0_1_5" begin="00:00:30.300" end="00:00:32.000" style="ar">بهذا الاتزان في العمل.</p>
+    <p xml:id="SELECT_2_27_0_1_6" begin="00:00:33.100" end="00:00:34.400" style="ar">ليس دائما.</p>
+    <p xml:id="SELECT_2_27_0_1_7" begin="00:00:37.000" end="00:00:39.000" style="ar">بالمناسبة، كم عدد الغرف هنا؟</p>
+    <p xml:id="SELECT_2_27_0_1_8" begin="00:00:39.500" end="00:00:43.000" style="ar">في الوقت الحالي، هناك غرفتان متاحتان.</p>
+    <p xml:id="SELECT_2_27_0_1_9" begin="00:00:43.300" end="00:00:44.300" style="ar">حقا؟</p>
+    <p xml:id="SELECT_2_27_0_1_10" begin="00:00:44.300" end="00:00:47.700" style="ar">إذن، إذا انتقلنا إلى هنا، فهذا كل شيء؟</p>
+    <p xml:id="SELECT_2_27_0_1_11" begin="00:00:48.700" end="00:00:51.400" style="ar">نعم، إلى حد كبير.</p>
+  </div></body>
+</tt>

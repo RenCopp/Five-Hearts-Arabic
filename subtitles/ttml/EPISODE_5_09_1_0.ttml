@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_5_09_1_0_0" begin="00:00:01.200" end="00:00:02.400" style="ar">يومان~ رؤيته عن قرب</p>
+    <p xml:id="EPISODE_5_09_1_0_1" begin="00:00:02.400" end="00:00:05.300" style="ar">رؤيتي بملابس السباحة عن قرب ليست بالأمر الهين، أليس كذلك؟</p>
+    <p xml:id="EPISODE_5_09_1_0_2" begin="00:00:05.700" end="00:00:07.100" style="ar">أنت... يبدو أنك غريب بعض الشيء...</p>
+    <p xml:id="EPISODE_5_09_1_0_3" begin="00:00:07.800" end="00:00:09.800" style="ar">ماذا؟ لا، لست كذلك!</p>
+    <p xml:id="EPISODE_5_09_1_0_4" begin="00:00:10.300" end="00:00:12.000" style="ar">مهلا، لقد انفك حزامك.</p>
+    <p xml:id="EPISODE_5_09_1_0_5" begin="00:00:12.100" end="00:00:12.600" style="ar">هاه؟ أين؟</p>
+    <p xml:id="EPISODE_5_09_1_0_6" begin="00:00:13.000" end="00:00:16.400" style="ar">أوه... منذ متى كان الأمر على هذا النحو؟</p>
+    <p xml:id="EPISODE_5_09_1_0_7" begin="00:00:16.700" end="00:00:18.600" style="ar">انتظر...</p>
+    <p xml:id="EPISODE_5_09_1_0_8" begin="00:00:27.000" end="00:00:28.500" style="ar">شكرا...</p>
+    <p xml:id="EPISODE_5_09_1_0_9" begin="00:00:35.400" end="00:00:36.600" style="ar">حسنا...</p>
+    <p xml:id="EPISODE_5_09_1_0_10" begin="00:00:37.300" end="00:00:38.600" style="ar">الآن جاء دوري، أليس كذلك؟</p>
+    <p xml:id="EPISODE_5_09_1_0_11" begin="00:00:41.000" end="00:00:43.500" style="ar">أوه، هات ما عندك!</p>
+    <p xml:id="EPISODE_5_09_1_0_12" begin="00:00:43.800" end="00:00:45.200" style="ar">ها قد بدأنا~</p>
+    <p xml:id="EPISODE_5_09_1_0_13" begin="00:00:51.500" end="00:00:52.700" style="ar">لا بد من الحصول على الكثير!</p>
+    <p xml:id="EPISODE_5_09_1_0_14" begin="00:00:53.600" end="00:00:55.700" style="ar">نعم لقد فزت!</p>
+    <p xml:id="EPISODE_5_09_1_0_15" begin="00:00:55.700" end="00:00:57.100" style="ar">... لقد كانت مجرد لعبة تدريبية!</p>
+    <p xml:id="EPISODE_5_09_1_0_16" begin="00:00:57.100" end="00:00:58.500" style="ar">هذا ليس عادلا!</p>
+    <p xml:id="EPISODE_5_09_1_0_17" begin="00:00:58.500" end="00:01:01.200" style="ar">آخر شخص يصل إلى المكان يشتري الآيس كريم!</p>
+    <p xml:id="EPISODE_5_09_1_0_18" begin="00:01:01.600" end="00:01:02.900" style="ar">هذا ليس عادلا!</p>
+    <p xml:id="EPISODE_5_09_1_0_19" begin="00:01:03.300" end="00:01:04.600" style="ar">إلى أين أنت ذاهب؟</p>
+    <p xml:id="EPISODE_5_09_1_0_20" begin="00:01:04.700" end="00:01:06.000" style="ar">مهلا!! هيا مال سوك!!</p>
+  </div></body>
+</tt>

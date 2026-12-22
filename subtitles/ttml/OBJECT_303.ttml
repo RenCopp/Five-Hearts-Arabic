@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_303_0" begin="00:00:01.000" end="00:00:04.000" style="ar">هل لا تزال تحتفظ بالصورة التي التقطناها معا؟</p>
+  </div></body>
+</tt>

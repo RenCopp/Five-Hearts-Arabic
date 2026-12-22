@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_11_1_2_0" begin="00:00:02.400" end="00:00:03.200" style="ar">(يضحك)</p>
+    <p xml:id="SELECT_1_11_1_2_1" begin="00:00:03.600" end="00:00:04.700" style="ar">ماذا كان ذلك للتو؟</p>
+    <p xml:id="SELECT_1_11_1_2_2" begin="00:00:05.200" end="00:00:07.800" style="ar">أوه، آسف. لقد فاجأني الأمر.</p>
+    <p xml:id="SELECT_1_11_1_2_3" begin="00:00:08.500" end="00:00:09.300" style="ar">ماذا قلت؟</p>
+    <p xml:id="SELECT_1_11_1_2_4" begin="00:00:10.500" end="00:00:14.200" style="ar">كان ينبغي عليك ارتداء حزام الأمان~</p>
+    <p xml:id="SELECT_1_11_1_2_5" begin="00:00:16.500" end="00:00:17.200" style="ar">لذا</p>
+    <p xml:id="SELECT_1_11_1_2_6" begin="00:00:17.400" end="00:00:18.200" style="ar">هذه هي...</p>
+    <p xml:id="SELECT_1_11_1_2_7" begin="00:00:18.200" end="00:00:20.000" style="ar">حزام الأمان، هل رأيت؟</p>
+    <p xml:id="SELECT_1_11_1_2_8" begin="00:00:20.300" end="00:00:21.700" style="ar">إذا ثبته بهذه الطريقة...</p>
+    <p xml:id="SELECT_1_11_1_2_9" begin="00:00:22.500" end="00:00:25.100" style="ar">يمكنك النجاة من التوقفات المفاجئة كما فعلت أنا.</p>
+    <p xml:id="SELECT_1_11_1_2_10" begin="00:00:25.700" end="00:00:26.900" style="ar">اعتني بنفسك إذن.</p>
+    <p xml:id="SELECT_1_11_1_2_11" begin="00:00:27.900" end="00:00:31.400" style="ar">هذا ليس ما قصدته بالضبط، ولكن...</p>
+  </div></body>
+</tt>

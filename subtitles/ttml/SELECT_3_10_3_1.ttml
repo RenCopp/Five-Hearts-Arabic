@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_10_3_1_0" begin="00:00:00.400" end="00:00:01.400" style="ar">ن-نار!!!!!</p>
+    <p xml:id="SELECT_3_10_3_1_1" begin="00:00:02.300" end="00:00:03.600" style="ar">نار! أوه لا...!!!</p>
+    <p xml:id="SELECT_3_10_3_1_2" begin="00:00:03.800" end="00:00:07.000" style="ar">أشعل النار~</p>
+    <p xml:id="SELECT_3_10_3_1_3" begin="00:00:09.100" end="00:00:11.200" style="ar">لقد كنت تتسكع مع ذلك بدلا من تجنبي؟</p>
+    <p xml:id="SELECT_3_10_3_1_4" begin="00:00:11.200" end="00:00:12.600" style="ar">هذا ليس من شأنك!</p>
+    <p xml:id="SELECT_3_10_3_1_5" begin="00:00:13.000" end="00:00:14.000" style="ar">آآآه!!</p>
+    <p xml:id="SELECT_3_10_3_1_6" begin="00:00:15.100" end="00:00:17.100" style="ar">لقد شعرت بالأسف تجاهك والتقيتك عدة مرات</p>
+    <p xml:id="SELECT_3_10_3_1_7" begin="00:00:17.100" end="00:00:18.300" style="ar">والآن لن تتركني وحدي؟</p>
+    <p xml:id="SELECT_3_10_3_1_8" begin="00:00:20.300" end="00:00:22.300" style="ar">اركن السيارة واصعد.</p>
+  </div></body>
+</tt>

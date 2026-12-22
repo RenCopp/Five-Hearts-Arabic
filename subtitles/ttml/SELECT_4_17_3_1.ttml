@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_3_1_0" begin="00:00:00.800" end="00:00:03.300" style="ar">هاه؟ هل هذه مظلة كبيرة؟</p>
+    <p xml:id="SELECT_4_17_3_1_1" begin="00:00:03.600" end="00:00:06.700" style="ar">أوه، إنها تسمى شمسية!</p>
+    <p xml:id="SELECT_4_17_3_1_2" begin="00:00:06.700" end="00:00:09.600" style="ar">تحمي من المطر والشمس.</p>
+    <p xml:id="SELECT_4_17_3_1_3" begin="00:00:09.600" end="00:00:12.100" style="ar">آه! متى نستطيع أن نأكل الرامن؟</p>
+    <p xml:id="SELECT_4_17_3_1_4" begin="00:00:12.600" end="00:00:13.700" style="ar">يمكننا أن نأكله الآن!</p>
+    <p xml:id="SELECT_4_17_3_1_5" begin="00:00:13.700" end="00:00:14.500" style="ar">حقا؟</p>
+    <p xml:id="SELECT_4_17_3_1_6" begin="00:00:14.100" end="00:00:15.000" style="ar">الرامن أصبح طريا! تناوله بسرعة!</p>
+    <p xml:id="SELECT_4_17_3_1_7" begin="00:00:15.200" end="00:00:16.500" style="ar">شكرا على الطعام!</p>
+    <p xml:id="SELECT_4_17_3_1_8" begin="00:00:24.300" end="00:00:25.900" style="ar">أوه، إنه حار...!</p>
+    <p xml:id="SELECT_4_17_3_1_9" begin="00:00:25.800" end="00:00:27.100" style="ar">لا تستطيع تحمل الطعام الحار؟</p>
+    <p xml:id="SELECT_4_17_3_1_10" begin="00:00:27.500" end="00:00:28.300" style="ar">لا!</p>
+    <p xml:id="SELECT_4_17_3_1_11" begin="00:00:29.000" end="00:00:30.900" style="ar">إذا كان حارا جدا، فيمكننا تناول شيء آخر!</p>
+    <p xml:id="SELECT_4_17_3_1_12" begin="00:00:31.000" end="00:00:32.900" style="ar">لا، لا بأس! أريد أن آكل هذا!</p>
+  </div></body>
+</tt>

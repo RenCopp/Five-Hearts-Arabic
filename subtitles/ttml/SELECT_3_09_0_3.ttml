@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_09_0_3_0" begin="00:00:02.300" end="00:00:03.600" style="ar">القيادة إلى هنا تجعل</p>
+    <p xml:id="SELECT_3_09_0_3_1" begin="00:00:03.600" end="00:00:05.700" style="ar">التنقل سريعا جدا...</p>
+    <p xml:id="SELECT_3_09_0_3_2" begin="00:00:08.200" end="00:00:09.200" style="ar">أوه، يا إلهي!</p>
+    <p xml:id="SELECT_3_09_0_3_3" begin="00:00:09.400" end="00:00:11.300" style="ar">بحق الجحيم!</p>
+    <p xml:id="SELECT_3_09_0_3_4" begin="00:00:11.300" end="00:00:12.300" style="ar">هاه؟ أنا؟</p>
+    <p xml:id="SELECT_3_09_0_3_5" begin="00:00:14.900" end="00:00:16.000" style="ar">من هو؟ هذا الرجل!</p>
+    <p xml:id="SELECT_3_09_0_3_6" begin="00:00:16.500" end="00:00:18.600" style="ar">ماذا يفعل هنا! / [أحمق]</p>
+    <p xml:id="SELECT_3_09_0_3_7" begin="00:00:19.600" end="00:00:21.000" style="ar">أوه؟</p>
+    <p xml:id="SELECT_3_09_0_3_8" begin="00:00:21.000" end="00:00:22.600" style="ar">هراء...</p>
+    <p xml:id="SELECT_3_09_0_3_9" begin="00:00:26.600" end="00:00:28.200" style="ar">لماذا لا تجيب على مكالماتي؟</p>
+    <p xml:id="SELECT_3_09_0_3_10" begin="00:00:28.200" end="00:00:29.600" style="ar">هل ستجيب لو كنت مكاني؟</p>
+    <p xml:id="SELECT_3_09_0_3_11" begin="00:00:29.600" end="00:00:31.600" style="ar">لماذا أنت هنا؟</p>
+    <p xml:id="SELECT_3_09_0_3_12" begin="00:00:31.600" end="00:00:33.400" style="ar">لو كنت قد أجبت</p>
+    <p xml:id="SELECT_3_09_0_3_13" begin="00:00:33.400" end="00:00:35.000" style="ar">لما كان علي أن آتي إلى هنا.</p>
+    <p xml:id="SELECT_3_09_0_3_14" begin="00:00:35.900" end="00:00:37.700" style="ar">أنت تعاملني كالقذارة وتتوقع مني</p>
+    <p xml:id="SELECT_3_09_0_3_15" begin="00:00:37.700" end="00:00:38.700" style="ar">عدم الحضور؟</p>
+    <p xml:id="SELECT_3_09_0_3_16" begin="00:00:39.400" end="00:00:40.800" style="ar">ضع ذلك جانبا وتحدث!</p>
+    <p xml:id="SELECT_3_09_0_3_17" begin="00:00:40.800" end="00:00:42.600" style="ar">لقد كان هذا خطأ في ذلك الوقت!</p>
+    <p xml:id="SELECT_3_09_0_3_18" begin="00:00:42.600" end="00:00:43.300" style="ar">هيه!</p>
+  </div></body>
+</tt>

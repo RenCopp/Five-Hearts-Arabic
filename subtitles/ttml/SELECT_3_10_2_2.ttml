@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_10_2_2_0" begin="00:00:00.300" end="00:00:04.500" style="ar">مثل قوس قزح في السماء الزرقاء، أذبني بعيدا~</p>
+    <p xml:id="SELECT_3_10_2_2_1" begin="00:00:04.500" end="00:00:06.500" style="ar">فانيليا حلوة حلوة...</p>
+    <p xml:id="SELECT_3_10_2_2_2" begin="00:00:06.500" end="00:00:07.600" style="ar">آيس كريم الفانيليا</p>
+    <p xml:id="SELECT_3_10_2_2_3" begin="00:00:07.600" end="00:00:08.900" style="ar">مين جونغ.</p>
+    <p xml:id="SELECT_3_10_2_2_4" begin="00:00:09.500" end="00:00:10.800" style="ar">هذا ليس دورك</p>
+    <p xml:id="SELECT_3_10_2_2_5" begin="00:00:11.500" end="00:00:12.400" style="ar">فجأة؟</p>
+    <p xml:id="SELECT_3_10_2_2_6" begin="00:00:12.400" end="00:00:13.000" style="ar">نعم.</p>
+    <p xml:id="SELECT_3_10_2_2_7" begin="00:00:13.000" end="00:00:16.100" style="ar">لم أستطع الوصول إلى النغمة العالية، لذا وافقت على أخذها.</p>
+    <p xml:id="SELECT_3_10_2_2_8" begin="00:00:16.100" end="00:00:17.800" style="ar">هل تحدثنا حقا عن ذلك؟</p>
+    <p xml:id="SELECT_3_10_2_2_9" begin="00:00:18.600" end="00:00:20.100" style="ar">هل الأمر بهذه الأهمية؟</p>
+    <p xml:id="SELECT_3_10_2_2_10" begin="00:00:20.400" end="00:00:22.000" style="ar">دعي الأمر يمر.</p>
+    <p xml:id="SELECT_3_10_2_2_11" begin="00:00:23.000" end="00:00:26.700" style="ar">لا يمكنك تغيير الأشياء دون مناقشتها معي...</p>
+    <p xml:id="SELECT_3_10_2_2_12" begin="00:00:27.100" end="00:00:29.600" style="ar">لقد ذكرنا ذلك في الدردشة الجماعية</p>
+    <p xml:id="SELECT_3_10_2_2_13" begin="00:00:30.600" end="00:00:33.800" style="ar">ولكنك لم تقرأ شيئا أبدا، لذا بالطبع لم تكن تعلم.</p>
+    <p xml:id="SELECT_3_10_2_2_14" begin="00:00:35.200" end="00:00:36.700" style="ar">لا بأس~ لا بأس.</p>
+    <p xml:id="SELECT_3_10_2_2_15" begin="00:00:36.700" end="00:00:38.100" style="ar">هل تريد بعض الماء؟</p>
+    <p xml:id="SELECT_3_10_2_2_16" begin="00:00:38.400" end="00:00:39.400" style="ar">بالتأكيد...</p>
+  </div></body>
+</tt>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_9_08_0_3_0" begin="00:00:00.300" end="00:00:02.000" style="ar">دعوني أكتب قصيدة على حروف كلمة &quot;الطموح&quot;!</p>
+    <p xml:id="SELECT_9_08_0_3_1" begin="00:00:03.200" end="00:00:03.500" style="ar">ط</p>
+    <p xml:id="SELECT_9_08_0_3_2" begin="00:00:04.500" end="00:00:05.100" style="ar">طموح</p>
+    <p xml:id="SELECT_9_08_0_3_3" begin="00:00:05.400" end="00:00:05.700" style="ar">س</p>
+    <p xml:id="SELECT_9_08_0_3_4" begin="00:00:06.400" end="00:00:08.600" style="ar">سأخبر والدي بشكل مباشر.</p>
+    <p xml:id="SELECT_9_08_0_3_5" begin="00:00:10.800" end="00:00:14.000" style="ar">... تفضل. سأدعم الحب في سن الشباب.</p>
+  </div></body>
+</tt>

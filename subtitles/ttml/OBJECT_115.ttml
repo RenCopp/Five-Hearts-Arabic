@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_115_0" begin="00:00:02.000" end="00:00:04.570" style="ar">(منشور من والدي يومان لبيت مشترك)
+أوه، أنا بحاجة إلى نشر هذا اليوم أيضا...</p>
+    <p xml:id="OBJECT_115_1" begin="00:00:05.000" end="00:00:06.400" style="ar">هل سيكون لدي الوقت؟</p>
+  </div></body>
+</tt>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_09_0_1_0" begin="00:00:00.500" end="00:00:02.200" style="ar">مهلا، لا ترتدي هذا!</p>
+    <p xml:id="SELECT_2_09_0_1_1" begin="00:00:03.000" end="00:00:03.800" style="ar">ولم لا؟</p>
+    <p xml:id="SELECT_2_09_0_1_2" begin="00:00:05.500" end="00:00:07.700" style="ar">آه، بجدية...</p>
+    <p xml:id="SELECT_2_09_0_1_3" begin="00:00:07.700" end="00:00:09.100" style="ar">يجب غسله!</p>
+    <p xml:id="SELECT_2_09_0_1_4" begin="00:00:10.200" end="00:00:11.300" style="ar">تفضلي، ارتدي هذا بدلا من ذلك.</p>
+    <p xml:id="SELECT_2_09_0_1_5" begin="00:00:11.500" end="00:00:13.500" style="ar">إذن كان ينبغي عليك أن تعطينيه قبل ذلك!</p>
+    <p xml:id="SELECT_2_09_0_1_6" begin="00:00:17.700" end="00:00:21.100" style="ar">مهلا، ماذا تفعل! غير ملابسك حيث لا أراك!</p>
+    <p xml:id="SELECT_2_09_0_1_7" begin="00:00:21.500" end="00:00:25.900" style="ar">ماذا، هل أنت مرتبك؟ من سينظر إلي إن لم تكن أنت؟</p>
+    <p xml:id="SELECT_2_09_0_1_8" begin="00:00:26.000" end="00:00:27.800" style="ar">لا أحتاج إلى رؤيته، شكرا.</p>
+    <p xml:id="SELECT_2_09_0_1_9" begin="00:00:29.100" end="00:00:29.700" style="ar">كيف أبدو؟</p>
+    <p xml:id="SELECT_2_09_0_1_10" begin="00:00:34.700" end="00:00:37.700" style="ar">حسنا... ليس سيئا...</p>
+    <p xml:id="SELECT_2_09_0_1_11" begin="00:00:37.700" end="00:00:39.400" style="ar">حسنا، سأذهب إلى السرير.</p>
+  </div></body>
+</tt>

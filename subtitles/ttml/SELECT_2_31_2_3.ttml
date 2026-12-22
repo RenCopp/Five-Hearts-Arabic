@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_31_2_3_0" begin="00:00:01.000" end="00:00:02.100" style="ar">مين جونغ، هل...</p>
+    <p xml:id="SELECT_2_31_2_3_1" begin="00:00:02.100" end="00:00:03.700" style="ar">الحجم مهم بالنسبة لك؟</p>
+    <p xml:id="SELECT_2_31_2_3_2" begin="00:00:03.700" end="00:00:05.600" style="ar">الحجم؟ بالطبع يهمني!</p>
+    <p xml:id="SELECT_2_31_2_3_3" begin="00:00:05.600" end="00:00:07.000" style="ar">لا بد أن يكون كبيرا!</p>
+    <p xml:id="SELECT_2_31_2_3_4" begin="00:00:07.200" end="00:00:09.700" style="ar">أوه، ما حجمه الذي تقصدينه...؟</p>
+    <p xml:id="SELECT_2_31_2_3_5" begin="00:00:11.400" end="00:00:14.000" style="ar">كبيرا بما يكفي لأبدو صغيرة بجانبه.</p>
+    <p xml:id="SELECT_2_31_2_3_6" begin="00:00:14.300" end="00:00:15.000" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_2_31_2_3_7" begin="00:00:15.500" end="00:00:18.800" style="ar">لذلك عندما نلتقط الصور معا</p>
+    <p xml:id="SELECT_2_31_2_3_8" begin="00:00:18.800" end="00:00:20.400" style="ar">وجهي يبدو صغيرا.</p>
+    <p xml:id="SELECT_2_31_2_3_9" begin="00:00:20.400" end="00:00:22.900" style="ar">أوه، حجم الوجه...!</p>
+    <p xml:id="SELECT_2_31_2_3_10" begin="00:00:24.200" end="00:00:26.900" style="ar">في الواقع، الطول والوجه...</p>
+    <p xml:id="SELECT_2_31_2_3_11" begin="00:00:26.900" end="00:00:28.300" style="ar">يهمانني أكثر!</p>
+    <p xml:id="SELECT_2_31_2_3_12" begin="00:00:28.500" end="00:00:29.300" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_2_31_2_3_13" begin="00:00:30.800" end="00:00:32.000" style="ar">أنا فقط أمزح!</p>
+    <p xml:id="SELECT_2_31_2_3_14" begin="00:00:32.000" end="00:00:34.000" style="ar">ما الفائدة من وجود النوع المثالي؟</p>
+    <p xml:id="SELECT_2_31_2_3_15" begin="00:00:34.000" end="00:00:35.500" style="ar">إذا لم أتمكن من المواعدة؟</p>
+    <p xml:id="SELECT_2_31_2_3_16" begin="00:00:36.900" end="00:00:39.000" style="ar">إذن، أي غرفة هي غرفتي؟</p>
+  </div></body>
+</tt>

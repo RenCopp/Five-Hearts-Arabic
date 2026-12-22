@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_14_3_1_0" begin="00:00:00.900" end="00:00:02.300" style="ar">آه~ ليس اليوم.</p>
+    <p xml:id="SELECT_3_14_3_1_1" begin="00:00:03.000" end="00:00:03.500" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_3_14_3_1_2" begin="00:00:04.700" end="00:00:06.100" style="ar">من تظن نفسك؟</p>
+    <p xml:id="SELECT_3_14_3_1_3" begin="00:00:06.100" end="00:00:08.500" style="ar">أنا... أنا المدير!</p>
+    <p xml:id="SELECT_3_14_3_1_4" begin="00:00:09.400" end="00:00:10.400" style="ar">لا...</p>
+    <p xml:id="SELECT_3_14_3_1_5" begin="00:00:11.700" end="00:00:13.200" style="ar">أنت لست...</p>
+    <p xml:id="SELECT_3_14_3_1_6" begin="00:00:13.900" end="00:00:15.600" style="ar">قلت لا!!!</p>
+    <p xml:id="SELECT_3_14_3_1_7" begin="00:00:17.300" end="00:00:18.600" style="ar">آه...</p>
+    <p xml:id="SELECT_3_14_3_1_8" begin="00:00:19.800" end="00:00:21.300" style="ar">هل رقبتك بخير؟</p>
+    <p xml:id="SELECT_3_14_3_1_9" begin="00:00:21.300" end="00:00:22.800" style="ar">نعم أنا بخير!</p>
+    <p xml:id="SELECT_3_14_3_1_10" begin="00:00:22.800" end="00:00:24.200" style="ar">دعونا نسرع</p>
+    <p xml:id="SELECT_3_14_3_1_11" begin="00:00:24.200" end="00:00:24.900" style="ar">اذهب إلى المقهى!</p>
+  </div></body>
+</tt>

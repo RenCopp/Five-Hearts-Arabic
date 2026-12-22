@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_11_01_0_3_0" begin="00:00:00.600" end="00:00:02.000" style="ar">بالتأكيد! سوف تنجح!</p>
+    <p xml:id="SELECT_11_01_0_3_1" begin="00:00:02.500" end="00:00:05.000" style="ar">سوف تبلي بلاء حسنا بمفردك.</p>
+    <p xml:id="SELECT_11_01_0_3_2" begin="00:00:05.200" end="00:00:07.300" style="ar">أوه... حسنا...</p>
+    <p xml:id="SELECT_11_01_0_3_3" begin="00:00:08.400" end="00:00:10.600" style="ar">يومان، ماذا تعتقد عني؟</p>
+    <p xml:id="SELECT_11_01_0_3_4" begin="00:00:11.200" end="00:00:13.300" style="ar">هل حقا ليس لديك أي مشاعر تجاهي على الإطلاق؟</p>
+  </div></body>
+</tt>

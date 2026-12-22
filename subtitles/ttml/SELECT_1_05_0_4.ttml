@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_05_0_4_0" begin="00:00:00.500" end="00:00:03.000" style="ar">حسنا، حسنا... لقد فهمت...</p>
+    <p xml:id="SELECT_1_05_0_4_1" begin="00:00:03.500" end="00:00:05.400" style="ar">أوه هيا~</p>
+  </div></body>
+</tt>

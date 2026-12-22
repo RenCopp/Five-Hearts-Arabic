@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_6_21_0_3_0" begin="00:00:00.900" end="00:00:02.100" style="ar">ينبغي لها أن تعترف!</p>
+    <p xml:id="SELECT_6_21_0_3_1" begin="00:00:02.400" end="00:00:03.500" style="ar">لماذا؟</p>
+    <p xml:id="SELECT_6_21_0_3_2" begin="00:00:03.800" end="00:00:05.500" style="ar">عندما تكون غير متأكد</p>
+    <p xml:id="SELECT_6_21_0_3_3" begin="00:00:05.500" end="00:00:07.400" style="ar">من الأفضل أن تفعل ذلك ولا تندم عليه لاحقا.</p>
+    <p xml:id="SELECT_6_21_0_3_4" begin="00:00:07.700" end="00:00:08.500" style="ar">أوه!</p>
+    <p xml:id="SELECT_6_21_0_3_5" begin="00:00:08.800" end="00:00:09.600" style="ar">صحيح!</p>
+    <p xml:id="SELECT_6_21_0_3_6" begin="00:00:09.600" end="00:00:10.400" style="ar">ينبغي لي أن أشجع نفسي</p>
+    <p xml:id="SELECT_6_21_0_3_7" begin="00:00:10.800" end="00:00:12.200" style="ar">على الإقدام عليه!</p>
+    <p xml:id="SELECT_6_21_0_3_8" begin="00:00:12.200" end="00:00:14.500" style="ar">لماذا أنت...؟</p>
+    <p xml:id="SELECT_6_21_0_3_9" begin="00:00:14.600" end="00:00:15.200" style="ar">هاه؟</p>
+    <p xml:id="SELECT_6_21_0_3_10" begin="00:00:16.500" end="00:00:17.600" style="ar">آه... أعني</p>
+    <p xml:id="SELECT_6_21_0_3_11" begin="00:00:17.600" end="00:00:19.800" style="ar">ينبغي لي</p>
+    <p xml:id="SELECT_6_21_0_3_12" begin="00:00:20.000" end="00:00:22.100" style="ar">أن أخبر صديقتي أن تقدم على ذلك...</p>
+    <p xml:id="SELECT_6_21_0_3_13" begin="00:00:22.900" end="00:00:24.500" style="ar">دعنا نذهب إلى المنزل.</p>
+  </div></body>
+</tt>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_14_0_1_0" begin="00:00:01.200" end="00:00:02.900" style="ar">ماذا عن هذا...؟</p>
+    <p xml:id="SELECT_4_14_0_1_1" begin="00:00:03.000" end="00:00:06.900" style="ar">واو، هل هذا لا يزال هنا؟</p>
+    <p xml:id="SELECT_4_14_0_1_2" begin="00:00:08.500" end="00:00:10.200" style="ar">لا أعرف ماذا يقول</p>
+    <p xml:id="SELECT_4_14_0_1_3" begin="00:00:10.200" end="00:00:12.400" style="ar">ولكنني أحبه!</p>
+    <p xml:id="SELECT_4_14_0_1_4" begin="00:00:12.500" end="00:00:13.800" style="ar">آه...</p>
+    <p xml:id="SELECT_4_14_0_1_5" begin="00:00:16.200" end="00:00:17.200" style="ar">ما رأيك أن</p>
+    <p xml:id="SELECT_4_14_0_1_6" begin="00:00:18.000" end="00:00:19.500" style="ar">نرتدي هذا ونخرج؟</p>
+    <p xml:id="SELECT_4_14_0_1_7" begin="00:00:29.200" end="00:00:30.500" style="ar">رائع...</p>
+    <p xml:id="SELECT_4_14_0_1_8" begin="00:00:32.700" end="00:00:35.100" style="ar">لم أرتدي شيئا مثل هذا كثيرا...</p>
+    <p xml:id="SELECT_4_14_0_1_9" begin="00:00:35.100" end="00:00:36.900" style="ar">هل أجرب شيئا آخر؟</p>
+    <p xml:id="SELECT_4_14_0_1_10" begin="00:00:36.900" end="00:00:37.500" style="ar">لا، لا، لا!</p>
+    <p xml:id="SELECT_4_14_0_1_11" begin="00:00:37.600" end="00:00:40.200" style="ar">فلنرتدي هذا ونخرج بالتأكيد!</p>
+    <p xml:id="SELECT_4_14_0_1_12" begin="00:00:41.000" end="00:00:42.000" style="ar">تمام...</p>
+  </div></body>
+</tt>

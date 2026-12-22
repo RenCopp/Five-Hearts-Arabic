@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_5_06_1_3_0" begin="00:00:01.500" end="00:00:02.400" style="ar">مرحبا، مال سوك</p>
+    <p xml:id="SELECT_5_06_1_3_1" begin="00:00:03.400" end="00:00:04.500" style="ar">استيقظي</p>
+    <p xml:id="SELECT_5_06_1_3_2" begin="00:00:05.500" end="00:00:06.400" style="ar">هل أنت نائمة حقا؟</p>
+    <p xml:id="SELECT_5_06_1_3_3" begin="00:00:11.400" end="00:00:12.800" style="ar">...يومان...</p>
+    <p xml:id="SELECT_5_06_1_3_4" begin="00:00:15.800" end="00:00:17.200" style="ar">أوه، هل أنت مستيقظة؟</p>
+    <p xml:id="SELECT_5_06_1_3_5" begin="00:00:17.200" end="00:00:19.500" style="ar">لم أقل أي شيء غريب أثناء نومي، أليس كذلك؟</p>
+    <p xml:id="SELECT_5_06_1_3_6" begin="00:00:19.500" end="00:00:20.500" style="ar">غريب؟</p>
+    <p xml:id="SELECT_5_06_1_3_7" begin="00:00:20.900" end="00:00:21.600" style="ar">مثل...</p>
+    <p xml:id="SELECT_5_06_1_3_8" begin="00:00:21.600" end="00:00:23.400" style="ar">مناداة اسم شخص ما أو شيء من هذا القبيل...؟</p>
+    <p xml:id="SELECT_5_06_1_3_9" begin="00:00:23.700" end="00:00:24.400" style="ar">من...؟</p>
+    <p xml:id="SELECT_5_06_1_3_10" begin="00:00:25.000" end="00:00:25.700" style="ar">لا تهتم!</p>
+    <p xml:id="SELECT_5_06_1_3_11" begin="00:00:25.700" end="00:00:27.200" style="ar">نحن على الشاطئ، أليس كذلك؟</p>
+    <p xml:id="SELECT_5_06_1_3_12" begin="00:00:27.200" end="00:00:28.500" style="ar">نعم نحن هنا!</p>
+  </div></body>
+</tt>

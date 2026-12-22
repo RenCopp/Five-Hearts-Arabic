@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_5_16_3_0_0" begin="00:00:03.800" end="00:00:05.000" style="ar">مين جونغ...!</p>
+    <p xml:id="EPISODE_5_16_3_0_1" begin="00:00:05.500" end="00:00:07.000" style="ar">أنت هنا؟</p>
+    <p xml:id="EPISODE_5_16_3_0_2" begin="00:00:07.900" end="00:00:09.500" style="ar">ماذا كنت تستمع إليه؟</p>
+    <p xml:id="EPISODE_5_16_3_0_3" begin="00:00:10.400" end="00:00:12.500" style="ar">أوه، لا شيء خاص...!</p>
+    <p xml:id="EPISODE_5_16_3_0_4" begin="00:00:12.500" end="00:00:14.200" style="ar">اعتقدت أنك لن تأتي...</p>
+    <p xml:id="EPISODE_5_16_3_0_5" begin="00:00:15.000" end="00:00:17.300" style="ar">مين جونغ...</p>
+    <p xml:id="EPISODE_5_16_3_0_6" begin="00:00:17.900" end="00:00:19.600" style="ar">لماذا تتجنبين النظر في عيني؟</p>
+    <p xml:id="EPISODE_5_16_3_0_7" begin="00:00:20.000" end="00:00:21.000" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_5_16_3_0_8" begin="00:00:21.000" end="00:00:23.500" style="ar">هل هذا بسبب ما حدث في الحمام في وقت سابق...</p>
+    <p xml:id="EPISODE_5_16_3_0_9" begin="00:00:23.600" end="00:00:25.200" style="ar">لا، إطلاقا!</p>
+    <p xml:id="EPISODE_5_16_3_0_10" begin="00:00:25.800" end="00:00:27.400" style="ar">ليس الأمر كذلك...</p>
+    <p xml:id="EPISODE_5_16_3_0_11" begin="00:00:31.400" end="00:00:32.000" style="ar">ماذا تعتقد بي؟</p>
+    <p xml:id="EPISODE_5_16_3_0_12" begin="00:00:32.000" end="00:00:33.400" style="ar">ليس مثل مينغ مينغ</p>
+    <p xml:id="EPISODE_5_16_3_0_13" begin="00:00:33.900" end="00:00:35.500" style="ar">بل كشخصي الحقيقي.</p>
+    <p xml:id="EPISODE_5_16_3_0_14" begin="00:00:36.200" end="00:00:37.700" style="ar">همم...</p>
+    <p xml:id="EPISODE_5_16_3_0_15" begin="00:00:39.150" end="00:00:41.900" style="ar">هل تتذكر اليوم الذي التقينا فيه لأول مرة؟</p>
+    <p xml:id="EPISODE_5_16_3_0_16" begin="00:00:42.700" end="00:00:45.800" style="ar">لقد كان اليوم الأكثر إحراجا في حياتي...</p>
+    <p xml:id="EPISODE_5_16_3_0_17" begin="00:00:47.400" end="00:00:49.700" style="ar">على الرغم من أنني أسعى</p>
+    <p xml:id="EPISODE_5_16_3_0_18" begin="00:00:49.700" end="00:00:51.600" style="ar">للحصول على التقدير</p>
+    <p xml:id="EPISODE_5_16_3_0_19" begin="00:00:52.300" end="00:00:54.500" style="ar">لقد كان محرجا للغاية</p>
+    <p xml:id="EPISODE_5_16_3_0_20" begin="00:00:55.100" end="00:00:56.600" style="ar">أن يعرفني الناس.</p>
+    <p xml:id="EPISODE_5_16_3_0_21" begin="00:00:56.600" end="00:00:58.700" style="ar">أردت أن أختبئ...</p>
+    <p xml:id="EPISODE_5_16_3_0_22" begin="00:01:01.500" end="00:01:02.400" style="ar">يا لها من شكوى مترفة!</p>
+    <p xml:id="EPISODE_5_16_3_0_23" begin="00:01:02.400" end="00:01:04.300" style="ar">من &quot;أيدول فاشلة&quot;!</p>
+    <p xml:id="EPISODE_5_16_3_0_24" begin="00:01:06.700" end="00:01:08.100" style="ar">مين جونغ...</p>
+    <p xml:id="EPISODE_5_16_3_0_25" begin="00:01:10.000" end="00:01:11.200" style="ar">لكنك كنت دائما هناك من أجلي</p>
+    <p xml:id="EPISODE_5_16_3_0_26" begin="00:01:11.200" end="00:01:12.800" style="ar">مثل شجرة</p>
+    <p xml:id="EPISODE_5_16_3_0_27" begin="00:01:12.800" end="00:01:16.100" style="ar">ثابتة وموثوقة.</p>
+    <p xml:id="EPISODE_5_16_3_0_28" begin="00:01:16.400" end="00:01:19.300" style="ar">ربما أصبحت جشعا جدا</p>
+    <p xml:id="EPISODE_5_16_3_0_29" begin="00:01:20.600" end="00:01:23.030" style="ar">الراحة تحت ظلك.</p>
+    <p xml:id="EPISODE_5_16_3_0_30" begin="00:01:25.240" end="00:01:26.400" style="ar">لا أريد أن أكون</p>
+    <p xml:id="EPISODE_5_16_3_0_31" begin="00:01:27.000" end="00:01:29.400" style="ar">مجرد نجمة لك.</p>
+    <p xml:id="EPISODE_5_16_3_0_32" begin="00:01:30.300" end="00:01:31.700" style="ar">أنا...</p>
+    <p xml:id="EPISODE_5_16_3_0_33" begin="00:01:32.600" end="00:01:33.900" style="ar">لا تقل شيئا!</p>
+    <p xml:id="EPISODE_5_16_3_0_34" begin="00:01:34.300" end="00:01:35.800" style="ar">فقط فكر في الأمر!</p>
+    <p xml:id="EPISODE_5_16_3_0_35" begin="00:01:37.200" end="00:01:38.000" style="ar">أحتاج إلى تغيير ملابسي...</p>
+    <p xml:id="EPISODE_5_16_3_0_36" begin="00:01:38.000" end="00:01:39.800" style="ar">ألن تغادر؟</p>
+    <p xml:id="EPISODE_5_16_3_0_37" begin="00:01:41.500" end="00:01:42.700" style="ar">أوه، سأذهب!</p>
+    <p xml:id="EPISODE_5_16_3_0_38" begin="00:01:43.300" end="00:01:44.700" style="ar">تصبحين على خير، مين جونغ!</p>
+  </div></body>
+</tt>

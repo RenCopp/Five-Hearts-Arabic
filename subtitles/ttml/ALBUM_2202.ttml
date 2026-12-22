@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ALBUM_2202_0" begin="00:00:00.700" end="00:00:01.700" style="ar">مع السلامة!!</p>
+    <p xml:id="ALBUM_2202_1" begin="00:00:02.700" end="00:00:06.400" style="ar">عذرا! عذرا!</p>
+    <p xml:id="ALBUM_2202_2" begin="00:00:15.300" end="00:00:19.300" style="ar">بيت مشترك؟ هل سلم للشخص الخطأ؟</p>
+    <p xml:id="ALBUM_2202_3" begin="00:00:24.000" end="00:00:27.400" style="ar">يو-و: مرحبا، فريق الفيلم يريدون الشرب الليلة.</p>
+    <p xml:id="ALBUM_2202_4" begin="00:00:28.000" end="00:00:29.600" style="ar">لوا: إنهم قادمون إلى مكاننا، أليس كذلك؟</p>
+    <p xml:id="ALBUM_2202_5" begin="00:00:29.700" end="00:00:31.400" style="ar">لوا: هل سيبقون عندنا مرة أخرى؟</p>
+    <p xml:id="ALBUM_2202_6" begin="00:00:32.200" end="00:00:33.600" style="ar">يو: يا للأسف.</p>
+    <p xml:id="ALBUM_2202_7" begin="00:00:33.600" end="00:00:36.400" style="ar">لوا: نعم، إنهم يقيمون في غرفة مين جونغ، أليس كذلك؟</p>
+    <p xml:id="ALBUM_2202_8" begin="00:00:36.500" end="00:00:40.700" style="ar">يو-و: هل هناك مكان آخر؟ إنه سرير الغرفة المشتركة، هههههه.</p>
+    <p xml:id="ALBUM_2202_9" begin="00:00:41.000" end="00:00:43.400" style="ar">لوا: الرجال سيحضرون المشروبات، أليس كذلك؟</p>
+    <p xml:id="ALBUM_2202_10" begin="00:00:43.400" end="00:00:45.100" style="ar">يو-و: هل قرأ مينغ مينغ هذا؟</p>
+    <p xml:id="ALBUM_2202_11" begin="00:00:45.100" end="00:00:48.900" style="ar">لوا: أنت مشغول بعمل بدوام جزئي~ شكرا لك</p>
+    <p xml:id="ALBUM_2202_12" begin="00:00:57.600" end="00:00:59.000" style="ar">(منشور من والدي يومان عن بيت مشترك)</p>
+  </div></body>
+</tt>

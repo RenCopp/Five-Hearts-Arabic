@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_31_1_1_0" begin="00:00:01.900" end="00:00:03.500" style="ar">أنت تهتم حقا بالطول، أليس كذلك؟</p>
+    <p xml:id="SELECT_2_31_1_1_1" begin="00:00:03.500" end="00:00:06.180" style="ar">نعم، أنا لا أواعد أي شخص يقل طوله عن 180 سم.</p>
+    <p xml:id="SELECT_2_31_1_1_2" begin="00:00:06.180" end="00:00:08.650" style="ar">أوه؟ أنا أطول من 180 سم.</p>
+    <p xml:id="SELECT_2_31_1_1_3" begin="00:00:08.650" end="00:00:09.300" style="ar">وماذا في ذلك؟</p>
+    <p xml:id="SELECT_2_31_1_1_4" begin="00:00:09.300" end="00:00:12.500" style="ar">هل تعتقد أنك تستطيع مواعدتي فقط لأنك طويل القامة؟</p>
+    <p xml:id="SELECT_2_31_1_1_5" begin="00:00:13.000" end="00:00:15.300" style="ar">ليس بالضبط...</p>
+    <p xml:id="SELECT_2_31_1_1_6" begin="00:00:16.300" end="00:00:18.500" style="ar">بصراحة، أنا فقط لا أريد</p>
+    <p xml:id="SELECT_2_31_1_1_7" begin="00:00:19.000" end="00:00:21.000" style="ar">أي شخص مثل والدي.</p>
+    <p xml:id="SELECT_2_31_1_1_8" begin="00:00:21.300" end="00:00:25.100" style="ar">حقا؟ معظم الناس يريدون شخصا مثل والدهم.</p>
+    <p xml:id="SELECT_2_31_1_1_9" begin="00:00:26.500" end="00:00:27.900" style="ar">لقد انتهيت من الأكل!</p>
+    <p xml:id="SELECT_2_31_1_1_10" begin="00:00:30.200" end="00:00:32.000" style="ar">شكرا على الوجبة، يومان.</p>
+    <p xml:id="SELECT_2_31_1_1_11" begin="00:00:32.000" end="00:00:33.800" style="ar">اعتن بهذا المنزل المشترك من الآن فصاعدا.</p>
+  </div></body>
+</tt>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_5_09_3_0_0" begin="00:00:00.300" end="00:00:01.800" style="ar">ماذا، أوبا؟</p>
+    <p xml:id="EPISODE_5_09_3_0_1" begin="00:00:02.000" end="00:00:04.300" style="ar">هل تعجبك ملابس السباحة الخاصة بي أكثر؟</p>
+    <p xml:id="EPISODE_5_09_3_0_2" begin="00:00:04.300" end="00:00:05.900" style="ar">الأخضر؟</p>
+    <p xml:id="EPISODE_5_09_3_0_3" begin="00:00:05.900" end="00:00:07.800" style="ar">إنه يناسبك جيدا!</p>
+    <p xml:id="EPISODE_5_09_3_0_4" begin="00:00:07.800" end="00:00:08.960" style="ar">حقا؟</p>
+    <p xml:id="EPISODE_5_09_3_0_5" begin="00:00:09.400" end="00:00:10.300" style="ar">أوبا</p>
+    <p xml:id="EPISODE_5_09_3_0_6" begin="00:00:10.300" end="00:00:12.400" style="ar">لقد كبرت حقا، أليس كذلك؟</p>
+    <p xml:id="EPISODE_5_09_3_0_7" begin="00:00:12.600" end="00:00:13.600" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_5_09_3_0_8" begin="00:00:22.000" end="00:00:23.900" style="ar">هذا يدغدغني~</p>
+    <p xml:id="EPISODE_5_09_3_0_9" begin="00:00:29.000" end="00:00:30.400" style="ar">الرمال كلها دخلت إلى الداخل...</p>
+    <p xml:id="EPISODE_5_09_3_0_10" begin="00:00:30.400" end="00:00:31.800" style="ar">هل ارتديته بشكل فضفاض جدا؟</p>
+    <p xml:id="EPISODE_5_09_3_0_11" begin="00:00:31.900" end="00:00:32.800" style="ar">ماذا قلت، أون بي؟</p>
+    <p xml:id="EPISODE_5_09_3_0_12" begin="00:00:32.800" end="00:00:35.000" style="ar">أوه، لا شيء~</p>
+    <p xml:id="EPISODE_5_09_3_0_13" begin="00:00:35.400" end="00:00:36.800" style="ar">كيف يبدو؟ هل هو مناسب؟</p>
+    <p xml:id="EPISODE_5_09_3_0_14" begin="00:00:36.800" end="00:00:37.400" style="ar">نعم!</p>
+    <p xml:id="EPISODE_5_09_3_0_15" begin="00:00:37.400" end="00:00:38.500" style="ar">إنه منعش!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_04_0_2_0" begin="00:00:02.300" end="00:00:04.800" style="ar">بجدية، لماذا ألبومك مضحك دائما؟</p>
+    <p xml:id="SELECT_2_04_0_2_1" begin="00:00:04.800" end="00:00:07.200" style="ar">لماذا... في ذلك الوقت كنت في قمة جمالي!</p>
+    <p xml:id="SELECT_2_04_0_2_2" begin="00:00:07.200" end="00:00:08.600" style="ar">لقد كنت لطيفا حينها...</p>
+    <p xml:id="SELECT_2_04_0_2_3" begin="00:00:09.500" end="00:00:11.400" style="ar">ماذا حدث الآن؟</p>
+    <p xml:id="SELECT_2_04_0_2_4" begin="00:00:17.500" end="00:00:18.600" style="ar">أوف، تفوح منك رائحة العرق!</p>
+    <p xml:id="SELECT_2_04_0_2_5" begin="00:00:19.500" end="00:00:21.900" style="ar">نعم، لقد تعرقت كثيرا اليوم...</p>
+    <p xml:id="SELECT_2_04_0_2_6" begin="00:00:22.200" end="00:00:24.400" style="ar">من الأفضل أن تستحم قبل أن تذهب إلى السرير.</p>
+    <p xml:id="SELECT_2_04_0_2_7" begin="00:00:24.400" end="00:00:26.300" style="ar">أنا كسول جدا...</p>
+    <p xml:id="SELECT_2_04_0_2_8" begin="00:00:26.300" end="00:00:30.000" style="ar">أنت لا تستحم قبل النوم، ولهذا السبب تصبح رائحة غرفتك غريبة.</p>
+    <p xml:id="SELECT_2_04_0_2_9" begin="00:00:30.000" end="00:00:32.500" style="ar">سأغسله لاحقا...</p>
+    <p xml:id="SELECT_2_04_0_2_10" begin="00:00:33.200" end="00:00:35.000" style="ar">أوه، صحيح.</p>
+    <p xml:id="SELECT_2_04_0_2_11" begin="00:00:35.800" end="00:00:36.700" style="ar">تادا~</p>
+    <p xml:id="SELECT_2_04_0_2_12" begin="00:00:36.900" end="00:00:39.000" style="ar">انتظر، هل قمت بإزالة ذلك؟</p>
+    <p xml:id="SELECT_2_04_0_2_13" begin="00:00:39.000" end="00:00:42.000" style="ar">نعم، كما تعلم، كنت أرغب بشدة في هذه الغرفة المجاورة لغرفتك.</p>
+  </div></body>
+</tt>

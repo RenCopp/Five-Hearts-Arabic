@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_15_2_0_0" begin="00:00:06.500" end="00:00:09.400" style="ar">أردت أن أعرض لكم أداء جيدا</p>
+    <p xml:id="EPISODE_3_15_2_0_1" begin="00:00:09.400" end="00:00:11.500" style="ar">لأنك كنت من المعجبين منذ البداية.</p>
+    <p xml:id="EPISODE_3_15_2_0_2" begin="00:00:12.000" end="00:00:13.300" style="ar">أنا آسفة!</p>
+    <p xml:id="EPISODE_3_15_2_0_3" begin="00:00:14.000" end="00:00:14.900" style="ar">لا، لا بأس...</p>
+    <p xml:id="EPISODE_3_15_2_0_4" begin="00:00:15.400" end="00:00:16.800" style="ar">في الواقع، أنا سعيد</p>
+    <p xml:id="EPISODE_3_15_2_0_5" begin="00:00:16.800" end="00:00:18.900" style="ar">لقد كنت معك عندما حدث هذا.</p>
+    <p xml:id="EPISODE_3_15_2_0_6" begin="00:00:18.900" end="00:00:20.400" style="ar">يسعدني أن أعرف ذلك.</p>
+    <p xml:id="EPISODE_3_15_2_0_7" begin="00:00:21.400" end="00:00:22.600" style="ar">يومان،</p>
+    <p xml:id="EPISODE_3_15_2_0_8" begin="00:00:22.900" end="00:00:24.500" style="ar">إذا كان الأمر مناسبا لك</p>
+    <p xml:id="EPISODE_3_15_2_0_9" begin="00:00:25.000" end="00:00:26.400" style="ar">هل يمكنك البقاء معنا</p>
+    <p xml:id="EPISODE_3_15_2_0_10" begin="00:00:26.400" end="00:00:28.100" style="ar">في المرة القادمة؟</p>
+    <p xml:id="EPISODE_3_15_2_0_11" begin="00:00:28.500" end="00:00:30.000" style="ar">كمديري؟</p>
+  </div></body>
+</tt>

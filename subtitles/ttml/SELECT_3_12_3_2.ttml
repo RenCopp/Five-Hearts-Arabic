@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_12_3_2_0" begin="00:00:00.700" end="00:00:01.400" style="ar">أيها المدير!</p>
+    <p xml:id="SELECT_3_12_3_2_1" begin="00:00:01.400" end="00:00:03.200" style="ar">هل يجب علينا التحقق من الأرضية أيضا؟</p>
+    <p xml:id="SELECT_3_12_3_2_2" begin="00:00:04.200" end="00:00:05.900" style="ar">لماذا سيكون على الأرض؟</p>
+    <p xml:id="SELECT_3_12_3_2_3" begin="00:00:05.900" end="00:00:08.100" style="ar">ربما سقط</p>
+    <p xml:id="SELECT_3_12_3_2_4" begin="00:00:08.100" end="00:00:10.100" style="ar">بينما كنا نحرك الأشياء...</p>
+    <p xml:id="SELECT_3_12_3_2_5" begin="00:00:10.500" end="00:00:11.800" style="ar">حسنا، حسنا.</p>
+    <p xml:id="SELECT_3_12_3_2_6" begin="00:00:16.000" end="00:00:16.600" style="ar">أوه!</p>
+    <p xml:id="SELECT_3_12_3_2_7" begin="00:00:22.300" end="00:00:23.600" style="ar">إنه هنا فعلا!</p>
+    <p xml:id="SELECT_3_12_3_2_8" begin="00:00:23.600" end="00:00:26.000" style="ar">أرأيت؟ لقد قلت لك ذلك!</p>
+  </div></body>
+</tt>

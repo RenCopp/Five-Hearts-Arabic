@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_703_0" begin="00:00:00.900" end="00:00:02.000" style="ar">هاه؟</p>
+    <p xml:id="OBJECT_703_1" begin="00:00:02.000" end="00:00:04.000" style="ar">هل هذه صورة مين جونغ عندما كانت طفلة؟</p>
+    <p xml:id="OBJECT_703_2" begin="00:00:05.300" end="00:00:06.600" style="ar">وبجانبها...</p>
+    <p xml:id="OBJECT_703_3" begin="00:00:06.600" end="00:00:07.500" style="ar">هل هذا والدها؟</p>
+  </div></body>
+</tt>

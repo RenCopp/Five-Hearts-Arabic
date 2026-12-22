@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_11_00_0_0_0" begin="00:00:02.400" end="00:00:03.400" style="ar">هل تمانع إذا دخلت؟</p>
+    <p xml:id="EPISODE_11_00_0_0_1" begin="00:00:03.500" end="00:00:04.400" style="ar">بالتأكيد!</p>
+    <p xml:id="EPISODE_11_00_0_0_2" begin="00:00:11.400" end="00:00:12.500" style="ar">تفضل، اشرب هذا.</p>
+    <p xml:id="EPISODE_11_00_0_0_3" begin="00:00:15.200" end="00:00:16.900" style="ar">إذن ماذا فعلت بالأمس؟</p>
+    <p xml:id="EPISODE_11_00_0_0_4" begin="00:00:17.500" end="00:00:20.300" style="ar">لقد تحسن أدائي في عملي في متجر البقالة.</p>
+    <p xml:id="EPISODE_11_00_0_0_5" begin="00:00:20.300" end="00:00:21.500" style="ar">أمس...</p>
+    <p xml:id="EPISODE_11_00_0_0_6" begin="00:00:21.500" end="00:00:24.500" style="ar">حتى أن بعض العملاء أثنوا علي بسبب حسن استقبالي لهم!</p>
+    <p xml:id="EPISODE_11_00_0_0_7" begin="00:00:25.400" end="00:00:27.400" style="ar">إذا واصلت العمل الجاد بهذه الطريقة...</p>
+    <p xml:id="EPISODE_11_00_0_0_8" begin="00:00:27.600" end="00:00:29.800" style="ar">هل تعتقد أنني سأتمكن من الخروج إلى العالم الخارجي مرات أكثر؟</p>
+  </div></body>
+</tt>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ALBUM_2500_0" begin="00:00:01.600" end="00:00:04.000" style="ar">في جسم صغير كهذا، أين يمكن أن توجه الضربات...</p>
+    <p xml:id="ALBUM_2500_1" begin="00:00:06.100" end="00:00:07.700" style="ar">ما اسم صديقك؟</p>
+    <p xml:id="ALBUM_2500_2" begin="00:00:07.700" end="00:00:08.900" style="ar">جو سيونغ يي...</p>
+    <p xml:id="ALBUM_2500_3" begin="00:00:10.700" end="00:00:11.700" style="ar">هل...</p>
+    <p xml:id="ALBUM_2500_4" begin="00:00:12.600" end="00:00:14.300" style="ar">فعل بك هذا أمك أو أبوك؟</p>
+    <p xml:id="ALBUM_2500_5" begin="00:00:14.300" end="00:00:16.000" style="ar">...</p>
+    <p xml:id="ALBUM_2500_6" begin="00:00:16.570" end="00:00:17.500" style="ar">سيونغ يي</p>
+    <p xml:id="ALBUM_2500_7" begin="00:00:18.000" end="00:00:18.700" style="ar">دعينا...</p>
+    <p xml:id="ALBUM_2500_8" begin="00:00:20.200" end="00:00:22.000" style="ar">نغير ملابسك إلى هذه الملابس أولا.</p>
+    <p xml:id="ALBUM_2500_9" begin="00:00:28.300" end="00:00:29.300" style="ar">أوه.</p>
+    <p xml:id="ALBUM_2500_10" begin="00:00:29.300" end="00:00:30.600" style="ar">الملابس كبيرة بعض الشيء...!</p>
+    <p xml:id="ALBUM_2500_11" begin="00:00:31.700" end="00:00:32.900" style="ar">لقد سخنت بعض الحليب</p>
+    <p xml:id="ALBUM_2500_12" begin="00:00:33.200" end="00:00:34.100" style="ar">اشرب الحليب على مهل.</p>
+    <p xml:id="ALBUM_2500_13" begin="00:00:34.100" end="00:00:35.600" style="ar">ولننم في هذه الغرفة الليلة، اتفقنا؟</p>
+    <p xml:id="ALBUM_2500_14" begin="00:00:47.700" end="00:00:49.000" style="ar">(يومان)</p>
+  </div></body>
+</tt>

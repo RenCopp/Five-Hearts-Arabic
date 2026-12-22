@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_22_2_0_0" begin="00:00:00.300" end="00:00:00.900" style="ar">يا!</p>
+    <p xml:id="EPISODE_4_22_2_0_1" begin="00:00:01.200" end="00:00:02.600" style="ar">اجمع المال!</p>
+    <p xml:id="EPISODE_4_22_2_0_2" begin="00:00:03.800" end="00:00:04.800" style="ar">هاه؟!</p>
+    <p xml:id="EPISODE_4_22_2_0_3" begin="00:00:07.400" end="00:00:08.800" style="ar">عليك اللعنة...</p>
+  </div></body>
+</tt>

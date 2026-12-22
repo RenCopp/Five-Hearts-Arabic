@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_29_1_4_0" begin="00:00:00.800" end="00:00:02.400" style="ar">مستحيل ألا تكون INTJ!</p>
+    <p xml:id="SELECT_2_29_1_4_1" begin="00:00:02.400" end="00:00:03.600" style="ar">هذا مستحيل!</p>
+  </div></body>
+</tt>

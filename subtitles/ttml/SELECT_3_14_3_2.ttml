@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_14_3_2_0" begin="00:00:00.800" end="00:00:02.300" style="ar">بالتأكيد أعطني هاتفك!</p>
+    <p xml:id="SELECT_3_14_3_2_1" begin="00:00:03.000" end="00:00:04.000" style="ar">دعونا نلتقط صورة!</p>
+    <p xml:id="SELECT_3_14_3_2_2" begin="00:00:04.000" end="00:00:05.000" style="ar">حسنا.</p>
+    <p xml:id="SELECT_3_14_3_2_3" begin="00:00:05.500" end="00:00:07.200" style="ar">حسنا، اقترب~</p>
+    <p xml:id="SELECT_3_14_3_2_4" begin="00:00:07.200" end="00:00:08.500" style="ar">حسنا~</p>
+    <p xml:id="SELECT_3_14_3_2_5" begin="00:00:09.500" end="00:00:10.700" style="ar">جاهز~</p>
+    <p xml:id="SELECT_3_14_3_2_6" begin="00:00:11.200" end="00:00:15.400" style="ar">واحد، اثنان، ثلاثة، كليك!</p>
+    <p xml:id="SELECT_3_14_3_2_7" begin="00:00:16.300" end="00:00:17.500" style="ar">ماذا عن وضعية يد بيد؟</p>
+    <p xml:id="SELECT_3_14_3_2_8" begin="00:00:18.000" end="00:00:18.400" style="ar">أوه؟</p>
+    <p xml:id="SELECT_3_14_3_2_9" begin="00:00:18.400" end="00:00:20.000" style="ar">دعونا نفعل ذلك!</p>
+    <p xml:id="SELECT_3_14_3_2_10" begin="00:00:21.300" end="00:00:23.400" style="ar">واحد اثنين ثلاثة!</p>
+    <p xml:id="SELECT_3_14_3_2_11" begin="00:00:23.500" end="00:00:24.500" style="ar">كليك!</p>
+    <p xml:id="SELECT_3_14_3_2_12" begin="00:00:25.500" end="00:00:27.000" style="ar">ووضعية القلب للواحدة الأخيرة~</p>
+    <p xml:id="SELECT_3_14_3_2_13" begin="00:00:27.000" end="00:00:28.000" style="ar">قلب...!</p>
+    <p xml:id="SELECT_3_14_3_2_14" begin="00:00:28.000" end="00:00:29.000" style="ar">القلب~</p>
+    <p xml:id="SELECT_3_14_3_2_15" begin="00:00:30.100" end="00:00:31.900" style="ar">واحد اثنين ثلاثة!</p>
+    <p xml:id="SELECT_3_14_3_2_16" begin="00:00:31.900" end="00:00:32.900" style="ar">كليك!</p>
+    <p xml:id="SELECT_3_14_3_2_17" begin="00:00:33.500" end="00:00:34.800" style="ar">يبدو جيدا!</p>
+    <p xml:id="SELECT_3_14_3_2_18" begin="00:00:34.800" end="00:00:36.300" style="ar">شكرا جزيلا... شكرا لك!</p>
+    <p xml:id="SELECT_3_14_3_2_19" begin="00:00:38.400" end="00:00:39.300" style="ar">مين جونغ!</p>
+    <p xml:id="SELECT_3_14_3_2_20" begin="00:00:39.300" end="00:00:41.700" style="ar">أنا جيد جدا في التقاط الصور~</p>
+    <p xml:id="SELECT_3_14_3_2_21" begin="00:00:41.700" end="00:00:43.300" style="ar">لقطات العمر كلها!</p>
+    <p xml:id="SELECT_3_14_3_2_22" begin="00:00:43.300" end="00:00:44.300" style="ar">هاها~</p>
+    <p xml:id="SELECT_3_14_3_2_23" begin="00:00:46.000" end="00:00:47.400" style="ar">ل-لنذهب معا!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPILOGUE_3_20_1_0_0" begin="00:00:19.500" end="00:00:21.300" style="ar">آه، لقد مضى وقت طويل منذ أن كنت في كوريا!</p>
+    <p xml:id="EPILOGUE_3_20_1_0_1" begin="00:00:29.500" end="00:00:32.000" style="ar">أون بي، لنتزوج بعد عشر سنوات - من يومان.
+(ملاحظة أعطاها يومان لأون بي عندما كانا طفلين.)</p>
+    <p xml:id="EPILOGUE_3_20_1_0_2" begin="00:00:33.100" end="00:00:34.100" style="ar">يومان</p>
+    <p xml:id="EPILOGUE_3_20_1_0_3" begin="00:00:34.100" end="00:00:36.300" style="ar">لم يعد هناك مكان لنساء أخريات في حياتك الآن!</p>
+  </div></body>
+</tt>

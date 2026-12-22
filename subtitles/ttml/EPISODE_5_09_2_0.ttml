@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_5_09_2_0_0" begin="00:00:00.500" end="00:00:02.800" style="ar">إذن، يومان، أنت تحب هذا النوع من الأسلوب، أليس كذلك؟</p>
+    <p xml:id="EPISODE_5_09_2_0_1" begin="00:00:03.500" end="00:00:04.600" style="ar">فهمت~</p>
+    <p xml:id="EPISODE_5_09_2_0_2" begin="00:00:05.000" end="00:00:07.400" style="ar">هاه؟ لا، ليس كذلك...!</p>
+    <p xml:id="EPISODE_5_09_2_0_3" begin="00:00:07.800" end="00:00:09.000" style="ar">إنه فقط... مثير للاهتمام...</p>
+    <p xml:id="EPISODE_5_09_2_0_4" begin="00:00:09.400" end="00:00:10.300" style="ar">مثير للاهتمام؟</p>
+    <p xml:id="EPISODE_5_09_2_0_5" begin="00:00:11.000" end="00:00:12.800" style="ar">ما هو المثير للاهتمام في هذا الأمر؟</p>
+    <p xml:id="EPISODE_5_09_2_0_6" begin="00:00:20.500" end="00:00:21.600" style="ar">ماذا تنتظر؟ ألم تضعه بعد؟</p>
+    <p xml:id="EPISODE_5_09_2_0_7" begin="00:00:22.700" end="00:00:25.100" style="ar">انتظر... لا تخبرني أنك لا تعرف حتى كيفية استخدام الزيت؟</p>
+    <p xml:id="EPISODE_5_09_2_0_8" begin="00:00:25.500" end="00:00:27.200" style="ar">ل-لا، بالطبع أعرف!</p>
+    <p xml:id="EPISODE_5_09_2_0_9" begin="00:00:29.000" end="00:00:29.700" style="ar">آه! هذا بارد!</p>
+    <p xml:id="EPISODE_5_09_2_0_10" begin="00:00:30.700" end="00:00:32.000" style="ar">انظر، لقد أخفتني.</p>
+    <p xml:id="EPISODE_5_09_2_0_11" begin="00:00:32.200" end="00:00:33.800" style="ar">تأكد من تطبيقه بشكل صحيح!</p>
+    <p xml:id="EPISODE_5_09_2_0_12" begin="00:00:34.700" end="00:00:35.200" style="ar">تمام، حسنا!</p>
+    <p xml:id="EPISODE_5_09_2_0_13" begin="00:00:39.000" end="00:00:39.600" style="ar">ماذا تفعل؟</p>
+    <p xml:id="EPISODE_5_09_2_0_14" begin="00:00:39.600" end="00:00:40.600" style="ar">هاه؟</p>
+    <p xml:id="EPISODE_5_09_2_0_15" begin="00:00:41.000" end="00:00:42.700" style="ar">يجب عليك إرخاؤه أولا.</p>
+    <p xml:id="EPISODE_5_09_2_0_16" begin="00:00:43.200" end="00:00:44.100" style="ar">فكها؟ ه-هذا؟</p>
+    <p xml:id="EPISODE_5_09_2_0_17" begin="00:00:44.700" end="00:00:47.200" style="ar">نعم، تحتاج إلى فك الحزام لتطبيقه، أليس كذلك؟</p>
+    <p xml:id="EPISODE_5_09_2_0_18" begin="00:00:48.000" end="00:00:48.600" style="ar">أنا؟!</p>
+    <p xml:id="EPISODE_5_09_2_0_19" begin="00:00:49.400" end="00:00:50.600" style="ar">لا بأس، سأفعل ذلك بنفسي.</p>
+    <p xml:id="EPISODE_5_09_2_0_20" begin="00:01:14.200" end="00:01:16.400" style="ar">لقد وضعته كله على ظهرك...!</p>
+    <p xml:id="EPISODE_5_09_2_0_21" begin="00:01:17.000" end="00:01:18.700" style="ar">الآن عليك القيام بالجزء الأمامي أيضا.</p>
+    <p xml:id="EPISODE_5_09_2_0_22" begin="00:01:19.300" end="00:01:20.400" style="ar">الأمام؟</p>
+    <p xml:id="EPISODE_5_09_2_0_23" begin="00:01:20.400" end="00:01:21.900" style="ar">أليس هذا واضحا؟</p>
+    <p xml:id="EPISODE_5_09_2_0_24" begin="00:01:21.900" end="00:01:23.700" style="ar">هيا، أسرع وأعد ربطه.</p>
+    <p xml:id="EPISODE_5_09_2_0_25" begin="00:01:24.000" end="00:01:24.500" style="ar">أوه... صحيح.</p>
+  </div></body>
+</tt>

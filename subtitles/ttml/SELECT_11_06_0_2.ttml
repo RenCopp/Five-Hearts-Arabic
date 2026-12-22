@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_11_06_0_2_0" begin="00:00:01.400" end="00:00:03.700" style="ar">سيونغ يي، هل تعلمين أن عينيك جميلة حقا؟</p>
+    <p xml:id="SELECT_11_06_0_2_1" begin="00:00:04.000" end="00:00:05.000" style="ar">ماذا؟؟</p>
+    <p xml:id="SELECT_11_06_0_2_2" begin="00:00:05.100" end="00:00:08.000" style="ar">أراهن أن أي شخص ينظر إلى عينيك سوف يفكر بنفس الشيء.</p>
+    <p xml:id="SELECT_11_06_0_2_3" begin="00:00:08.700" end="00:00:12.400" style="ar">بصراحة، أعتقد أنني وقعت في حبك من النظرة الأولى تلك الليلة.</p>
+    <p xml:id="SELECT_11_06_0_2_4" begin="00:00:13.000" end="00:00:13.700" style="ar">ماذااا...!</p>
+    <p xml:id="SELECT_11_06_0_2_5" begin="00:00:14.000" end="00:00:15.000" style="ar">لماذا؟ لماذا؟</p>
+    <p xml:id="SELECT_11_06_0_2_6" begin="00:00:15.800" end="00:00:18.300" style="ar">عندما تقول شيئا لطيفا كهذا.</p>
+    <p xml:id="SELECT_11_06_0_2_7" begin="00:00:18.300" end="00:00:20.100" style="ar">لا أستطيع حتى النظر إليك!</p>
+    <p xml:id="SELECT_11_06_0_2_8" begin="00:00:20.400" end="00:00:22.800" style="ar">أوه... هل كان هذا كثيرا عليك؟</p>
+    <p xml:id="SELECT_11_06_0_2_9" begin="00:00:22.800" end="00:00:24.000" style="ar">لا، على الإطلاق! إنه فقط...</p>
+    <p xml:id="SELECT_11_06_0_2_10" begin="00:00:24.000" end="00:00:26.500" style="ar">لم أسمع شيئا كهذا من قبل...</p>
+  </div></body>
+</tt>

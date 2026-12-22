@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_00_0_0_0" begin="00:00:00.500" end="00:00:02.100" style="ar">هاه؟ قفل الباب يبدو غريبا.</p>
+    <p xml:id="EPISODE_3_00_0_0_1" begin="00:00:02.900" end="00:00:03.600" style="ar">أين؟</p>
+    <p xml:id="EPISODE_3_00_0_0_2" begin="00:00:03.800" end="00:00:04.900" style="ar">هنا!</p>
+    <p xml:id="EPISODE_3_00_0_0_3" begin="00:00:05.000" end="00:00:06.800" style="ar">أنت محق. لماذا يفعل ذلك فجأة؟</p>
+    <p xml:id="EPISODE_3_00_0_0_4" begin="00:00:06.800" end="00:00:08.800" style="ar">نعم، لم يكن الأمر كذلك من قبل.</p>
+    <p xml:id="EPISODE_3_00_0_0_5" begin="00:00:09.100" end="00:00:10.800" style="ar">لا...اممم...</p>
+    <p xml:id="EPISODE_3_00_0_0_6" begin="00:00:10.800" end="00:00:13.000" style="ar">ربما نحتاج إلى إصلاحه.</p>
+    <p xml:id="EPISODE_3_00_0_0_7" begin="00:00:13.000" end="00:00:15.500" style="ar">أشك في أن يومان يعرف كيفية إصلاح هذا.</p>
+    <p xml:id="EPISODE_3_00_0_0_8" begin="00:00:15.500" end="00:00:17.000" style="ar">ينبغي لنا أن نتصل بشخص ما.</p>
+    <p xml:id="EPISODE_3_00_0_0_9" begin="00:00:17.000" end="00:00:18.800" style="ar">هل هناك... مشكلة في الباب؟</p>
+    <p xml:id="EPISODE_3_00_0_0_10" begin="00:00:18.800" end="00:00:19.800" style="ar">مرحبا، يومان! يومان!</p>
+    <p xml:id="EPISODE_3_00_0_0_11" begin="00:00:19.800" end="00:00:20.800" style="ar">ماذا؟</p>
+  </div></body>
+</tt>

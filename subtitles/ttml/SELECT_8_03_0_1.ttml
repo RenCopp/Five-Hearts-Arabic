@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_8_03_0_1_0" begin="00:00:01.000" end="00:00:02.600" style="ar">واو... هذا رائع! الأغنية مذهلة!</p>
+    <p xml:id="SELECT_8_03_0_1_1" begin="00:00:03.000" end="00:00:03.800" style="ar">المقدمة جذبتني مباشرة،</p>
+    <p xml:id="SELECT_8_03_0_1_2" begin="00:00:03.800" end="00:00:05.400" style="ar">وهذا الانتقال من المقطع إلى الجسر؟</p>
+    <p xml:id="SELECT_8_03_0_1_3" begin="00:00:05.400" end="00:00:06.300" style="ar">لقد أثرت في بقوة.</p>
+    <p xml:id="SELECT_8_03_0_1_4" begin="00:00:06.900" end="00:00:08.000" style="ar">وبعد ذلك، في الكورس الثالث،</p>
+    <p xml:id="SELECT_8_03_0_1_5" begin="00:00:08.000" end="00:00:09.500" style="ar">عندما تبدأ آلات النحاس في العزف؟</p>
+    <p xml:id="SELECT_8_03_0_1_6" begin="00:00:10.000" end="00:00:11.400" style="ar">لقد أثر ذلك علي حقا!</p>
+    <p xml:id="SELECT_8_03_0_1_7" begin="00:00:11.700" end="00:00:13.700" style="ar">أوه، أنا مرتاحة جدا لأنك أحببته!</p>
+    <p xml:id="SELECT_8_03_0_1_8" begin="00:00:13.800" end="00:00:17.000" style="ar">بالمناسبة، هناك شيء كنت أريد أن أسألك عنه.</p>
+    <p xml:id="SELECT_8_03_0_1_9" begin="00:00:17.300" end="00:00:18.200" style="ar">ما الأمر؟</p>
+  </div></body>
+</tt>

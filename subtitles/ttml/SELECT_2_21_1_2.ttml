@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_21_1_2_0" begin="00:00:04.200" end="00:00:06.200" style="ar">أليست هذه بنفس لون بشرتي؟</p>
+    <p xml:id="SELECT_2_21_1_2_1" begin="00:00:07.200" end="00:00:09.300" style="ar">فقط أعطني الأسود.</p>
+    <p xml:id="SELECT_2_21_1_2_2" begin="00:00:24.300" end="00:00:26.900" style="ar">من الآن فصاعدا، إذا طلبت الجوارب، فأحضر لي هذه.</p>
+    <p xml:id="SELECT_2_21_1_2_3" begin="00:00:27.300" end="00:00:29.900" style="ar">... إذا كنت بحاجة إلى شيء مختلف، فسوف أخبرك.</p>
+    <p xml:id="SELECT_2_21_1_2_4" begin="00:00:30.700" end="00:00:32.900" style="ar">مفهوم</p>
+  </div></body>
+</tt>

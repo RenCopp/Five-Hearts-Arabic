@@ -1,0 +1,35 @@
+source_term;preferred_arabic;transliteration;context;do_not_translate;notes
+Yuman;يومان;Yūmān;"Character name (male lead); UI, dialogue, device status";false;Canonical spelling. Normalize variants يونام and يوماان to يومان.
+Mal-sook;مال سوك;Māl Sūk;Character name (female lead, 20-year friend);false;Keep the space. Normalize variant مالسوك.
+Min-jung;مين جونغ;Mīn Jūngh;Character name (idol, Park Min-jung);false;Normalize variants جونج and مينجونغ.
+Mingming;مينغ مينغ;Mīngh Mīngh;Mingming, idol stage name / in-game nickname;false;Spaced form. Normalize مينغمينغ and مينجمينج.
+Eun-bi;أون بي;Ūn Bī;Character name (Go Eun-bi);false;Normalize إيونبي, يونبي and اون بي.
+Seung-yi;سيونغ يي;Siyūngh Yī;Character name (Jo Seung-yi);false;Normalize سونغ to سيونغ.
+Gran;غران;Ghirān;Character name / stage name of Dong Gran;false;"Grandmother character; also referred to as الجدة."
+Oppa;أوبا;Ūbā;Korean term of address (used by younger women);false;"No shadda (project diacritic policy); do not translate as أخ."
+Manager Dong;المدير دونغ;al-Mudīr Dūngh;Gran's professional title;false;Used alongside الجدة.
+Milk Girls;فرقة ميلك جيرلز / فتيات الحليب;Firqat Mīlk Jīrlz / Fatayāt al-Ḥalīb;Idol group name;false;"Use فتيات الحليب in flowing dialogue and فرقة ميلك جيرلز for emphasis or clarity; never الفتيات الحليب or Latin Milk Girls."
+Milk Corporation;شركة الحليب;Sharikat al-Ḥalīb;Company where Yuman works;false;Do not leave Milk Corporation in Latin.
+OnlyMilk;OnlyMilk;OnlyMilk;Fan-community / platform brand name;true;"Brand name kept in Latin by product convention; whitelisted in QA."
+Five Hearts Under One Roof;خمسة قلوب تحت سقف واحد;Khamsat Qulūb taḥt Saqf Wāḥid;Game title (in-game album/interview mentions);false;Keep the full title as a unit.
+Tomato Market;سوق الطماطم;Sūq al-Ṭamāṭim;Second-hand deals platform;false;"In-game app name; translate."
+Gangnam;جانجنام;Jānjnām;Seoul district / station area;false;Gangnam Station = محطة جانجنام.
+Han River;نهر هان;Nahr Hān;Seoul landmark;false;Normalize نهر الهان to نهر هان.
+Namsan;نامسان;Nāmsān;Seoul landmark (Namsan Tower area);false;Transliterated place name.
+Spicy Americano;أمريكانو حار;Amrīkānū Ḥārr;Signature drink / item name;false;Descriptive variant: أمريكانو بالفلفل الحار.
+Spicy Pepper Americano;أمريكانو بالفلفل الحار;Amrīkānū bi-l-Filfil al-Ḥārr;Signature drink (full descriptive line);false;Use for the longer festival item name.
+idol;أيدول;Aydūl;K-pop performer (idol life, failed idol, idols);false;Do not mistranslate as صنم/أصنام or معبود. Plural أيدولات or النجمات where stylistically natural (e.g. النجمات الجميلات والموهوبات).
+hikikomori;هيكيكوموري;Hīkīkūmūrī;Recluse / shut-in (Seung-yi profile);false;Keep the following gloss: شخص منعزل.
+NewJeans;نيوجينز;Nyūjīnz;K-pop group reference (album Q&A);false;"Transliterate; do not leave Latin NewJeans in Arabic text."
+Instagram;إنستغرام;Instaghrām;Social media app;false;Transliterate.
+Netflix;نتفليكس;Natflīks;Streaming service;false;Transliterate.
+Disney+;ديزني+;Dīznī+;Streaming service;false;Keep the plus sign adjacent to ديزني.
+League of Legends;ليج أوف ليجندز;Līj Awf Lījandz;Video game title;false;Transliterate the full title.
+MapleStory;مابل ستوري;Mābil Stūrī;Video game title;false;Transliterate.
+MS Survival;إم إس سيرفايفل;Im Is Sīrfāyfil;TV survival show reference;false;Add برنامج when grammatically needed.
+MBTI;نمط الشخصية;Namṭ al-Shakhṣiyyah;Personality-type test (Myers-Briggs) and profile label;false;"UI labels and chapter-2 title card use نمط الشخصية. In flowing dialogue the test name may remain MBTI or be spelled out as مؤشر مايرز بريجز; do not leave the bare acronym as a standalone field label."
+MBTI type codes;المعنى العربي (CODE);al-Maʿnā al-ʿArabī (CODE);Personality-type values in character profiles and chapter-2 MBTI choice buttons;false;Show the Arabic type meaning with the Latin code in parentheses: ISTP الحرفي الواقعي, ENFP المنفتح المتحمس, ESTJ المدير التنفيذي, ENTJ القائد الحازم, INTJ المهندس المعماري, INTP المنطقي المفكر, ESTP المبادر العملي, INFJ المستشار الحكيم, INFP الوسيط المثالي. In running dialogue the Latin code may appear alone (e.g. ISTP) as a type mention.
+Gen Z;الجيل زد;al-Jīl Zād;Generation label;false;Do not leave Latin Z.
+MZ;إم زي;Im Zī;Korean 'MZ generation' label;false;"Transliterate; place in quotes when used as a metalinguistic label."
+Sunbae;سونباي;Sūnbāy;Korean term for senior colleague;false;Used in Rina-sunbae = رينا سونباي.
+Ramen;رامن / الرامن;Rāman;Food item;false;"Both forms occur in existing text; keep definite article where the syntax requires it."

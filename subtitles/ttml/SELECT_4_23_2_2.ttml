@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_23_2_2_0" begin="00:00:00.300" end="00:00:02.500" style="ar">يا سيدي، التقط هذه القطع النقدية الآن.</p>
+    <p xml:id="SELECT_4_23_2_2_1" begin="00:00:02.500" end="00:00:03.400" style="ar">لا شكرا.</p>
+    <p xml:id="SELECT_4_23_2_2_2" begin="00:00:03.400" end="00:00:04.600" style="ar">لماذا يجب علي ذلك؟</p>
+    <p xml:id="SELECT_4_23_2_2_3" begin="00:00:04.600" end="00:00:05.900" style="ar">قلت لك أن تلتقطها!</p>
+    <p xml:id="SELECT_4_23_2_2_4" begin="00:00:07.000" end="00:00:07.600" style="ar">(تنهد مال سوك)</p>
+    <p xml:id="SELECT_4_23_2_2_5" begin="00:00:07.600" end="00:00:09.500" style="ar">يا مال سوك! هل ستنهضين أم ماذا؟</p>
+    <p xml:id="SELECT_4_23_2_2_6" begin="00:00:09.500" end="00:00:12.500" style="ar">إذا كان المال ناقصا، فعلي أن أغطي النقص!</p>
+    <p xml:id="SELECT_4_23_2_2_7" begin="00:00:12.500" end="00:00:13.400" style="ar">هل هذه حقا هي القضية هنا؟</p>
+    <p xml:id="SELECT_4_23_2_2_8" begin="00:00:14.600" end="00:00:15.400" style="ar">نعم</p>
+    <p xml:id="SELECT_4_23_2_2_9" begin="00:00:15.400" end="00:00:16.900" style="ar">إنها مشكلة بالنسبة لي.</p>
+    <p xml:id="SELECT_4_23_2_2_10" begin="00:00:16.900" end="00:00:18.700" style="ar">لذا دعني أتعامل مع الأمر.</p>
+  </div></body>
+</tt>

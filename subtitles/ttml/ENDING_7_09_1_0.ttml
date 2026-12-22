@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ENDING_7_09_1_0_0" begin="00:00:04.900" end="00:00:06.100" style="ar">يومان! اخرج إلى هنا!</p>
+    <p xml:id="ENDING_7_09_1_0_1" begin="00:00:06.100" end="00:00:08.000" style="ar">سوف يتم طردك من وظيفتك!</p>
+    <p xml:id="ENDING_7_09_1_0_2" begin="00:00:08.500" end="00:00:09.800" style="ar">حسنا، حسنا، لقد انتهيت تقريبا!</p>
+    <p xml:id="ENDING_7_09_1_0_3" begin="00:00:09.800" end="00:00:10.800" style="ar">حقيبتك.</p>
+    <p xml:id="ENDING_7_09_1_0_4" begin="00:00:11.800" end="00:00:13.000" style="ar">على محمل الجد...</p>
+    <p xml:id="ENDING_7_09_1_0_5" begin="00:00:13.000" end="00:00:14.300" style="ar">ماذا؟ لماذا؟</p>
+    <p xml:id="ENDING_7_09_1_0_6" begin="00:00:14.300" end="00:00:15.740" style="ar">أنت تفعل هذا عمدا!</p>
+    <p xml:id="ENDING_7_09_1_0_7" begin="00:00:17.300" end="00:00:18.200" style="ar">أنا أكره أن تبدو مهملا</p>
+    <p xml:id="ENDING_7_09_1_0_8" begin="00:00:18.200" end="00:00:20.400" style="ar">أمام الآخرين، أليس كذلك؟</p>
+    <p xml:id="ENDING_7_09_1_0_9" begin="00:00:21.700" end="00:00:22.700" style="ar">شكرا~</p>
+    <p xml:id="ENDING_7_09_1_0_10" begin="00:00:24.400" end="00:00:25.500" style="ar">لا تنسى أي شيء.</p>
+    <p xml:id="ENDING_7_09_1_0_11" begin="00:00:25.500" end="00:00:26.300" style="ar">تمام.</p>
+    <p xml:id="ENDING_7_09_1_0_12" begin="00:00:26.300" end="00:00:28.800" style="ar">لا تتصل بي لاحقا وتطلب إحضاره!</p>
+    <p xml:id="ENDING_7_09_1_0_13" begin="00:00:29.400" end="00:00:30.600" style="ar">نعم، أنا ذاهب!</p>
+    <p xml:id="ENDING_7_09_1_0_14" begin="00:00:32.500" end="00:00:33.300" style="ar">أوه، انتظر.</p>
+    <p xml:id="ENDING_7_09_1_0_15" begin="00:00:35.900" end="00:00:36.700" style="ar">*قبلة*</p>
+    <p xml:id="ENDING_7_09_1_0_16" begin="00:00:38.100" end="00:00:39.800" style="ar">... هل سأغادر الآن حقا؟</p>
+    <p xml:id="ENDING_7_09_1_0_17" begin="00:00:40.960" end="00:00:42.500" style="ar">...اعتن بنفسك!</p>
+    <p xml:id="ENDING_7_09_1_0_18" begin="00:00:48.100" end="00:00:49.800" style="ar">حان الوقت لتحضير حساء فول الصويا المخمر~</p>
+  </div></body>
+</tt>

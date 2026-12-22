@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_08_0_0_0" begin="00:00:01.700" end="00:00:03.600" style="ar">إذن، ما اسم هذا المشروب؟</p>
+    <p xml:id="EPISODE_6_08_0_0_1" begin="00:00:03.700" end="00:00:05.100" style="ar">أمريكانو بالفلفل الحار!</p>
+    <p xml:id="EPISODE_6_08_0_0_2" begin="00:00:06.700" end="00:00:08.200" style="ar">انتظر... هل هذا حقا مصنوع من الفلفل الحار؟</p>
+    <p xml:id="EPISODE_6_08_0_0_3" begin="00:00:08.800" end="00:00:10.400" style="ar">أجل! لقد بدا عليك التعب مؤخرا.</p>
+    <p xml:id="EPISODE_6_08_0_0_4" begin="00:00:10.600" end="00:00:12.400" style="ar">لذلك فكرت في شيء يمكنني أن أفعله من أجلك.</p>
+    <p xml:id="EPISODE_6_08_0_0_5" begin="00:00:12.800" end="00:00:15.500" style="ar">فكرت في شيء فيه لسعة</p>
+    <p xml:id="EPISODE_6_08_0_0_6" begin="00:00:15.800" end="00:00:18.300" style="ar">يوقظك بشكل أفضل من القهوة العادية.</p>
+    <p xml:id="EPISODE_6_08_0_0_7" begin="00:00:19.800" end="00:00:21.600" style="ar">حسنا... إنه يوقظك، هذا أمر مؤكد.</p>
+    <p xml:id="EPISODE_6_08_0_0_8" begin="00:00:22.300" end="00:00:24.300" style="ar">هل حاولت هذا فعلا؟</p>
+    <p xml:id="EPISODE_6_08_0_0_9" begin="00:00:24.900" end="00:00:25.200" style="ar">لا!</p>
+  </div></body>
+</tt>

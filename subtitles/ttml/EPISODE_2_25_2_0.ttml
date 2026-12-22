@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_25_2_0_0" begin="00:00:02.500" end="00:00:03.300" style="ar">ماذا...</p>
+    <p xml:id="EPISODE_2_25_2_0_1" begin="00:00:04.300" end="00:00:05.100" style="ar">ماذا؟</p>
+    <p xml:id="EPISODE_2_25_2_0_2" begin="00:00:05.900" end="00:00:08.200" style="ar">مينغ مينغ؟...المدير دونغ؟</p>
+    <p xml:id="EPISODE_2_25_2_0_3" begin="00:00:08.600" end="00:00:10.800" style="ar">انتظر، يومان، هل تعيش هنا أيضا؟</p>
+    <p xml:id="EPISODE_2_25_2_0_4" begin="00:00:10.800" end="00:00:13.200" style="ar">نعم، هذا هو مكاني.</p>
+    <p xml:id="EPISODE_2_25_2_0_5" begin="00:00:13.200" end="00:00:15.800" style="ar">لقد جئت بسبب هذا.</p>
+    <p xml:id="EPISODE_2_25_2_0_6" begin="00:00:15.800" end="00:00:16.800" style="ar">انتظر...</p>
+    <p xml:id="EPISODE_2_25_2_0_7" begin="00:00:17.900" end="00:00:21.000" style="ar">لقد حدث سوء فهم.</p>
+    <p xml:id="EPISODE_2_25_2_0_8" begin="00:00:21.000" end="00:00:24.000" style="ar">أردت أن أقدم لك شيئا آخر!</p>
+    <p xml:id="EPISODE_2_25_2_0_9" begin="00:00:24.900" end="00:00:28.500" style="ar">إذن، يومان، هل تدير هذا المنزل المشترك؟</p>
+    <p xml:id="EPISODE_2_25_2_0_10" begin="00:00:28.500" end="00:00:30.400" style="ar">نعم...ولكن لماذا؟</p>
+  </div></body>
+</tt>

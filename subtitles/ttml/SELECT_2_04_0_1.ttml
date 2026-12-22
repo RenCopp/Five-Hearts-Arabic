@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_04_0_1_0" begin="00:00:01.100" end="00:00:02.800" style="ar">مهلا، اعتقدت أن ظهرك يؤلمك.</p>
+    <p xml:id="SELECT_2_04_0_1_1" begin="00:00:02.800" end="00:00:04.900" style="ar">أنا مرتاحة هكذا.</p>
+    <p xml:id="SELECT_2_04_0_1_2" begin="00:00:05.400" end="00:00:08.700" style="ar">أنت فقط تريد أن تطلب مني إنجاز بعض المهمات عندما تستلقي.</p>
+    <p xml:id="SELECT_2_04_0_1_3" begin="00:00:09.300" end="00:00:13.400" style="ar">حسنا، حتى لو لم أصب بأذى، فأنت من يفترض أن يفعل ذلك على أي حال~</p>
+    <p xml:id="SELECT_2_04_0_1_4" begin="00:00:14.200" end="00:00:16.100" style="ar">لقد كان ممتعا!</p>
+    <p xml:id="SELECT_2_04_0_1_5" begin="00:00:18.200" end="00:00:19.500" style="ar">أوه، صحيح.</p>
+    <p xml:id="SELECT_2_04_0_1_6" begin="00:00:21.500" end="00:00:22.500" style="ar">تادا~</p>
+    <p xml:id="SELECT_2_04_0_1_7" begin="00:00:22.700" end="00:00:25.400" style="ar">انتظر، هل قمت بإزالة ذلك؟</p>
+    <p xml:id="SELECT_2_04_0_1_8" begin="00:00:25.700" end="00:00:28.600" style="ar">أنت تعلم أنني أردت حقا هذه الغرفة بجانب غرفتك.</p>
+    <p xml:id="SELECT_2_04_0_1_9" begin="00:00:28.400" end="00:00:30.200" style="ar">هل يمكنني استخدامها؟</p>
+  </div></body>
+</tt>

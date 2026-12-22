@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_11_06_0_1_0" begin="00:00:01.000" end="00:00:02.000" style="ar">اممم...</p>
+    <p xml:id="SELECT_11_06_0_1_1" begin="00:00:02.000" end="00:00:04.500" style="ar">لأني رأيت نفسي فيك.</p>
+    <p xml:id="SELECT_11_06_0_1_2" begin="00:00:04.650" end="00:00:07.300" style="ar">ماذا؟ هذا غير صحيح...</p>
+    <p xml:id="SELECT_11_06_0_1_3" begin="00:00:08.000" end="00:00:11.100" style="ar">ليس أمرا كبيرا أن تكون قادرا على الخروج.</p>
+    <p xml:id="SELECT_11_06_0_1_4" begin="00:00:11.700" end="00:00:13.900" style="ar">أنا أيضا لست جيدا في تكوين الصداقات...</p>
+    <p xml:id="SELECT_11_06_0_1_5" begin="00:00:13.900" end="00:00:16.400" style="ar">وأشعر بالوحدة كثيرا.</p>
+    <p xml:id="SELECT_11_06_0_1_6" begin="00:00:17.000" end="00:00:19.200" style="ar">لذلك عندما رأيتك في تلك الغرفة الصغيرة،</p>
+    <p xml:id="SELECT_11_06_0_1_7" begin="00:00:19.200" end="00:00:22.500" style="ar">لم أستطع الابتعاد.</p>
+    <p xml:id="SELECT_11_06_0_1_8" begin="00:00:23.600" end="00:00:25.000" style="ar">لماذا؟ لماذا؟</p>
+    <p xml:id="SELECT_11_06_0_1_9" begin="00:00:25.400" end="00:00:27.900" style="ar">عندما تقول شيئا لطيفا كهذا.</p>
+    <p xml:id="SELECT_11_06_0_1_10" begin="00:00:27.900" end="00:00:29.500" style="ar">لا أستطيع حتى النظر إليك!</p>
+    <p xml:id="SELECT_11_06_0_1_11" begin="00:00:29.800" end="00:00:32.200" style="ar">أوه... هل كان هذا أكثر مما تحتمل؟</p>
+    <p xml:id="SELECT_11_06_0_1_12" begin="00:00:32.200" end="00:00:33.400" style="ar">لا، على الإطلاق! إنه فقط...</p>
+    <p xml:id="SELECT_11_06_0_1_13" begin="00:00:33.800" end="00:00:36.000" style="ar">لم أسمع شيئا كهذا من قبل...</p>
+  </div></body>
+</tt>

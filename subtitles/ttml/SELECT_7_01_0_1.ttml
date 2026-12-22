@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_7_01_0_1_0" begin="00:00:00.500" end="00:00:01.700" style="ar">لماذا تعتقد؟</p>
+    <p xml:id="SELECT_7_01_0_1_1" begin="00:00:01.800" end="00:00:02.900" style="ar">أردت رؤيتك.</p>
+    <p xml:id="SELECT_7_01_0_1_2" begin="00:00:02.900" end="00:00:03.300" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_7_01_0_1_3" begin="00:00:04.100" end="00:00:05.900" style="ar">قلت أريد رؤيتك.</p>
+    <p xml:id="SELECT_7_01_0_1_4" begin="00:00:06.400" end="00:00:07.400" style="ar">مستحيل...</p>
+    <p xml:id="SELECT_7_01_0_1_5" begin="00:00:07.400" end="00:00:09.000" style="ar">هل يمكنك فعلا أن تقول أشياء مثل هذا؟</p>
+    <p xml:id="SELECT_7_01_0_1_6" begin="00:00:09.600" end="00:00:11.400" style="ar">لماذا تتصرف بغرابة معي؟</p>
+    <p xml:id="SELECT_7_01_0_1_7" begin="00:00:12.300" end="00:00:14.200" style="ar">اعتقدت... حتى لو اعترفت،</p>
+    <p xml:id="SELECT_7_01_0_1_8" begin="00:00:14.200" end="00:00:18.000" style="ar">كنت ستكتفي بالمزاح كما في السابق...</p>
+    <p xml:id="SELECT_7_01_0_1_9" begin="00:00:18.200" end="00:00:20.100" style="ar">هيا، فقط افعلها.</p>
+    <p xml:id="SELECT_7_01_0_1_10" begin="00:00:20.100" end="00:00:22.700" style="ar">لقد أعجبني عندما مازحتني.</p>
+    <p xml:id="SELECT_7_01_0_1_11" begin="00:00:22.700" end="00:00:23.700" style="ar">ماذا يا يومان</p>
+    <p xml:id="SELECT_7_01_0_1_12" begin="00:00:23.700" end="00:00:25.400" style="ar">أهذا أسلوبك؟</p>
+    <p xml:id="SELECT_7_01_0_1_13" begin="00:00:25.500" end="00:00:27.700" style="ar">لا~ ليس هذا هو الأمر!</p>
+  </div></body>
+</tt>

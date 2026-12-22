@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ALBUM_2504_1" begin="00:00:01.400" end="00:00:04.200" style="ar">أنا جو سيونغ يي، ألعب دور &quot;سيونغ يي&quot;</p>
+    <p xml:id="ALBUM_2504_2" begin="00:00:04.200" end="00:00:06.900" style="ar">في خمسة قلوب تحت سقف واحد.</p>
+    <p xml:id="ALBUM_2504_3" begin="00:00:07.000" end="00:00:09.000" style="ar">شخصيتي لديها قصة خلفية مكثفة جدا.</p>
+    <p xml:id="ALBUM_2504_4" begin="00:00:09.400" end="00:00:12.700" style="ar">لقد تعرضت لجرح عميق من قبل شخص ما عندما كانت صغيرة،</p>
+    <p xml:id="ALBUM_2504_5" begin="00:00:12.700" end="00:00:14.200" style="ar">مما جعلها تنسحب من العالم.</p>
+    <p xml:id="ALBUM_2504_6" begin="00:00:14.200" end="00:00:17.800" style="ar">لكن من خلال منعطف من القدر، تلتقي بوالدي البطل الرئيسي، يومان،</p>
+    <p xml:id="ALBUM_2504_7" begin="00:00:18.500" end="00:00:21.500" style="ar">وتنتهي بها الحال بالعيش في بيتهم المشترك.</p>
+    <p xml:id="ALBUM_2504_8" begin="00:00:21.500" end="00:00:24.100" style="ar">سيونغ يي هي هيكيكوموري - شخص منعزل - ولكن بدعم من يومان،</p>
+    <p xml:id="ALBUM_2504_9" begin="00:00:24.100" end="00:00:27.300" style="ar">بدأت تخرج من قوقعتها</p>
+    <p xml:id="ALBUM_2504_10" begin="00:00:27.300" end="00:00:29.600" style="ar">وتكتشف العالم الذي كانت تختبئ منه.</p>
+    <p xml:id="ALBUM_2504_11" begin="00:00:29.700" end="00:00:31.800" style="ar">يومان! هيا، عليك أن تستيقظ الآن!</p>
+    <p xml:id="ALBUM_2504_12" begin="00:00:31.800" end="00:00:37.400" style="ar">سمح لي والديك بالبقاء هنا... أنا ممتنة حقا.</p>
+    <p xml:id="ALBUM_2504_13" begin="00:00:37.400" end="00:00:38.300" style="ar">شكرا لك...</p>
+    <p xml:id="ALBUM_2504_14" begin="00:00:38.500" end="00:00:41.300" style="ar">بفضلك... أشعر وكأنني استعدت بعض طاقتي.</p>
+    <p xml:id="ALBUM_2504_15" begin="00:00:41.300" end="00:00:44.400" style="ar">هذا مهم جدا بالنسبة لي. من فضلك لا تلمسه!</p>
+    <p xml:id="ALBUM_2504_16" begin="00:00:44.400" end="00:00:46.800" style="ar">أعدها لي، إنها ثمينة بالنسبة لي!</p>
+    <p xml:id="ALBUM_2504_17" begin="00:00:46.800" end="00:00:50.700" style="ar">أنا آسفة إذا كنت قد أفزعتك.</p>
+    <p xml:id="ALBUM_2504_18" begin="00:00:51.300" end="00:00:55.200" style="ar">لقد كنت هكذا منذ أن كنت طفلة... لا بد أنك صدمت، أليس كذلك؟</p>
+  </div></body>
+</tt>

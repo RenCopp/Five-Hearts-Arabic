@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_2_2_0" begin="00:00:00.300" end="00:00:00.900" style="ar">سيونغ يي.</p>
+    <p xml:id="SELECT_4_17_2_2_1" begin="00:00:00.900" end="00:00:01.400" style="ar">نعم؟</p>
+    <p xml:id="SELECT_4_17_2_2_2" begin="00:00:03.000" end="00:00:04.100" style="ar">سأمسك من الخلف،</p>
+    <p xml:id="SELECT_4_17_2_2_3" begin="00:00:04.600" end="00:00:06.100" style="ar">لذا لا تقلق وركب فقط!</p>
+    <p xml:id="SELECT_4_17_2_2_4" begin="00:00:12.400" end="00:00:13.500" style="ar">ها أنا أنطلق...!</p>
+    <p xml:id="SELECT_4_17_2_2_5" begin="00:00:14.900" end="00:00:16.000" style="ar">واو، ها أنا أنطلق...!</p>
+    <p xml:id="SELECT_4_17_2_2_6" begin="00:00:17.300" end="00:00:19.200" style="ar">واو، هذا ممتع...!</p>
+    <p xml:id="SELECT_4_17_2_2_7" begin="00:00:23.500" end="00:00:24.900" style="ar">هذا مضحك...!!</p>
+  </div></body>
+</tt>

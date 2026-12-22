@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_100_0" begin="00:00:01.540" end="00:00:02.900" style="ar">آه~</p>
+    <p xml:id="OBJECT_100_1" begin="00:00:03.650" end="00:00:05.100" style="ar">لقد نمت جيدا!</p>
+    <p xml:id="OBJECT_100_2" begin="00:00:05.750" end="00:00:08.000" style="ar">لماذا أشعر بالانتعاش اليوم؟</p>
+    <p xml:id="OBJECT_100_3" begin="00:00:09.000" end="00:00:10.300" style="ar">الساعة 11؟!؟!</p>
+    <p xml:id="OBJECT_100_4" begin="00:00:11.100" end="00:00:14.000" style="ar">يا إلهي، أحتاج إلى طباعة سيرتي الذاتية للمقابلة!</p>
+    <p xml:id="OBJECT_100_5" begin="00:00:15.000" end="00:00:16.500" style="ar">البدلة هنا...</p>
+    <p xml:id="OBJECT_100_6" begin="00:00:17.500" end="00:00:19.500" style="ar">أين ربطة العنق؟؟</p>
+    <p xml:id="OBJECT_100_7" begin="00:00:21.000" end="00:00:23.000" style="ar">أين ربطة عنقي...؟!؟!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_4_1_0" begin="00:00:00.700" end="00:00:02.300" style="ar">هل هذا شيء يركبه الأطفال أيضا؟</p>
+    <p xml:id="SELECT_4_17_4_1_1" begin="00:00:02.700" end="00:00:04.200" style="ar">نعم، لماذا؟</p>
+    <p xml:id="SELECT_4_17_4_1_2" begin="00:00:04.200" end="00:00:05.000" style="ar">هل أنت خائفة؟</p>
+    <p xml:id="SELECT_4_17_4_1_3" begin="00:00:05.100" end="00:00:09.000" style="ar">لا، كنت أتساءل فقط كيف يطفو قارب البط الكبير هذا!</p>
+    <p xml:id="SELECT_4_17_4_1_4" begin="00:00:09.600" end="00:00:11.400" style="ar">ماذا لو غرقت؟</p>
+    <p xml:id="SELECT_4_17_4_1_5" begin="00:00:11.600" end="00:00:13.500" style="ar">أوه، لقد نسيت أن أخبرك!</p>
+    <p xml:id="SELECT_4_17_4_1_6" begin="00:00:13.600" end="00:00:16.400" style="ar">إذا غرقت، فسوف نضطر إلى السباحة.</p>
+    <p xml:id="SELECT_4_17_4_1_7" begin="00:00:16.400" end="00:00:17.200" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_4_17_4_1_8" begin="00:00:17.200" end="00:00:18.800" style="ar">لا أستطيع السباحة...</p>
+    <p xml:id="SELECT_4_17_4_1_9" begin="00:00:18.800" end="00:00:20.400" style="ar">أريد النزول الآن!</p>
+    <p xml:id="SELECT_4_17_4_1_10" begin="00:00:21.200" end="00:00:22.900" style="ar">أنا أمزح فقط...!</p>
+    <p xml:id="SELECT_4_17_4_1_11" begin="00:00:22.900" end="00:00:24.600" style="ar">ماذا بك!</p>
+    <p xml:id="SELECT_4_17_4_1_12" begin="00:00:26.000" end="00:00:28.000" style="ar">ولكن لماذا تكافح كثيرا يا يومان؟</p>
+    <p xml:id="SELECT_4_17_4_1_13" begin="00:00:28.600" end="00:00:31.200" style="ar">هذا... أنا أدوس على الدواسة بنفسي...</p>
+    <p xml:id="SELECT_4_17_4_1_14" begin="00:00:33.000" end="00:00:34.700" style="ar">هل كان من المفترض أن ندوس على الدواسة معا؟</p>
+    <p xml:id="SELECT_4_17_4_1_15" begin="00:00:35.600" end="00:00:36.500" style="ar">لا تهتم...</p>
+    <p xml:id="SELECT_4_17_4_1_16" begin="00:00:36.900" end="00:00:38.000" style="ar">كدنا نصل...</p>
+  </div></body>
+</tt>

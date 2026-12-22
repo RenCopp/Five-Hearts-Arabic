@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_113_0" begin="00:00:03.000" end="00:00:04.000" style="ar">مينغ مينغ...</p>
+    <p xml:id="OBJECT_113_1" begin="00:00:04.300" end="00:00:05.600" style="ar">شجعني</p>
+    <p xml:id="OBJECT_113_2" begin="00:00:05.600" end="00:00:07.000" style="ar">حتى أتمكن من القيام بعمل جيد</p>
+    <p xml:id="OBJECT_113_3" begin="00:00:07.000" end="00:00:08.800" style="ar">في المقابلة</p>
+  </div></body>
+</tt>

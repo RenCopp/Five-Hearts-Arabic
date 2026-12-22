@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_07_0_4_0" begin="00:00:01.200" end="00:00:03.700" style="ar">إذا كنت تكره التنظيف، فماذا عن شيء آخر؟</p>
+    <p xml:id="SELECT_1_07_0_4_1" begin="00:00:06.300" end="00:00:07.000" style="ar">*قبلة خاطفة*</p>
+    <p xml:id="SELECT_1_07_0_4_2" begin="00:00:09.400" end="00:00:10.500" style="ar">ماذا تفعل...!</p>
+    <p xml:id="SELECT_1_07_0_4_3" begin="00:00:11.700" end="00:00:12.200" style="ar">*قبلة خاطفة*</p>
+    <p xml:id="SELECT_1_07_0_4_4" begin="00:00:15.900" end="00:00:17.800" style="ar">أخذ سيرتي الذاتية.</p>
+  </div></body>
+</tt>

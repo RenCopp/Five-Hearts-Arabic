@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ENDING_9_09_3_0_0" begin="00:00:03.600" end="00:00:07.000" style="ar">بغض النظر عن عدد الفرص التي أمنحها، فإن الغباء لا يمكن إصلاحه، أليس كذلك؟</p>
+    <p xml:id="ENDING_9_09_3_0_1" begin="00:00:07.200" end="00:00:08.100" style="ar">أنا آسف...</p>
+    <p xml:id="ENDING_9_09_3_0_2" begin="00:00:08.400" end="00:00:09.200" style="ar">ليست هناك حاجة للاعتذار.</p>
+    <p xml:id="ENDING_9_09_3_0_3" begin="00:00:12.500" end="00:00:14.000" style="ar">جهز أغراضك وغادر اليوم.</p>
+    <p xml:id="ENDING_9_09_3_0_4" begin="00:00:14.200" end="00:00:15.300" style="ar">ماذا؟</p>
+    <p xml:id="ENDING_9_09_3_0_5" begin="00:00:15.300" end="00:00:19.600" style="ar">أعطني فرصة واحدة أخرى...!</p>
+    <p xml:id="ENDING_9_09_3_0_6" begin="00:00:21.600" end="00:00:24.600" style="ar">ألم تدرك أن كل لحظة قضيتها في هذه الشركة كانت فرصة منحتها لك؟</p>
+    <p xml:id="ENDING_9_09_3_0_7" begin="00:00:25.700" end="00:00:29.000" style="ar">خذ كل شيء معك ولا تعود زاحفا!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_04_0_0_0" begin="00:00:02.300" end="00:00:03.500" style="ar">حصلت على الشامبو...</p>
+    <p xml:id="EPISODE_3_04_0_0_1" begin="00:00:04.700" end="00:00:07.200" style="ar">الطقس جميل، ربما سأرتاح هنا قليلا.</p>
+    <p xml:id="EPISODE_3_04_0_0_2" begin="00:00:09.300" end="00:00:10.400" style="ar">يومان!</p>
+    <p xml:id="EPISODE_3_04_0_0_3" begin="00:00:10.400" end="00:00:12.000" style="ar">هاه؟ من...</p>
+    <p xml:id="EPISODE_3_04_0_0_4" begin="00:00:12.200" end="00:00:13.300" style="ar">أوبا، إنها أون بي!</p>
+    <p xml:id="EPISODE_3_04_0_0_5" begin="00:00:13.500" end="00:00:14.400" style="ar">أون بي؟</p>
+    <p xml:id="EPISODE_3_04_0_0_6" begin="00:00:15.000" end="00:00:17.200" style="ar">...جو أون بي؟</p>
+    <p xml:id="EPISODE_3_04_0_0_7" begin="00:00:17.500" end="00:00:18.500" style="ar">أوبا!</p>
+    <p xml:id="EPISODE_3_04_0_0_8" begin="00:00:19.500" end="00:00:21.700" style="ar">لقد كنت خائفة جدا من أنك نسيتني!</p>
+    <p xml:id="EPISODE_3_04_0_0_9" begin="00:00:21.700" end="00:00:23.300" style="ar">ألم تكوني بالخارج؟</p>
+    <p xml:id="EPISODE_3_04_0_0_10" begin="00:00:23.300" end="00:00:24.100" style="ar">نعم!</p>
+    <p xml:id="EPISODE_3_04_0_0_11" begin="00:00:24.100" end="00:00:25.900" style="ar">ولكنني عدت لأتزوجك!</p>
+    <p xml:id="EPISODE_3_04_0_0_12" begin="00:00:25.900" end="00:00:27.200" style="ar">عن ماذا تتحدث؟</p>
+    <p xml:id="EPISODE_3_04_0_0_13" begin="00:00:27.200" end="00:00:28.800" style="ar">لقد عدت لأتزوجك!</p>
+    <p xml:id="EPISODE_3_04_0_0_14" begin="00:00:28.800" end="00:00:29.900" style="ar">أوه، صحيح.</p>
+    <p xml:id="EPISODE_3_04_0_0_15" begin="00:00:29.900" end="00:00:31.500" style="ar">كيف أبدو في الزي المدرسي الخاص بي؟</p>
+    <p xml:id="EPISODE_3_04_0_0_16" begin="00:00:32.400" end="00:00:33.500" style="ar">لطيفة، أليس كذلك؟</p>
+    <p xml:id="EPISODE_3_04_0_0_17" begin="00:00:34.400" end="00:00:36.500" style="ar">ألم تذهبي إلى الكلية؟</p>
+    <p xml:id="EPISODE_3_04_0_0_18" begin="00:00:36.500" end="00:00:37.300" style="ar">نعم!</p>
+    <p xml:id="EPISODE_3_04_0_0_19" begin="00:00:37.300" end="00:00:40.200" style="ar">لكن المواعدة بالزي المدرسي كانت ضمن قائمة أمنياتي قبل الزواج.</p>
+    <p xml:id="EPISODE_3_04_0_0_20" begin="00:00:40.200" end="00:00:41.200" style="ar">انهض!</p>
+    <p xml:id="EPISODE_3_04_0_0_21" begin="00:00:41.200" end="00:00:42.000" style="ar">دعنا نذهب!</p>
+  </div></body>
+</tt>

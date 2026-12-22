@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_1_21_0_1_0" begin="00:00:00.500" end="00:00:02.200" style="ar">واو، إنها مينغ مينغ!</p>
+    <p xml:id="SELECT_1_21_0_1_1" begin="00:00:03.000" end="00:00:06.600" style="ar">لقد كنت من المعجبين بك منذ أن كنت في برنامج إم إس سيرفايفل!</p>
+    <p xml:id="SELECT_1_21_0_1_2" begin="00:00:07.000" end="00:00:09.500" style="ar">هل يمكنني التقاط صورة معك؟</p>
+    <p xml:id="SELECT_1_21_0_1_3" begin="00:00:09.500" end="00:00:11.400" style="ar">آه... آسف!</p>
+    <p xml:id="SELECT_1_21_0_1_4" begin="00:00:11.500" end="00:00:12.800" style="ar">هاه؟ صورة واحدة فقط من فضلك!</p>
+    <p xml:id="SELECT_1_21_0_1_5" begin="00:00:12.800" end="00:00:13.500" style="ar">أنا آسف جدا!</p>
+    <p xml:id="SELECT_1_21_0_1_6" begin="00:00:13.700" end="00:00:15.900" style="ar">صورة واحدة فقط، مينغ مينغ!</p>
+    <p xml:id="SELECT_1_21_0_1_7" begin="00:00:19.700" end="00:00:27.700" style="ar">أوه! أين يمكن أن يكون~ لا أستطيع العثور عليه~ ببساطة لا أستطيع العثور عليه~</p>
+    <p xml:id="SELECT_1_21_0_1_8" begin="00:00:29.000" end="00:00:30.800" style="ar">أين يمكن أن يكون~؟</p>
+  </div></body>
+</tt>

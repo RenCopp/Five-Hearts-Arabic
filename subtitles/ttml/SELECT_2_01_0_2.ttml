@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_01_0_2_0" begin="00:00:01.180" end="00:00:02.300" style="ar">اللعنة....</p>
+    <p xml:id="SELECT_2_01_0_2_1" begin="00:00:02.300" end="00:00:04.200" style="ar">ربما هم خلف الأريكة؟</p>
+    <p xml:id="SELECT_2_01_0_2_2" begin="00:00:05.700" end="00:00:07.600" style="ar">اخرج! أستطيع رؤيتك!</p>
+    <p xml:id="SELECT_2_01_0_2_3" begin="00:00:07.600" end="00:00:09.250" style="ar">بجدية، أستطيع رؤيتك الآن!</p>
+    <p xml:id="SELECT_2_01_0_2_4" begin="00:00:11.500" end="00:00:12.600" style="ar">هاه؟</p>
+    <p xml:id="SELECT_2_01_0_2_5" begin="00:00:12.600" end="00:00:13.600" style="ar">ليس هنا...</p>
+    <p xml:id="SELECT_2_01_0_2_6" begin="00:00:14.700" end="00:00:16.300" style="ar">ماذا بحق الجحيم...</p>
+  </div></body>
+</tt>

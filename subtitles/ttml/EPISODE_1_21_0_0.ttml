@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_1_21_0_0_0" begin="00:00:07.000" end="00:00:09.000" style="ar">سوق الطماطم؟</p>
+    <p xml:id="EPISODE_1_21_0_0_1" begin="00:00:11.000" end="00:00:14.000" style="ar">المعرف... OnlyMilk؟</p>
+    <p xml:id="EPISODE_1_21_0_0_2" begin="00:00:14.000" end="00:00:16.000" style="ar">نعم، هذا صحيح! هذا لقبي...</p>
+    <p xml:id="EPISODE_1_21_0_0_3" begin="00:00:18.000" end="00:00:20.000" style="ar">آها... إليك القرص المضغوط الموقع!</p>
+    <p xml:id="EPISODE_1_21_0_0_4" begin="00:00:20.000" end="00:00:21.000" style="ar">نعم، شكرا لك...</p>
+    <p xml:id="EPISODE_1_21_0_0_5" begin="00:00:22.000" end="00:00:24.000" style="ar">واو... ليس الكثيرون يملكون هذا!</p>
+    <p xml:id="EPISODE_1_21_0_0_6" begin="00:00:25.000" end="00:00:26.000" style="ar">أوه... إليك المال!</p>
+    <p xml:id="EPISODE_1_21_0_0_7" begin="00:00:28.000" end="00:00:33.000" style="ar">أخيرا حصلت عليه! توقيع مينغ مينغ الرائع!</p>
+    <p xml:id="EPISODE_1_21_0_0_8" begin="00:00:34.000" end="00:00:35.000" style="ar">عفوا، لو سمحت؟</p>
+    <p xml:id="EPISODE_1_21_0_0_9" begin="00:00:35.000" end="00:00:36.000" style="ar">نعم؟</p>
+    <p xml:id="EPISODE_1_21_0_0_10" begin="00:00:36.500" end="00:00:39.000" style="ar">هل تحبهم إلى هذا الحد؟</p>
+    <p xml:id="EPISODE_1_21_0_0_11" begin="00:00:39.000" end="00:00:40.000" style="ar">فتيات الحليب؟</p>
+    <p xml:id="EPISODE_1_21_0_0_12" begin="00:00:40.000" end="00:00:50.000" style="ar">بالطبع! هن الأيدولات الوحيدات اللواتي أتابعهن بشغف في حياتي! فتيات الحليب!</p>
+    <p xml:id="EPISODE_1_21_0_0_13" begin="00:00:46.000" end="00:00:47.000" style="ar">أوه!</p>
+    <p xml:id="EPISODE_1_21_0_0_14" begin="00:00:48.000" end="00:00:50.000" style="ar">مينغ مينغ من فتيات الحليب...؟</p>
+  </div></body>
+</tt>

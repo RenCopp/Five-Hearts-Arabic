@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_09_2_1_0" begin="00:00:00.800" end="00:00:01.900" style="ar">صحيح؟</p>
+    <p xml:id="SELECT_4_09_2_1_1" begin="00:00:01.860" end="00:00:02.600" style="ar">هاه؟</p>
+    <p xml:id="SELECT_4_09_2_1_2" begin="00:00:03.000" end="00:00:04.900" style="ar">هناك شخص هنا لا أعرفه...</p>
+    <p xml:id="SELECT_4_09_2_1_3" begin="00:00:06.140" end="00:00:07.670" style="ar">هل هذا منطقي حقا؟</p>
+    <p xml:id="SELECT_4_09_2_1_4" begin="00:00:07.500" end="00:00:08.200" style="ar">صحيح؟</p>
+    <p xml:id="SELECT_4_09_2_1_5" begin="00:00:08.500" end="00:00:10.900" style="ar">ألا ترى أن هذا غير منطقي أيضا؟</p>
+    <p xml:id="SELECT_4_09_2_1_6" begin="00:00:15.000" end="00:00:16.500" style="ar">... أختي!!!!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_13_0_0_0" begin="00:00:01.200" end="00:00:02.800" style="ar">البقاء في المنزل طوال الوقت ليس أمرا جيدا.</p>
+    <p xml:id="EPISODE_4_13_0_0_1" begin="00:00:03.400" end="00:00:06.100" style="ar">ماذا عن أن نختار بعض الملابس لارتدائها في الخارج؟</p>
+    <p xml:id="EPISODE_4_13_0_0_2" begin="00:00:06.600" end="00:00:09.500" style="ar">أي نوع من... أي نوع من الملابس يجب أن أرتديها في الخارج...؟</p>
+    <p xml:id="EPISODE_4_13_0_0_3" begin="00:00:10.100" end="00:00:11.400" style="ar">حسنا...</p>
+    <p xml:id="EPISODE_4_13_0_0_4" begin="00:00:11.900" end="00:00:13.400" style="ar">ماذا عن شيء يعجبك...؟</p>
+    <p xml:id="EPISODE_4_13_0_0_5" begin="00:00:13.800" end="00:00:14.800" style="ar">أوه!</p>
+    <p xml:id="EPISODE_4_13_0_0_6" begin="00:00:25.400" end="00:00:28.600" style="ar">ماذا عن اختيار واحد من هنا؟</p>
+  </div></body>
+</tt>

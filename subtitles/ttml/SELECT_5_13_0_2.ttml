@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_5_13_0_2_0" begin="00:00:02.500" end="00:00:04.000" style="ar">لقد عرفت أنك ستختار ذلك!</p>
+    <p xml:id="SELECT_5_13_0_2_1" begin="00:00:09.700" end="00:00:10.100" style="ar">بعد الانتهاء</p>
+    <p xml:id="SELECT_5_13_0_2_2" begin="00:00:10.100" end="00:00:11.900" style="ar">هل تريد التحدث معي؟</p>
+    <p xml:id="SELECT_5_13_0_2_3" begin="00:00:15.700" end="00:00:17.700" style="ar">ولكنني أحتاج إلى التحدث معه أيضا...</p>
+    <p xml:id="SELECT_5_13_0_2_4" begin="00:00:17.700" end="00:00:19.700" style="ar">إذن كان ينبغي عليك أن تسأل أولا.</p>
+    <p xml:id="SELECT_5_13_0_2_5" begin="00:00:19.700" end="00:00:21.600" style="ar">هل فكرت في الأشخاص المنتظرين؟</p>
+    <p xml:id="SELECT_5_13_0_2_6" begin="00:00:21.600" end="00:00:24.200" style="ar">لا يمكنك أن تأخذه بهذه الطريقة.</p>
+    <p xml:id="SELECT_5_13_0_2_7" begin="00:00:24.200" end="00:00:25.900" style="ar">إذن يا يومان، عليك أن تقرر!</p>
+    <p xml:id="SELECT_5_13_0_2_8" begin="00:00:25.900" end="00:00:27.500" style="ar">من ستتحدث معه أولا؟</p>
+  </div></body>
+</tt>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ENDING_5_16_7_3_0" begin="00:00:01.000" end="00:00:02.000" style="ar">مهلا، توقف عن ذلك!</p>
+    <p xml:id="ENDING_5_16_7_3_1" begin="00:00:02.300" end="00:00:04.000" style="ar">ممنوع الشجار في بيتي!</p>
+    <p xml:id="ENDING_5_16_7_3_2" begin="00:00:04.100" end="00:00:04.500" style="ar">أوبا!</p>
+    <p xml:id="ENDING_5_16_7_3_3" begin="00:00:04.600" end="00:00:06.100" style="ar">لقد بدأوها!</p>
+    <p xml:id="ENDING_5_16_7_3_4" begin="00:00:06.200" end="00:00:08.000" style="ar">أون بي تلوم الآخرين دائما!</p>
+    <p xml:id="ENDING_5_16_7_3_5" begin="00:00:08.100" end="00:00:10.300" style="ar">لماذا تحاضرين أختي الصغيرة؟</p>
+    <p xml:id="ENDING_5_16_7_3_6" begin="00:00:10.400" end="00:00:11.100" style="ar">نعم!</p>
+    <p xml:id="ENDING_5_16_7_3_7" begin="00:00:11.500" end="00:00:13.800" style="ar">كفى!!!! توقفوا من فضلكم!</p>
+    <p xml:id="ENDING_5_16_7_3_8" begin="00:00:13.800" end="00:00:15.600" style="ar">ألا تسمعونني أطلب منكم التوقف عن الشجار؟؟</p>
+    <p xml:id="ENDING_5_16_7_3_9" begin="00:00:16.200" end="00:00:18.000" style="ar">هذا هو بيتي!</p>
+    <p xml:id="ENDING_5_16_7_3_10" begin="00:00:18.100" end="00:00:19.800" style="ar">أنتم جميعا مستأجرون وأنا المالك.</p>
+    <p xml:id="ENDING_5_16_7_3_11" begin="00:00:20.100" end="00:00:21.900" style="ar">هل كونك مالكا للعقار يعني أنه يمكنك التصرف بهذه الطريقة؟</p>
+    <p xml:id="ENDING_5_16_7_3_12" begin="00:00:22.000" end="00:00:23.400" style="ar">أنا المالك هنا.</p>
+    <p xml:id="ENDING_5_16_7_3_13" begin="00:00:23.800" end="00:00:24.700" style="ar">يومان.</p>
+    <p xml:id="ENDING_5_16_7_3_14" begin="00:00:24.800" end="00:00:26.300" style="ar">بما أنك المالك فهل يمكنك فعل هذا؟</p>
+    <p xml:id="ENDING_5_16_7_3_15" begin="00:00:26.600" end="00:00:27.600" style="ar">نعم!</p>
+    <p xml:id="ENDING_5_16_7_3_16" begin="00:00:27.700" end="00:00:29.500" style="ar">لذلك إذا لم يعجبك الأمر، يمكنك المغادرة!</p>
+    <p xml:id="ENDING_5_16_7_3_17" begin="00:00:29.900" end="00:00:32.100" style="ar">إن لم يعجبنا الأمر، فلماذا لا تغادر أنت بدلا منا يا يومان؟</p>
+    <p xml:id="ENDING_5_16_7_3_18" begin="00:00:32.200" end="00:00:34.200" style="ar">لم نبق هنا مجانا؛</p>
+    <p xml:id="ENDING_5_16_7_3_19" begin="00:00:34.200" end="00:00:36.200" style="ar">لقد دفعنا جميعا الإيجار!</p>
+    <p xml:id="ENDING_5_16_7_3_20" begin="00:00:36.500" end="00:00:37.800" style="ar">ماذا؟</p>
+    <p xml:id="ENDING_5_16_7_3_21" begin="00:00:38.100" end="00:00:39.600" style="ar">وهناك خمسة منا وواحد منكم.</p>
+    <p xml:id="ENDING_5_16_7_3_22" begin="00:00:40.100" end="00:00:41.900" style="ar">ألا يكون من المنطقي أكثر أن تغادر؟</p>
+    <p xml:id="ENDING_5_16_7_3_23" begin="00:00:42.400" end="00:00:43.800" style="ar">ربما يكون ذلك أسرع...</p>
+    <p xml:id="ENDING_5_16_7_3_24" begin="00:00:46.800" end="00:00:47.200" style="ar">ماذا؟</p>
+    <p xml:id="ENDING_5_16_7_3_25" begin="00:00:55.700" end="00:00:57.100" style="ar">ع-عفوا...</p>
+  </div></body>
+</tt>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_1_03_0_0_0" begin="00:00:01.500" end="00:00:02.500" style="ar">يا إلهي... أنا متأخر!</p>
+    <p xml:id="EPISODE_1_03_0_0_1" begin="00:00:03.000" end="00:00:05.000" style="ar">كل ما علي هو لصق هذا والاندفاع إلى المقابلة.</p>
+    <p xml:id="EPISODE_1_03_0_0_2" begin="00:00:05.600" end="00:00:07.000" style="ar">أين أفضل مكان...؟</p>
+    <p xml:id="EPISODE_1_03_0_0_3" begin="00:00:09.500" end="00:00:11.000" style="ar">آه، هنا! مثالي</p>
+    <p xml:id="EPISODE_1_03_0_0_4" begin="00:00:17.500" end="00:00:20.300" style="ar">مممم... هل هذه هي الطريقة التي تضعها بها؟</p>
+    <p xml:id="EPISODE_1_03_0_0_5" begin="00:00:23.000" end="00:00:24.000" style="ar">منتهي!</p>
+    <p xml:id="EPISODE_1_03_0_0_6" begin="00:00:24.000" end="00:00:24.800" style="ar">أوه! أهلا!</p>
+    <p xml:id="EPISODE_1_03_0_0_7" begin="00:00:25.300" end="00:00:26.500" style="ar">الجدة!!</p>
+    <p xml:id="EPISODE_1_03_0_0_8" begin="00:00:27.200" end="00:00:29.200" style="ar">لماذا تضع ذلك هنا؟!؟!</p>
+    <p xml:id="EPISODE_1_03_0_0_9" begin="00:00:29.800" end="00:00:31.500" style="ar">هل يفعل الجميع الأمر بهذه الطريقة؟</p>
+    <p xml:id="EPISODE_1_03_0_0_10" begin="00:00:31.700" end="00:00:33.300" style="ar">قلت لا!</p>
+    <p xml:id="EPISODE_1_03_0_0_11" begin="00:00:33.700" end="00:00:34.600" style="ar">ولكن لماذا لا؟</p>
+    <p xml:id="EPISODE_1_03_0_0_12" begin="00:00:34.600" end="00:00:37.300" style="ar">عندما يقول شخص بالغ لا، فهذا يعني لا.</p>
+    <p xml:id="EPISODE_1_03_0_0_13" begin="00:00:37.300" end="00:00:39.000" style="ar">توقف عن طرح الكثير من الأسئلة!</p>
+    <p xml:id="EPISODE_1_03_0_0_14" begin="00:00:39.000" end="00:00:41.800" style="ar">هل يمكنني تركه لمدة يومين على الأقل...؟</p>
+    <p xml:id="EPISODE_1_03_0_0_15" begin="00:00:43.500" end="00:00:45.000" style="ar">...حسنا، يومين!</p>
+    <p xml:id="EPISODE_1_03_0_0_16" begin="00:00:46.700" end="00:00:48.500" style="ar">سأظل أراقب ذلك!</p>
+    <p xml:id="EPISODE_1_03_0_0_17" begin="00:00:50.700" end="00:00:52.000" style="ar">آه...</p>
+    <p xml:id="EPISODE_1_03_0_0_18" begin="00:00:52.500" end="00:00:53.500" style="ar">هذا يؤلمني...</p>
+  </div></body>
+</tt>

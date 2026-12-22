@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_06_1_3_0" begin="00:00:02.700" end="00:00:04.400" style="ar">أوه! أنت جيد في تلك الأغنية.</p>
+    <p xml:id="SELECT_3_06_1_3_1" begin="00:00:04.700" end="00:00:07.500" style="ar">أريد أن أسمعك تغنيها.</p>
+    <p xml:id="SELECT_3_06_1_3_2" begin="00:00:07.500" end="00:00:08.900" style="ar">حلوى القطن، أليس كذلك؟</p>
+    <p xml:id="SELECT_3_06_1_3_3" begin="00:00:08.900" end="00:00:10.100" style="ar">هل تتذكر ذلك؟</p>
+    <p xml:id="SELECT_3_06_1_3_4" begin="00:00:11.000" end="00:00:12.100" style="ar">بالطبع!</p>
+    <p xml:id="SELECT_3_06_1_3_5" begin="00:00:12.800" end="00:00:15.200" style="ar">أوبا، ألم تفتقدني؟</p>
+    <p xml:id="SELECT_3_06_1_3_6" begin="00:00:15.500" end="00:00:16.900" style="ar">بالطبع لقد افتقدتك!</p>
+    <p xml:id="SELECT_3_06_1_3_7" begin="00:00:16.900" end="00:00:18.900" style="ar">لقد كبرت كثيرا منذ أن كنت صغيرة...</p>
+    <p xml:id="SELECT_3_06_1_3_8" begin="00:00:18.900" end="00:00:19.800" style="ar">أنا أيضا.</p>
+    <p xml:id="SELECT_3_06_1_3_9" begin="00:00:19.800" end="00:00:21.900" style="ar">لقد افتقدتك كثيرا، أوبا.</p>
+    <p xml:id="SELECT_3_06_1_3_10" begin="00:00:28.500" end="00:00:30.500" style="ar">توقف عن دفعي~ هاهاها</p>
+  </div></body>
+</tt>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_5_02_0_1_0" begin="00:00:01.100" end="00:00:02.300" style="ar">إذا طويتها</p>
+    <p xml:id="SELECT_5_02_0_1_1" begin="00:00:02.700" end="00:00:04.200" style="ar">هل سيأتي الناس للحصول على أغراضهم الخاصة؟</p>
+    <p xml:id="SELECT_5_02_0_1_2" begin="00:00:04.600" end="00:00:05.300" style="ar">مستحيل.</p>
+    <p xml:id="SELECT_5_02_0_1_3" begin="00:00:05.400" end="00:00:07.200" style="ar">يجب عليك إعادة كل ذلك إلى مكانه أيضا!</p>
+    <p xml:id="SELECT_5_02_0_1_4" begin="00:00:07.450" end="00:00:09.700" style="ar">كيف لي أن أعرف أي الأغراض تخص من؟</p>
+    <p xml:id="SELECT_5_02_0_1_5" begin="00:00:11.100" end="00:00:12.500" style="ar">أوه، هذه الصغيرة،</p>
+    <p xml:id="SELECT_5_02_0_1_6" begin="00:00:12.700" end="00:00:13.500" style="ar">هذه لك، أليس كذلك؟</p>
+    <p xml:id="SELECT_5_02_0_1_7" begin="00:00:14.700" end="00:00:15.700" style="ar">هي!</p>
+    <p xml:id="SELECT_5_02_0_1_8" begin="00:00:16.000" end="00:00:17.080" style="ar">أوبس، آسف، آسف.</p>
+    <p xml:id="SELECT_5_02_0_1_9" begin="00:00:17.080" end="00:00:18.700" style="ar">لديك عين جيدة لهذا، أليس كذلك؟</p>
+    <p xml:id="SELECT_5_02_0_1_10" begin="00:00:19.400" end="00:00:20.600" style="ar">ماذا تقصد بالعين الجيدة؟</p>
+    <p xml:id="SELECT_5_02_0_1_11" begin="00:00:20.600" end="00:00:22.200" style="ar">إنه لا يعرف شيئا!</p>
+    <p xml:id="SELECT_5_02_0_1_12" begin="00:00:22.700" end="00:00:23.500" style="ar">أليس ذلك</p>
+    <p xml:id="SELECT_5_02_0_1_13" begin="00:00:23.500" end="00:00:25.200" style="ar">لك؟</p>
+    <p xml:id="SELECT_5_02_0_1_14" begin="00:00:25.700" end="00:00:26.800" style="ar">...هذا صحيح</p>
+    <p xml:id="SELECT_5_02_0_1_15" begin="00:00:27.300" end="00:00:29.500" style="ar">ولكنك لن تعرف ذلك إلا عندما تجربه!</p>
+    <p xml:id="SELECT_5_02_0_1_16" begin="00:00:29.900" end="00:00:32.100" style="ar">...إنها كذلك، ولكن كيف ستشعر لو عرفت؟</p>
+    <p xml:id="SELECT_5_02_0_1_17" begin="00:00:32.400" end="00:00:33.800" style="ar">ليس من شأنك أن تقول ذلك!</p>
+    <p xml:id="SELECT_5_02_0_1_18" begin="00:00:34.000" end="00:00:36.400" style="ar">أوه، لا يمكنني أن أظهر أمامكم ببيكيني أو شيء من هذا القبيل.</p>
+    <p xml:id="SELECT_5_02_0_1_19" begin="00:00:36.900" end="00:00:37.600" style="ar">بيكيني...؟</p>
+    <p xml:id="SELECT_5_02_0_1_20" begin="00:00:38.400" end="00:00:38.900" style="ar">أوبا</p>
+    <p xml:id="SELECT_5_02_0_1_21" begin="00:00:40.000" end="00:00:41.000" style="ar">هل يجب علينا أن نذهب إلى الشاطئ؟</p>
+    <p xml:id="SELECT_5_02_0_1_22" begin="00:00:41.200" end="00:00:42.700" style="ar">الشاطئ فجأة؟</p>
+    <p xml:id="SELECT_5_02_0_1_23" begin="00:00:42.700" end="00:00:43.200" style="ar">نعم!</p>
+    <p xml:id="SELECT_5_02_0_1_24" begin="00:00:43.200" end="00:00:44.600" style="ar">إنه حار جدا...</p>
+    <p xml:id="SELECT_5_02_0_1_25" begin="00:00:45.300" end="00:00:46.800" style="ar">لدي شيء لأعرضه عليك أيضا...</p>
+    <p xml:id="SELECT_5_02_0_1_26" begin="00:00:47.000" end="00:00:48.600" style="ar">يبدو جيدا، دعنا نذهب!</p>
+    <p xml:id="SELECT_5_02_0_1_27" begin="00:00:48.800" end="00:00:49.500" style="ar">لا...</p>
+    <p xml:id="SELECT_5_02_0_1_28" begin="00:00:49.500" end="00:00:50.700" style="ar">هناك سبب لعدم الذهاب!</p>
+    <p xml:id="SELECT_5_02_0_1_29" begin="00:00:51.500" end="00:00:52.400" style="ar">الشاطئ يبدو رائعا.</p>
+    <p xml:id="SELECT_5_02_0_1_30" begin="00:00:52.700" end="00:00:54.100" style="ar">هل يجب علينا الذهاب</p>
+    <p xml:id="SELECT_5_02_0_1_31" begin="00:00:54.100" end="00:00:55.300" style="ar">الآن؟</p>
+    <p xml:id="SELECT_5_02_0_1_32" begin="00:00:55.950" end="00:00:57.900" style="ar">سأحضر أغراضي فقط.</p>
+  </div></body>
+</tt>

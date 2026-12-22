@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_07_2_1_0" begin="00:00:01.400" end="00:00:03.100" style="ar">لطيفة للغاية~</p>
+    <p xml:id="SELECT_2_07_2_1_1" begin="00:00:03.100" end="00:00:04.800" style="ar">جميلة تماما~</p>
+    <p xml:id="SELECT_2_07_2_1_2" begin="00:00:05.000" end="00:00:09.000" style="ar">لقد وقعت في حبي تماما!</p>
+    <p xml:id="SELECT_2_07_2_1_3" begin="00:00:12.700" end="00:00:14.700" style="ar">واو... لماذا أنت هكذا~</p>
+    <p xml:id="SELECT_2_07_2_1_4" begin="00:00:16.100" end="00:00:17.000" style="ar">آه!</p>
+    <p xml:id="SELECT_2_07_2_1_5" begin="00:00:18.200" end="00:00:19.100" style="ar">هل أنت مجنون؟</p>
+    <p xml:id="SELECT_2_07_2_1_6" begin="00:00:19.700" end="00:00:21.000" style="ar">إنه 400 دولار أمريكي في الشهر.</p>
+    <p xml:id="SELECT_2_07_2_1_7" begin="00:00:21.200" end="00:00:22.700" style="ar">لا يهمني~ ليس لدي المال!</p>
+    <p xml:id="SELECT_2_07_2_1_8" begin="00:00:22.700" end="00:00:25.600" style="ar">هذا المكان قريب من كل شيء، وأنا أحب هذا المكان حقا.</p>
+  </div></body>
+</tt>

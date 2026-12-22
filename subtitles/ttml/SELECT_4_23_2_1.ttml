@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_23_2_1_0" begin="00:00:00.700" end="00:00:02.600" style="ar">ماذا تفعل الآن؟</p>
+    <p xml:id="SELECT_4_23_2_1_1" begin="00:00:05.400" end="00:00:06.500" style="ar">هي! يومان، ماذا تفعل؟</p>
+    <p xml:id="SELECT_4_23_2_1_2" begin="00:00:06.500" end="00:00:07.500" style="ar">ألا تنوي أن تضع ذلك جانبا؟</p>
+    <p xml:id="SELECT_4_23_2_1_3" begin="00:00:08.200" end="00:00:09.200" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_4_23_2_1_4" begin="00:00:09.200" end="00:00:10.300" style="ar">هل هذا صديقك؟</p>
+    <p xml:id="SELECT_4_23_2_1_5" begin="00:00:10.300" end="00:00:12.800" style="ar">لماذا ترمي الأموال بهذه الطريقة؟</p>
+    <p xml:id="SELECT_4_23_2_1_6" begin="00:00:13.000" end="00:00:13.700" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_4_23_2_1_7" begin="00:00:13.700" end="00:00:15.500" style="ar">إذا كنت تعطي أكثر من تكلفة الرامن</p>
+    <p xml:id="SELECT_4_23_2_1_8" begin="00:00:15.500" end="00:00:17.200" style="ar">ينبغي عليك أن تأخذ الباقي!</p>
+    <p xml:id="SELECT_4_23_2_1_9" begin="00:00:17.400" end="00:00:19.200" style="ar">هل أبدو كشخص يهتم بهذا النوع من المال؟</p>
+    <p xml:id="SELECT_4_23_2_1_10" begin="00:00:19.200" end="00:00:20.000" style="ar">و</p>
+    <p xml:id="SELECT_4_23_2_1_11" begin="00:00:20.300" end="00:00:21.300" style="ar">إذا لم تعطي ما يكفي،</p>
+    <p xml:id="SELECT_4_23_2_1_12" begin="00:00:21.600" end="00:00:23.200" style="ar">فعليك أن تدفع الفرق.</p>
+    <p xml:id="SELECT_4_23_2_1_13" begin="00:00:23.400" end="00:00:24.400" style="ar">هاه!</p>
+    <p xml:id="SELECT_4_23_2_1_14" begin="00:00:24.500" end="00:00:26.000" style="ar">يا لك من وقح!</p>
+    <p xml:id="SELECT_4_23_2_1_15" begin="00:00:26.100" end="00:00:28.000" style="ar">مال سوك، ربما سنحصل على طلب آخر قريبا.</p>
+    <p xml:id="SELECT_4_23_2_1_16" begin="00:00:28.000" end="00:00:29.000" style="ar">عودي إلى المنضدة!</p>
+    <p xml:id="SELECT_4_23_2_1_17" begin="00:00:29.000" end="00:00:30.000" style="ar">سأتعامل مع هذا الأمر.</p>
+    <p xml:id="SELECT_4_23_2_1_18" begin="00:00:30.200" end="00:00:31.000" style="ar">تمام...</p>
+  </div></body>
+</tt>

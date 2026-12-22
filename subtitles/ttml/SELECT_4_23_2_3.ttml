@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_23_2_3_0" begin="00:00:00.500" end="00:00:01.300" style="ar">هي.</p>
+    <p xml:id="SELECT_4_23_2_3_1" begin="00:00:01.500" end="00:00:02.200" style="ar">ماذا!</p>
+    <p xml:id="SELECT_4_23_2_3_2" begin="00:00:02.500" end="00:00:03.200" style="ar">التقطها.</p>
+    <p xml:id="SELECT_4_23_2_3_3" begin="00:00:03.400" end="00:00:04.200" style="ar">ماذا...؟</p>
+    <p xml:id="SELECT_4_23_2_3_4" begin="00:00:04.600" end="00:00:06.100" style="ar">قلت لك أن تلتقطها.</p>
+    <p xml:id="SELECT_4_23_2_3_5" begin="00:00:06.500" end="00:00:08.200" style="ar">ماذا يفترض بي أن ألتقط...؟</p>
+    <p xml:id="SELECT_4_23_2_3_6" begin="00:00:08.200" end="00:00:09.200" style="ar">العملات المعدنية.</p>
+    <p xml:id="SELECT_4_23_2_3_7" begin="00:00:09.200" end="00:00:13.100" style="ar">لو قلت ذلك منذ البداية، لالتقطتها بالفعل...</p>
+    <p xml:id="SELECT_4_23_2_3_8" begin="00:00:14.800" end="00:00:15.500" style="ar">هكذا؟</p>
+    <p xml:id="SELECT_4_23_2_3_9" begin="00:00:15.700" end="00:00:16.900" style="ar">ما الذي تفعله هنا؟</p>
+    <p xml:id="SELECT_4_23_2_3_10" begin="00:00:16.900" end="00:00:18.600" style="ar">هل انتهيت من كل ما قلت لك أن تفعله؟</p>
+    <p xml:id="SELECT_4_23_2_3_11" begin="00:00:18.600" end="00:00:20.400" style="ar">ن-نعم...</p>
+  </div></body>
+</tt>

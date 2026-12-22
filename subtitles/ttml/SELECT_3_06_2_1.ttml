@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_06_2_1_0" begin="00:00:01.800" end="00:00:02.600" style="ar">أوبا</p>
+    <p xml:id="SELECT_3_06_2_1_1" begin="00:00:02.600" end="00:00:03.900" style="ar">لم تنته من القراءة بعد؟</p>
+    <p xml:id="SELECT_3_06_2_1_2" begin="00:00:04.500" end="00:00:06.300" style="ar">لقد انتهيت تقريبا.</p>
+    <p xml:id="SELECT_3_06_2_1_3" begin="00:00:06.300" end="00:00:08.300" style="ar">أنت فقط تنظر إلى الصور.</p>
+    <p xml:id="SELECT_3_06_2_1_4" begin="00:00:08.800" end="00:00:09.600" style="ar">لا، أنا لست كذلك!</p>
+    <p xml:id="SELECT_3_06_2_1_5" begin="00:00:09.600" end="00:00:11.860" style="ar">لقد قرأت ببطء شديد.</p>
+    <p xml:id="SELECT_3_06_2_1_6" begin="00:00:12.300" end="00:00:13.100" style="ar">أوف...</p>
+    <p xml:id="SELECT_3_06_2_1_7" begin="00:00:17.500" end="00:00:18.600" style="ar">مهلا، مهلا.</p>
+    <p xml:id="SELECT_3_06_2_1_8" begin="00:00:19.000" end="00:00:19.600" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_3_06_2_1_9" begin="00:00:19.600" end="00:00:21.400" style="ar">لا بأس، تناول الطعام.</p>
+    <p xml:id="SELECT_3_06_2_1_10" begin="00:00:21.500" end="00:00:22.800" style="ar">تمام...</p>
+    <p xml:id="SELECT_3_06_2_1_11" begin="00:00:29.700" end="00:00:32.000" style="ar">ينبغي لي أن أحضر ربطة شعر في المرة القادمة...</p>
+    <p xml:id="SELECT_3_06_2_1_12" begin="00:00:33.600" end="00:00:36.200" style="ar">...قد لا تحتاج إليها.</p>
+  </div></body>
+</tt>

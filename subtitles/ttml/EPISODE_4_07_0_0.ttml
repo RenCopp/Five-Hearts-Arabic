@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_07_0_0_0" begin="00:00:01.200" end="00:00:03.000" style="ar">واو، الحليب!</p>
+    <p xml:id="EPISODE_4_07_0_0_1" begin="00:00:03.900" end="00:00:04.700" style="ar">يا إلهي!</p>
+    <p xml:id="EPISODE_4_07_0_0_2" begin="00:00:05.700" end="00:00:06.800" style="ar">أنت مستيقظ...</p>
+  </div></body>
+</tt>

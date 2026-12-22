@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_8_03_0_2_0" begin="00:00:01.300" end="00:00:03.100" style="ar">هل أنت متأكد من أنك لا تبالغ؟</p>
+    <p xml:id="SELECT_8_03_0_2_1" begin="00:00:03.200" end="00:00:04.700" style="ar">أنت تتعرق بغزارة.</p>
+    <p xml:id="SELECT_8_03_0_2_2" begin="00:00:08.600" end="00:00:09.400" style="ar">هل تعتقد أنه سيحقق نجاحا؟</p>
+    <p xml:id="SELECT_8_03_0_2_3" begin="00:00:10.300" end="00:00:11.200" style="ar">لا شك عندي!</p>
+    <p xml:id="SELECT_8_03_0_2_4" begin="00:00:12.100" end="00:00:16.500" style="ar">بصراحة، لقد دفعت نفسي إلى أقصى حد، لكن سماع ذلك يجعل الأمر يستحق كل هذا العناء!</p>
+    <p xml:id="SELECT_8_03_0_2_5" begin="00:00:19.000" end="00:00:21.500" style="ar">حسنا، لقد كنت أريد أن أسألك شيئا منذ فترة الآن...</p>
+    <p xml:id="SELECT_8_03_0_2_6" begin="00:00:21.600" end="00:00:22.500" style="ar">ما الأمر؟</p>
+  </div></body>
+</tt>

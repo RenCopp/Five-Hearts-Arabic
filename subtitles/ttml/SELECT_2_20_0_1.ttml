@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_20_0_1_0" begin="00:00:00.700" end="00:00:02.400" style="ar">اممم، يا مدير!</p>
+    <p xml:id="SELECT_2_20_0_1_1" begin="00:00:02.400" end="00:00:03.600" style="ar">ماذا تريد الآن؟</p>
+    <p xml:id="SELECT_2_20_0_1_2" begin="00:00:03.900" end="00:00:06.400" style="ar">جوربك ممزق...</p>
+    <p xml:id="SELECT_2_20_0_1_3" begin="00:00:08.100" end="00:00:09.700" style="ar">ماذا؟ أوه، هيا!</p>
+    <p xml:id="SELECT_2_20_0_1_4" begin="00:00:09.700" end="00:00:11.500" style="ar">لدي عرض تقديمي لاحقا!</p>
+    <p xml:id="SELECT_2_20_0_1_5" begin="00:00:11.900" end="00:00:15.000" style="ar">مهلا، يومان، اذهب واشتري لي بعض الجوارب.</p>
+    <p xml:id="SELECT_2_20_0_1_6" begin="00:00:15.000" end="00:00:16.000" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_2_20_0_1_7" begin="00:00:16.900" end="00:00:18.600" style="ar">نعم، اذهب واحصل على بعض الجوارب</p>
+    <p xml:id="SELECT_2_20_0_1_8" begin="00:00:18.600" end="00:00:20.200" style="ar">حتى أتمكن من التغيير قبل الاجتماع.</p>
+    <p xml:id="SELECT_2_20_0_1_9" begin="00:00:20.500" end="00:00:21.600" style="ar">أوه، حسنا!</p>
+    <p xml:id="SELECT_2_20_0_1_10" begin="00:00:24.800" end="00:00:28.000" style="ar">إذن... لقد حصلت على الجوارب التي طلبتها، يا مدير.</p>
+    <p xml:id="SELECT_2_20_0_1_11" begin="00:00:28.000" end="00:00:29.900" style="ar">لماذا اشتريت الكثير منها؟</p>
+    <p xml:id="SELECT_2_20_0_1_12" begin="00:00:29.900" end="00:00:31.800" style="ar">لم أكن متأكدا من أيها أختار، لذلك أحضرت تشكيلة متنوعة.</p>
+    <p xml:id="SELECT_2_20_0_1_13" begin="00:00:33.000" end="00:00:34.000" style="ar">فقط أعطني إياهم.</p>
+  </div></body>
+</tt>

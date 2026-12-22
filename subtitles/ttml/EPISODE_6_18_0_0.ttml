@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_18_0_0_0" begin="00:00:03.900" end="00:00:05.300" style="ar">أون بي!</p>
+    <p xml:id="EPISODE_6_18_0_0_1" begin="00:00:05.800" end="00:00:06.900" style="ar">أوباااا~</p>
+    <p xml:id="EPISODE_6_18_0_0_2" begin="00:00:07.600" end="00:00:08.500" style="ar">أوف، رائحتك مثل الكحول!</p>
+    <p xml:id="EPISODE_6_18_0_0_3" begin="00:00:08.800" end="00:00:10.500" style="ar">لماذا أنت هنا متأخرا جدا؟</p>
+    <p xml:id="EPISODE_6_18_0_0_4" begin="00:00:11.400" end="00:00:13.800" style="ar">ما قصة البدلة؟ تبدين رائعة!</p>
+    <p xml:id="EPISODE_6_18_0_0_5" begin="00:00:14.500" end="00:00:16.300" style="ar">لا ترتديه لأي شخص آخر، فقط لي!</p>
+    <p xml:id="EPISODE_6_18_0_0_6" begin="00:00:17.200" end="00:00:21.900" style="ar">أهلا بالجميع، هذا حبيبي! أليس لطيفا جدا؟</p>
+  </div></body>
+</tt>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ALBUM_2302_0" begin="00:00:02.200" end="00:00:03.200" style="ar">مرحبا...!</p>
+    <p xml:id="ALBUM_2302_1" begin="00:00:03.900" end="00:00:04.500" style="ar">مرحبا.</p>
+    <p xml:id="ALBUM_2302_2" begin="00:00:04.500" end="00:00:07.000" style="ar">أليس أنت من أجرى المقابلة؟</p>
+    <p xml:id="ALBUM_2302_3" begin="00:00:07.500" end="00:00:09.000" style="ar">ابتداء من اليوم؟</p>
+    <p xml:id="ALBUM_2302_4" begin="00:00:09.600" end="00:00:10.500" style="ar">نعم هذا صحيح!</p>
+    <p xml:id="ALBUM_2302_5" begin="00:00:10.500" end="00:00:12.200" style="ar">سأبدأ اليوم!</p>
+    <p xml:id="ALBUM_2302_6" begin="00:00:12.500" end="00:00:14.800" style="ar">أوه! تفضل، خذ هذا أثناء عملك!</p>
+    <p xml:id="ALBUM_2302_7" begin="00:00:16.100" end="00:00:17.600" style="ar">أوه، هل يمكنك أن تعطيني هذا؟</p>
+    <p xml:id="ALBUM_2302_8" begin="00:00:17.600" end="00:00:19.100" style="ar">ألن تقع في مشكلة؟</p>
+    <p xml:id="ALBUM_2302_9" begin="00:00:19.100" end="00:00:20.900" style="ar">لا، لا بأس! أوه، لقد تأخرت!</p>
+    <p xml:id="ALBUM_2302_10" begin="00:00:20.900" end="00:00:22.100" style="ar">استمتع به...!</p>
+    <p xml:id="ALBUM_2302_11" begin="00:00:27.300" end="00:00:31.300" style="ar">يا له من شاب مهذب، على عكس معظم الشباب هذه الأيام.</p>
+  </div></body>
+</tt>

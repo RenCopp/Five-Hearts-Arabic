@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_11_02_0_2_0" begin="00:00:01.500" end="00:00:04.300" style="ar">أنا آسف... ولكن ليس لدي هذا النوع من المشاعر.</p>
+    <p xml:id="SELECT_11_02_0_2_1" begin="00:00:04.900" end="00:00:07.300" style="ar">لا بأس! من فضلك لا تعتذر.</p>
+    <p xml:id="SELECT_11_02_0_2_2" begin="00:00:07.800" end="00:00:11.100" style="ar">سأبذل قصارى جهدي لأعيش حياة طيبة بمفردي دون أن أكون عبئا...</p>
+  </div></body>
+</tt>

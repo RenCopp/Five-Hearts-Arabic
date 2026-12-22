@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_6_24_0_3_0" begin="00:00:00.700" end="00:00:04.300" style="ar">لكن، سيونغ يي، لقد عملت بجد من أجل هذا.</p>
+    <p xml:id="SELECT_6_24_0_3_1" begin="00:00:04.300" end="00:00:05.400" style="ar">لا يمكنني أن آخذه هكذا.</p>
+    <p xml:id="SELECT_6_24_0_3_2" begin="00:00:05.400" end="00:00:06.400" style="ar">نعم</p>
+    <p xml:id="SELECT_6_24_0_3_3" begin="00:00:06.400" end="00:00:08.300" style="ar">إنه يبدو غريبا بعض الشيء، أليس كذلك؟</p>
+    <p xml:id="SELECT_6_24_0_3_4" begin="00:00:08.700" end="00:00:09.300" style="ar">دعونا...</p>
+    <p xml:id="SELECT_6_24_0_3_5" begin="00:00:09.300" end="00:00:10.600" style="ar">ناد الجميع</p>
+    <p xml:id="SELECT_6_24_0_3_6" begin="00:00:10.600" end="00:00:11.600" style="ar">شاركوه معا!</p>
+    <p xml:id="SELECT_6_24_0_3_7" begin="00:00:11.600" end="00:00:12.000" style="ar">هاه؟</p>
+    <p xml:id="SELECT_6_24_0_3_8" begin="00:00:12.900" end="00:00:14.800" style="ar">حان وقت الحفلة في متجر البقالة!</p>
+    <p xml:id="SELECT_6_24_0_3_9" begin="00:00:14.600" end="00:00:16.600" style="ar">الجميع، تجمعوا هنا!</p>
+  </div></body>
+</tt>

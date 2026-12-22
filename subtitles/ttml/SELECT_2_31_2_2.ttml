@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_2_31_2_2_0" begin="00:00:00.900" end="00:00:02.700" style="ar">أنت تهتم بالمظهر، أليس كذلك؟</p>
+    <p xml:id="SELECT_2_31_2_2_1" begin="00:00:02.700" end="00:00:04.100" style="ar">نعم!</p>
+    <p xml:id="SELECT_2_31_2_2_2" begin="00:00:04.300" end="00:00:05.300" style="ar">كنت أعرف...</p>
+    <p xml:id="SELECT_2_31_2_2_3" begin="00:00:05.900" end="00:00:07.800" style="ar">ولكنني أفضل شخصا</p>
+    <p xml:id="SELECT_2_31_2_2_4" begin="00:00:07.800" end="00:00:10.000" style="ar">ليس وسيما جدا</p>
+    <p xml:id="SELECT_2_31_2_2_5" begin="00:00:10.000" end="00:00:11.500" style="ar">ليس وسيما جدا؟</p>
+    <p xml:id="SELECT_2_31_2_2_6" begin="00:00:11.500" end="00:00:14.200" style="ar">نعم! الرجال الوسيمون غالبا ما يكونون عديمي الفائدة!</p>
+    <p xml:id="SELECT_2_31_2_2_7" begin="00:00:14.200" end="00:00:18.400" style="ar">صحيح! الرجال الوسيمون يفتقرون إلى الجوهر.</p>
+    <p xml:id="SELECT_2_31_2_2_8" begin="00:00:19.000" end="00:00:21.800" style="ar">شخص مثلي، لديه صفات داخلية~</p>
+    <p xml:id="SELECT_2_31_2_2_9" begin="00:00:21.800" end="00:00:24.500" style="ar">اللطافة والسحر، أليس كذلك؟</p>
+    <p xml:id="SELECT_2_31_2_2_10" begin="00:00:24.500" end="00:00:28.000" style="ar">أوه... نعم... ولكن ليس قبيحا جدا أيضا~</p>
+    <p xml:id="SELECT_2_31_2_2_11" begin="00:00:28.000" end="00:00:30.800" style="ar">صحيح...</p>
+    <p xml:id="SELECT_2_31_2_2_12" begin="00:00:30.800" end="00:00:32.900" style="ar">بصراحة، الطول والحجم...</p>
+    <p xml:id="SELECT_2_31_2_2_13" begin="00:00:33.000" end="00:00:34.800" style="ar">يهمانني أكثر!</p>
+    <p xml:id="SELECT_2_31_2_2_14" begin="00:00:35.000" end="00:00:37.600" style="ar">الحجم؟</p>
+    <p xml:id="SELECT_2_31_2_2_15" begin="00:00:38.200" end="00:00:39.700" style="ar">أنا فقط أمزح!</p>
+    <p xml:id="SELECT_2_31_2_2_16" begin="00:00:39.700" end="00:00:42.400" style="ar">ما الفائدة من وجود النوع المثالي؟</p>
+    <p xml:id="SELECT_2_31_2_2_17" begin="00:00:42.400" end="00:00:44.000" style="ar">إذا لم أتمكن من المواعدة؟</p>
+    <p xml:id="SELECT_2_31_2_2_18" begin="00:00:45.300" end="00:00:47.000" style="ar">إذن، أي غرفة هي غرفتي؟</p>
+  </div></body>
+</tt>

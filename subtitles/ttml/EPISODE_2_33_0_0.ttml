@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_33_0_0_0" begin="00:00:01.400" end="00:00:02.700" style="ar">لذا...</p>
+    <p xml:id="EPISODE_2_33_0_0_1" begin="00:00:03.100" end="00:00:06.100" style="ar">هذا الشخص هو رئيسك، السيدة دونغ غران</p>
+    <p xml:id="EPISODE_2_33_0_0_2" begin="00:00:06.100" end="00:00:07.300" style="ar">وهذا الشخص...</p>
+    <p xml:id="EPISODE_2_33_0_0_3" begin="00:00:07.300" end="00:00:08.100" style="ar">اممم...أنا...</p>
+    <p xml:id="EPISODE_2_33_0_0_4" begin="00:00:08.200" end="00:00:09.900" style="ar">هل هي مينغ مينغ من فرقة ميلك جيرلز؟</p>
+    <p xml:id="EPISODE_2_33_0_0_5" begin="00:00:10.600" end="00:00:12.700" style="ar">كيف يكون اسم شخص ما مينغ مينغ؟</p>
+    <p xml:id="EPISODE_2_33_0_0_6" begin="00:00:12.700" end="00:00:14.100" style="ar">كيف حدث هذا؟</p>
+    <p xml:id="EPISODE_2_33_0_0_7" begin="00:00:14.100" end="00:00:16.100" style="ar">كيف أتت مينغ مينغ إلى هنا؟</p>
+    <p xml:id="EPISODE_2_33_0_0_8" begin="00:00:16.500" end="00:00:19.700" style="ar">آه... هذا لأنك خلطت كل الملاحظات.</p>
+    <p xml:id="EPISODE_2_33_0_0_9" begin="00:00:19.700" end="00:00:21.400" style="ar">عن ماذا تتحدث؟</p>
+    <p xml:id="EPISODE_2_33_0_0_10" begin="00:00:22.500" end="00:00:24.800" style="ar">حسنا، على أية حال...</p>
+    <p xml:id="EPISODE_2_33_0_0_11" begin="00:00:24.800" end="00:00:28.300" style="ar">بما أننا جميعا دفعنا ثمن العيش هنا، فلنتعايش بود.</p>
+    <p xml:id="EPISODE_2_33_0_0_12" begin="00:00:28.600" end="00:00:31.400" style="ar">أوه، والغرفة المجاورة ليومان هي غرفتي.</p>
+    <p xml:id="EPISODE_2_33_0_0_13" begin="00:00:31.400" end="00:00:33.900" style="ar">يمكنك تقسيم الغرف المتبقية.</p>
+    <p xml:id="EPISODE_2_33_0_0_14" begin="00:00:34.500" end="00:00:37.000" style="ar">لم تدفع...</p>
+    <p xml:id="EPISODE_2_33_0_0_15" begin="00:00:37.600" end="00:00:39.900" style="ar">على أية حال، دعونا نتعايش بود.</p>
+    <p xml:id="EPISODE_2_33_0_0_16" begin="00:00:41.900" end="00:00:43.300" style="ar">مين...مين...؟</p>
+    <p xml:id="EPISODE_2_33_0_0_17" begin="00:00:44.000" end="00:00:47.600" style="ar">فقط نادني مين جونغ! سررت بلقائكم جميعا!</p>
+    <p xml:id="EPISODE_2_33_0_0_18" begin="00:00:48.200" end="00:00:49.000" style="ar">شكرا لك، السيدة دانغ!</p>
+  </div></body>
+</tt>

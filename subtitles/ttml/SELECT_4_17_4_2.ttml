@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_4_2_0" begin="00:00:00.900" end="00:00:03.300" style="ar">أنت تدوس على الدواسة بهذه الطريقة!</p>
+    <p xml:id="SELECT_4_17_4_2_1" begin="00:00:03.400" end="00:00:04.500" style="ar">أوه~</p>
+    <p xml:id="SELECT_4_17_4_2_2" begin="00:00:04.500" end="00:00:05.600" style="ar">إنها مثل الدراجة!</p>
+    <p xml:id="SELECT_4_17_4_2_3" begin="00:00:05.600" end="00:00:07.400" style="ar">في الواقع، الأمر أكثر خطورة من ذلك بقليل.</p>
+    <p xml:id="SELECT_4_17_4_2_4" begin="00:00:07.600" end="00:00:08.200" style="ar">لماذا؟</p>
+    <p xml:id="SELECT_4_17_4_2_5" begin="00:00:08.700" end="00:00:11.300" style="ar">لأن هناك وحشا يعيش في نهر هان.</p>
+    <p xml:id="SELECT_4_17_4_2_6" begin="00:00:11.900" end="00:00:12.600" style="ar">وحش؟</p>
+    <p xml:id="SELECT_4_17_4_2_7" begin="00:00:12.800" end="00:00:13.700" style="ar">أي نوع من الوحش؟</p>
+    <p xml:id="SELECT_4_17_4_2_8" begin="00:00:13.800" end="00:00:15.600" style="ar">وحش يأكل الناس.</p>
+    <p xml:id="SELECT_4_17_4_2_9" begin="00:00:15.600" end="00:00:16.000" style="ar">ماذا؟؟</p>
+    <p xml:id="SELECT_4_17_4_2_10" begin="00:00:16.600" end="00:00:18.200" style="ar">هل يأكل الناس؟</p>
+    <p xml:id="SELECT_4_17_4_2_11" begin="00:00:18.300" end="00:00:22.700" style="ar">نعم، ولكن هذا الوحش هو...</p>
+    <p xml:id="SELECT_4_17_4_2_12" begin="00:00:21.500" end="00:00:24.000" style="ar">أوه لا، ها هو! وحش!!!</p>
+    <p xml:id="SELECT_4_17_4_2_13" begin="00:00:23.200" end="00:00:24.400" style="ar">(صراخ سيونغ يي)</p>
+    <p xml:id="SELECT_4_17_4_2_14" begin="00:00:25.500" end="00:00:27.000" style="ar">دعونا نعود بسرعة!</p>
+    <p xml:id="SELECT_4_17_4_2_15" begin="00:00:30.000" end="00:00:31.700" style="ar">أنا أمزح فقط...!</p>
+    <p xml:id="SELECT_4_17_4_2_16" begin="00:00:32.100" end="00:00:33.900" style="ar">ماذا بك~</p>
+  </div></body>
+</tt>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_4_22_1_0_0" begin="00:00:00.600" end="00:00:02.600" style="ar">هذا هو مركز سيول.</p>
+    <p xml:id="EPISODE_4_22_1_0_1" begin="00:00:02.900" end="00:00:04.800" style="ar">عندما تصعد، يمكنك رؤية سيول بأكملها.</p>
+    <p xml:id="EPISODE_4_22_1_0_2" begin="00:00:05.600" end="00:00:08.100" style="ar">هل تستطيع رؤية منزلك من هناك أيضا؟</p>
+    <p xml:id="EPISODE_4_22_1_0_3" begin="00:00:08.200" end="00:00:09.200" style="ar">بالطبع!</p>
+    <p xml:id="EPISODE_4_22_1_0_4" begin="00:00:09.300" end="00:00:10.300" style="ar">دعونا نصعد بسرعة!</p>
+    <p xml:id="EPISODE_4_22_1_0_5" begin="00:00:10.600" end="00:01:55.000" style="ar">أسرع!</p>
+  </div></body>
+</tt>

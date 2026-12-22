@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_09_2_2_0" begin="00:00:00.200" end="00:00:00.900" style="ar">أون بي، ماذا تتحدثين عنه، من تقصدين؟</p>
+    <p xml:id="SELECT_4_09_2_2_1" begin="00:00:01.500" end="00:00:03.000" style="ar">ماذا تتحدث عنه</p>
+    <p xml:id="SELECT_4_09_2_2_2" begin="00:00:03.200" end="00:00:04.400" style="ar">من تقصد؟</p>
+    <p xml:id="SELECT_4_09_2_2_3" begin="00:00:05.000" end="00:00:06.650" style="ar">من هنا غيري؟</p>
+    <p xml:id="SELECT_4_09_2_2_4" begin="00:00:07.000" end="00:00:08.800" style="ar">ما هو الخطأ مع أوبا؟</p>
+    <p xml:id="SELECT_4_09_2_2_5" begin="00:00:08.800" end="00:00:10.800" style="ar">إذا واصلت المزاح، سوف يغضب أوبا.</p>
+    <p xml:id="SELECT_4_09_2_2_6" begin="00:00:11.700" end="00:00:13.800" style="ar">ماذا تقول... ألا ترى هذا الشخص بجانبك، أوبا؟</p>
+    <p xml:id="SELECT_4_09_2_2_7" begin="00:00:13.800" end="00:00:14.800" style="ar">من؟</p>
+    <p xml:id="SELECT_4_09_2_2_8" begin="00:00:15.300" end="00:00:16.800" style="ar">الشخص الذي بجانبك، أوبا!</p>
+    <p xml:id="SELECT_4_09_2_2_9" begin="00:00:17.000" end="00:00:18.000" style="ar">هاه؟</p>
+    <p xml:id="SELECT_4_09_2_2_10" begin="00:00:28.900" end="00:00:30.300" style="ar">... أختي!!!!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_07_1_0_0" begin="00:00:04.100" end="00:00:05.700" style="ar">مهلا، مهلا، انتبه! ستؤذي ظهرك إن فعلت ذلك!</p>
+    <p xml:id="EPISODE_6_07_1_0_1" begin="00:00:06.100" end="00:00:07.200" style="ar">أوه، أنت هنا؟</p>
+    <p xml:id="EPISODE_6_07_1_0_2" begin="00:00:07.900" end="00:00:10.000" style="ar">ماذا تفكر؟</p>
+    <p xml:id="EPISODE_6_07_1_0_3" begin="00:00:10.700" end="00:00:11.500" style="ar">يمكن أن تؤذي نفسك حقا!</p>
+    <p xml:id="EPISODE_6_07_1_0_4" begin="00:00:18.500" end="00:00:21.000" style="ar">دعني أهتم بهذا الأمر.</p>
+    <p xml:id="EPISODE_6_07_1_0_5" begin="00:00:21.500" end="00:00:23.700" style="ar">أوف، هيا، أنا أقوى مما أبدو!</p>
+    <p xml:id="EPISODE_6_07_1_0_6" begin="00:00:24.800" end="00:00:26.900" style="ar">في الواقع، استدعيتك اليوم للتحدث في أمر ما.</p>
+    <p xml:id="EPISODE_6_07_1_0_7" begin="00:00:27.600" end="00:00:28.600" style="ar">ما الأمر؟</p>
+    <p xml:id="EPISODE_6_07_1_0_8" begin="00:00:29.500" end="00:00:31.800" style="ar">سأغادر المقهى.</p>
+    <p xml:id="EPISODE_6_07_1_0_9" begin="00:00:32.200" end="00:00:33.400" style="ar">و...</p>
+    <p xml:id="EPISODE_6_07_1_0_10" begin="00:00:34.000" end="00:00:34.700" style="ar">و...؟</p>
+    <p xml:id="EPISODE_6_07_1_0_11" begin="00:00:36.000" end="00:00:37.500" style="ar">سأبدأ مشواري كفنان منفرد!</p>
+    <p xml:id="EPISODE_6_07_1_0_12" begin="00:00:38.000" end="00:00:41.500" style="ar">انتظر، منفردة؟ أعني، هل ستغنين منفردة؟</p>
+    <p xml:id="EPISODE_6_07_1_0_13" begin="00:00:42.300" end="00:00:44.700" style="ar">واو، هذا رائع! تهانينا!</p>
+    <p xml:id="EPISODE_6_07_1_0_14" begin="00:00:45.300" end="00:00:46.500" style="ar">لقد أصبت بالقشعريرة...</p>
+    <p xml:id="EPISODE_6_07_1_0_15" begin="00:00:46.600" end="00:00:49.400" style="ar">لقد كانوا يتحدثون عن ذلك لفترة من الوقت</p>
+    <p xml:id="EPISODE_6_07_1_0_16" begin="00:00:49.900" end="00:00:52.100" style="ar">ولكن تم تأكيد ذلك هذا الصباح.</p>
+    <p xml:id="EPISODE_6_07_1_0_17" begin="00:00:52.300" end="00:00:53.700" style="ar">آه~</p>
+    <p xml:id="EPISODE_6_07_1_0_18" begin="00:00:54.000" end="00:00:56.500" style="ar">أردت أن تكون أول من يعرف!</p>
+    <p xml:id="EPISODE_6_07_1_0_19" begin="00:00:57.400" end="00:01:01.400" style="ar">ستصبحين معروفة باسم بارك مين جونغ، ولست مينغ مينغ بعد الآن.</p>
+    <p xml:id="EPISODE_6_07_1_0_20" begin="00:01:02.000" end="00:01:04.600" style="ar">لقد كنت أعلم دائما أنك ستفعل شيئا كبيرا.</p>
+    <p xml:id="EPISODE_6_07_1_0_21" begin="00:01:05.400" end="00:01:07.700" style="ar">شكرا! وبما أن هذا آخر يوم لي كباريستا</p>
+    <p xml:id="EPISODE_6_07_1_0_22" begin="00:01:07.700" end="00:01:09.400" style="ar">دعني أحضر لك مشروبا خاصا.</p>
+  </div></body>
+</tt>

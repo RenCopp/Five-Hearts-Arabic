@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_21_2_3_0" begin="00:00:01.000" end="00:00:01.800" style="ar">اسمع...</p>
+    <p xml:id="SELECT_4_21_2_3_1" begin="00:00:01.800" end="00:00:03.100" style="ar">لقد مرت 60 ساعة.</p>
+    <p xml:id="SELECT_4_21_2_3_2" begin="00:00:04.400" end="00:00:05.800" style="ar">هذا الرجل؟</p>
+    <p xml:id="SELECT_4_21_2_3_3" begin="00:00:06.600" end="00:00:08.400" style="ar">هل يجب علي أن أقوم بتنظيف طاولته؟</p>
+    <p xml:id="SELECT_4_21_2_3_4" begin="00:00:08.400" end="00:00:09.800" style="ar">نعم، اذهب للتحقق من ذلك.</p>
+    <p xml:id="SELECT_4_21_2_3_5" begin="00:00:21.000" end="00:00:22.400" style="ar">ماذا ينظر إليه؟</p>
+    <p xml:id="SELECT_4_21_2_3_6" begin="00:00:22.400" end="00:00:23.900" style="ar">ميلك جيرلز؟</p>
+    <p xml:id="SELECT_4_21_2_3_7" begin="00:00:23.900" end="00:00:25.200" style="ar">(صراع الفريق هو السبب؟ فرقة ميلك جيرلز على وشك التفكك!)</p>
+    <p xml:id="SELECT_4_21_2_3_8" begin="00:00:25.200" end="00:00:26.600" style="ar">لماذا أنت هكذا؟</p>
+    <p xml:id="SELECT_4_21_2_3_9" begin="00:00:26.600" end="00:00:27.400" style="ar">أوه؟</p>
+  </div></body>
+</tt>

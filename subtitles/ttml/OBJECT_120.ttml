@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_120_0" begin="00:00:00.500" end="00:00:03.200" style="ar">(منطقة محظورة)</p>
+    <p xml:id="OBJECT_120_1" begin="00:00:05.800" end="00:00:06.850" style="ar">لماذا لم يسمح لي أمي وأبي</p>
+    <p xml:id="OBJECT_120_2" begin="00:00:07.000" end="00:00:09.700" style="ar">بالدخول إلى هناك قط منذ أن كنت طفلا؟</p>
+    <p xml:id="OBJECT_120_3" begin="00:00:10.500" end="00:00:11.400" style="ar">ماذا يوجد هناك؟</p>
+  </div></body>
+</tt>

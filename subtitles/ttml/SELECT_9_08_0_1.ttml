@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_9_08_0_1_0" begin="00:00:00.400" end="00:00:03.000" style="ar">سأتأكد من أنك لن تضطر إلى بذل أي جهد بعد الآن!</p>
+    <p xml:id="SELECT_9_08_0_1_1" begin="00:00:03.400" end="00:00:05.500" style="ar">حقا؟ هل لا يزال الناس يستخدمون عبارات قديمة كهذه؟</p>
+  </div></body>
+</tt>

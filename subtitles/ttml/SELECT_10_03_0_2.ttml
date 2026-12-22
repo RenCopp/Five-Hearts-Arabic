@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_10_03_0_2_0" begin="00:00:00.500" end="00:00:01.800" style="ar">هل أنت متأكد؟ متأكد حقا؟</p>
+    <p xml:id="SELECT_10_03_0_2_1" begin="00:00:02.000" end="00:00:03.500" style="ar">متأكد تماما!</p>
+    <p xml:id="SELECT_10_03_0_2_2" begin="00:00:03.500" end="00:00:04.400" style="ar">لا، لم نفعل ذلك.</p>
+    <p xml:id="SELECT_10_03_0_2_3" begin="00:00:04.500" end="00:00:06.200" style="ar">نعم لقد فعلنا ذلك!</p>
+    <p xml:id="SELECT_10_03_0_2_4" begin="00:00:06.700" end="00:00:08.300" style="ar">لماذا أنت عنيد هكذا؟</p>
+    <p xml:id="SELECT_10_03_0_2_5" begin="00:00:08.300" end="00:00:08.600" style="ar">أوبا</p>
+    <p xml:id="SELECT_10_03_0_2_6" begin="00:00:08.600" end="00:00:10.600" style="ar">لم نلعب لعبة الرماية.</p>
+    <p xml:id="SELECT_10_03_0_2_7" begin="00:00:10.800" end="00:00:12.500" style="ar">فقط قل إنني على حق، ألا يمكنك ذلك؟</p>
+    <p xml:id="SELECT_10_03_0_2_8" begin="00:00:13.200" end="00:00:15.030" style="ar">لأنه لم يحدث، لهذا السبب.</p>
+    <p xml:id="SELECT_10_03_0_2_9" begin="00:00:15.200" end="00:00:17.000" style="ar">ربما لعبتها مع شخص آخر إذن.</p>
+    <p xml:id="SELECT_10_03_0_2_10" begin="00:00:17.000" end="00:00:17.800" style="ar">ماذا؟</p>
+    <p xml:id="SELECT_10_03_0_2_11" begin="00:00:17.800" end="00:00:19.200" style="ar">ماذا قلت للتو؟</p>
+    <p xml:id="SELECT_10_03_0_2_12" begin="00:00:19.200" end="00:00:22.140" style="ar">هيا، هل يهم حقا ما لعبناه؟</p>
+    <p xml:id="SELECT_10_03_0_2_13" begin="00:00:22.140" end="00:00:24.040" style="ar">لقد جئت من بعيد إلى مدرستك، وهذا ما نحن عالقان فيه؟</p>
+    <p xml:id="SELECT_10_03_0_2_14" begin="00:00:24.300" end="00:00:25.100" style="ar">حسنا حسنا.</p>
+    <p xml:id="SELECT_10_03_0_2_15" begin="00:00:25.100" end="00:00:26.600" style="ar">حسنا.</p>
+    <p xml:id="SELECT_10_03_0_2_16" begin="00:00:26.600" end="00:00:28.200" style="ar">ينبغي عليك أن تذهب، لديك أشياء تفعلها.</p>
+    <p xml:id="SELECT_10_03_0_2_17" begin="00:00:29.000" end="00:00:32.000" style="ar">انتظر، لقد قطعت كل هذه المسافة وأنت تطلب مني فقط أن أغادر؟</p>
+    <p xml:id="SELECT_10_03_0_2_18" begin="00:00:32.200" end="00:00:33.500" style="ar">مهلا، أون بي!</p>
+    <p xml:id="SELECT_10_03_0_2_19" begin="00:00:33.600" end="00:00:34.800" style="ar">أون بي!</p>
+  </div></body>
+</tt>

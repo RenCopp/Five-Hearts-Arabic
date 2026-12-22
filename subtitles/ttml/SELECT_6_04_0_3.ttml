@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_6_04_0_3_0" begin="00:00:01.400" end="00:00:03.600" style="ar">أوه، حذاء جديد، جو مال سوك!</p>
+    <p xml:id="SELECT_6_04_0_3_1" begin="00:00:07.100" end="00:00:08.600" style="ar">إنه ليس جديدا...</p>
+    <p xml:id="SELECT_6_04_0_3_2" begin="00:00:09.300" end="00:00:10.500" style="ar">إنه يحتاج إلى الغسل.</p>
+    <p xml:id="SELECT_6_04_0_3_3" begin="00:00:10.600" end="00:00:13.500" style="ar">مهلا، جو مال سوك، لماذا تبدو حزينة جدا؟</p>
+    <p xml:id="SELECT_6_04_0_3_4" begin="00:00:13.600" end="00:00:14.400" style="ar">لقد قلت لك، إنه لا شيء.</p>
+    <p xml:id="SELECT_6_04_0_3_5" begin="00:00:14.600" end="00:00:16.500" style="ar">أنا هنا فقط لأطبع شيئا ما. أعطني إياه فقط.</p>
+    <p xml:id="SELECT_6_04_0_3_6" begin="00:00:17.200" end="00:00:18.100" style="ar">تفضل!</p>
+  </div></body>
+</tt>

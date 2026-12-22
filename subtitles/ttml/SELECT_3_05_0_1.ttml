@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_05_0_1_0" begin="00:00:00.300" end="00:00:01.800" style="ar">واو، غرفة الكاريوكي!</p>
+    <p xml:id="SELECT_3_05_0_1_1" begin="00:00:01.800" end="00:00:04.100" style="ar">لقد أصبحت صغيرة جدا الآن!</p>
+    <p xml:id="SELECT_3_05_0_1_2" begin="00:00:04.100" end="00:00:07.000" style="ar">نعم، لقد مر وقت طويل بالنسبة لي أيضا.</p>
+    <p xml:id="SELECT_3_05_0_1_3" begin="00:00:08.100" end="00:00:08.900" style="ar">إنه مريح...</p>
+    <p xml:id="SELECT_3_05_0_1_4" begin="00:00:08.900" end="00:00:11.000" style="ar">مثالي لنكون قريبين من بعضنا البعض!</p>
+    <p xml:id="SELECT_3_05_0_1_5" begin="00:00:11.000" end="00:00:12.200" style="ar">أوبا!</p>
+    <p xml:id="SELECT_3_05_0_1_6" begin="00:00:12.200" end="00:00:13.500" style="ar">غني لي أغنية!</p>
+    <p xml:id="SELECT_3_05_0_1_7" begin="00:00:13.500" end="00:00:15.800" style="ar">لا أستطيع الغناء! أنت تغني.</p>
+    <p xml:id="SELECT_3_05_0_1_8" begin="00:00:15.800" end="00:00:16.800" style="ar">هيا~</p>
+    <p xml:id="SELECT_3_05_0_1_9" begin="00:00:16.800" end="00:00:19.400" style="ar">لقد كنت تغني لي أغاني الأطفال عندما كنت صغيرة!</p>
+    <p xml:id="SELECT_3_05_0_1_10" begin="00:00:19.400" end="00:00:21.430" style="ar">من فضلك؟ هل تغني لي؟</p>
+  </div></body>
+</tt>

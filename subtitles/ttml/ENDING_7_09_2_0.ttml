@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ENDING_7_09_2_0_0" begin="00:00:05.400" end="00:00:07.000" style="ar">يومان، ما هو رقم هذا الطلب؟</p>
+    <p xml:id="ENDING_7_09_2_0_1" begin="00:00:07.000" end="00:00:08.500" style="ar">هذا...</p>
+    <p xml:id="ENDING_7_09_2_0_2" begin="00:00:08.500" end="00:00:09.600" style="ar">28!</p>
+    <p xml:id="ENDING_7_09_2_0_3" begin="00:00:10.000" end="00:00:10.500" style="ar">أوه، حار!</p>
+    <p xml:id="ENDING_7_09_2_0_4" begin="00:00:10.500" end="00:00:12.200" style="ar">ما هو الخطأ؟</p>
+    <p xml:id="ENDING_7_09_2_0_5" begin="00:00:13.500" end="00:00:14.700" style="ar">أعتقد أنني احترقت...</p>
+    <p xml:id="ENDING_7_09_2_0_6" begin="00:00:14.700" end="00:00:15.700" style="ar">آآه!</p>
+    <p xml:id="ENDING_7_09_2_0_7" begin="00:00:17.100" end="00:00:17.900" style="ar">أرأيت؟</p>
+    <p xml:id="ENDING_7_09_2_0_8" begin="00:00:17.900" end="00:00:19.800" style="ar">انظر، هذا هو السبب الذي يجعلني أستمر في إخبار المدير بأننا بحاجة إلى المزيد من الموظفين!</p>
+    <p xml:id="ENDING_7_09_2_0_9" begin="00:00:20.300" end="00:00:22.000" style="ar">يستمر الناس في التعرض للأذى بسبب انشغالنا الشديد.</p>
+    <p xml:id="ENDING_7_09_2_0_10" begin="00:00:22.000" end="00:00:23.700" style="ar">أصلح شعرك!</p>
+    <p xml:id="ENDING_7_09_2_0_11" begin="00:00:24.700" end="00:00:26.200" style="ar">انظر، سأتعامل مع هذا الأمر، حسنا؟</p>
+    <p xml:id="ENDING_7_09_2_0_12" begin="00:00:28.000" end="00:00:29.300" style="ar">أوه، أوه، أوه! إنه حار!</p>
+    <p xml:id="ENDING_7_09_2_0_13" begin="00:00:29.300" end="00:00:31.500" style="ar">آخ!</p>
+  </div></body>
+</tt>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="ALBUM_2100_0" begin="00:00:05.500" end="00:00:07.700" style="ar">أتمنى أن تسير هذه المقابلة على ما يرام...</p>
+    <p xml:id="ALBUM_2100_1" begin="00:00:07.700" end="00:00:09.000" style="ar">أوه، هذا الأحمق...</p>
+    <p xml:id="ALBUM_2100_2" begin="00:00:09.000" end="00:00:10.700" style="ar">هل هناك خطب فيه؟</p>
+    <p xml:id="ALBUM_2100_3" begin="00:00:11.400" end="00:00:12.200" style="ar">اسحب كلامك!</p>
+    <p xml:id="ALBUM_2100_4" begin="00:00:12.200" end="00:00:13.000" style="ar">ماذا؟</p>
+    <p xml:id="ALBUM_2100_5" begin="00:00:13.500" end="00:00:15.300" style="ar">قلت اسحب كلامك!</p>
+    <p xml:id="ALBUM_2100_6" begin="00:00:15.300" end="00:00:17.500" style="ar">لماذا؟ ماذا، هل سيصبح شخصا مهما؟</p>
+    <p xml:id="ALBUM_2100_7" begin="00:00:18.700" end="00:00:20.200" style="ar">نعم هو كذلك.</p>
+    <p xml:id="ALBUM_2100_8" begin="00:00:20.000" end="00:00:21.000" style="ar">لذا إذا...</p>
+    <p xml:id="ALBUM_2100_9" begin="00:00:21.000" end="00:00:23.900" style="ar">إن أهنت يومان أمامي مرة أخرى</p>
+    <p xml:id="ALBUM_2100_10" begin="00:00:23.900" end="00:00:25.600" style="ar">لن أترك الأمر يمر</p>
+    <p xml:id="ALBUM_2100_11" begin="00:00:25.600" end="00:00:27.000" style="ar">هذا هو تحذيري الأخير.</p>
+    <p xml:id="ALBUM_2100_12" begin="00:00:27.300" end="00:00:28.600" style="ar">أوه، حسنا...</p>
+  </div></body>
+</tt>

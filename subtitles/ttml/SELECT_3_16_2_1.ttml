@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_3_16_2_1_0" begin="00:00:00.500" end="00:00:02.100" style="ar">أوه، المدير~</p>
+    <p xml:id="SELECT_3_16_2_1_1" begin="00:00:02.500" end="00:00:04.500" style="ar">بالمناسبة، ما هو الأجر بالساعة؟</p>
+    <p xml:id="SELECT_3_16_2_1_2" begin="00:00:04.500" end="00:00:05.400" style="ar">هاه؟</p>
+    <p xml:id="SELECT_3_16_2_1_3" begin="00:00:05.400" end="00:00:08.200" style="ar">مما رأيته سابقا، هناك الكثير مما يجب التعامل معه.</p>
+    <p xml:id="SELECT_3_16_2_1_4" begin="00:00:08.200" end="00:00:10.900" style="ar">إذا كنت أعمل أيضا كمدير ميداني...</p>
+    <p xml:id="SELECT_3_16_2_1_5" begin="00:00:10.900" end="00:00:12.000" style="ar">ماذا عن 4 ملايين وون شهريا؟</p>
+    <p xml:id="SELECT_3_16_2_1_6" begin="00:00:12.000" end="00:00:12.600" style="ar">آه...</p>
+    <p xml:id="SELECT_3_16_2_1_7" begin="00:00:12.600" end="00:00:15.400" style="ar">دعونا نحاول ذلك أولا وبعد ذلك سأناقش الراتب!</p>
+    <p xml:id="SELECT_3_16_2_1_8" begin="00:00:15.500" end="00:00:16.500" style="ar">أوه، حسنا...</p>
+    <p xml:id="SELECT_3_16_2_1_9" begin="00:00:16.500" end="00:00:18.400" style="ar">وإذا أصبحت المدير...</p>
+    <p xml:id="SELECT_3_16_2_1_10" begin="00:00:18.400" end="00:00:20.200" style="ar">ستستمر في مناداتي بأوبا، أليس كذلك؟</p>
+    <p xml:id="SELECT_3_16_2_1_11" begin="00:00:20.200" end="00:00:21.400" style="ar">نعم، بالطبع... يومان أوبا...</p>
+    <p xml:id="SELECT_3_16_2_1_12" begin="00:00:21.400" end="00:00:23.200" style="ar">يومان... أوبا...</p>
+    <p xml:id="SELECT_3_16_2_1_13" begin="00:00:24.800" end="00:00:27.000" style="ar">[مال سوك: اشتر بعض النبيذ عندما تأتي! حفلة احتفالا بقدوم أون بي]</p>
+    <p xml:id="SELECT_3_16_2_1_14" begin="00:00:28.600" end="00:00:30.000" style="ar">هل نتوجه إلى الداخل؟</p>
+  </div></body>
+</tt>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_30_1_0_0" begin="00:00:00.800" end="00:00:02.500" style="ar">ما هذه الردة؟</p>
+    <p xml:id="EPISODE_2_30_1_0_1" begin="00:00:03.000" end="00:00:04.000" style="ar">لا، لا، لا...</p>
+    <p xml:id="EPISODE_2_30_1_0_2" begin="00:00:04.900" end="00:00:07.100" style="ar">في الواقع، أنا لا أفهم حقا ما هو MBTI.</p>
+    <p xml:id="EPISODE_2_30_1_0_3" begin="00:00:07.100" end="00:00:09.700" style="ar">إذن لماذا ذكرت هذا الأمر إذا لم تفهمه؟</p>
+    <p xml:id="EPISODE_2_30_1_0_4" begin="00:00:09.700" end="00:00:12.500" style="ar">كنت أتساءل عما يجب أن أسأله.</p>
+    <p xml:id="EPISODE_2_30_1_0_5" begin="00:00:13.100" end="00:00:14.500" style="ar">ما هو نوعك المثالي؟</p>
+    <p xml:id="EPISODE_2_30_1_0_6" begin="00:00:14.600" end="00:00:15.900" style="ar">النوع المثالي؟</p>
+    <p xml:id="EPISODE_2_30_1_0_7" begin="00:00:15.900" end="00:00:18.000" style="ar">يومان، هل تحاول ترتيب موعد لي مع أحد؟</p>
+    <p xml:id="EPISODE_2_30_1_0_8" begin="00:00:19.700" end="00:00:21.000" style="ar">دعني أخمن!</p>
+  </div></body>
+</tt>

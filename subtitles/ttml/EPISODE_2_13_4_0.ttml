@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_13_4_0_0" begin="00:00:00.100" end="00:00:02.000" style="ar">هل أنت ذلك الرجل الذي كان يعمل في سوق الطماطم بالأمس؟</p>
+    <p xml:id="EPISODE_2_13_4_0_1" begin="00:00:02.600" end="00:00:05.000" style="ar">لقد تعرفت علي...</p>
+    <p xml:id="EPISODE_2_13_4_0_2" begin="00:00:06.000" end="00:00:07.300" style="ar">أنا آسفة.</p>
+    <p xml:id="EPISODE_2_13_4_0_3" begin="00:00:07.300" end="00:00:08.800" style="ar">لقد تعرفت عليك بالفعل بالأمس</p>
+    <p xml:id="EPISODE_2_13_4_0_4" begin="00:00:08.800" end="00:00:10.500" style="ar">ولكن لم أرد أن أجعل الأمر محرجا...</p>
+    <p xml:id="EPISODE_2_13_4_0_5" begin="00:00:10.500" end="00:00:12.200" style="ar">هل تعملين هنا يا مينغ مينغ؟؟</p>
+    <p xml:id="EPISODE_2_13_4_0_6" begin="00:00:12.200" end="00:00:15.800" style="ar">إمم، هل يمكنك خفض صوتك من فضلك؟</p>
+    <p xml:id="EPISODE_2_13_4_0_7" begin="00:00:16.600" end="00:00:19.000" style="ar">آسف، لقد كنت متفاجئا جدا...</p>
+    <p xml:id="EPISODE_2_13_4_0_8" begin="00:00:19.000" end="00:00:21.500" style="ar">... ماذا تريد أن تطلب؟</p>
+  </div></body>
+</tt>

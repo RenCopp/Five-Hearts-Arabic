@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_2_03_0_0_0" begin="00:00:00.500" end="00:00:03.000" style="ar">مرحبا، هل أعدت ترتيب غرفتك من أجل البيت المشترك؟</p>
+    <p xml:id="EPISODE_2_03_0_0_1" begin="00:00:04.500" end="00:00:07.000" style="ar">لا تشرب البيرة على السرير...</p>
+    <p xml:id="EPISODE_2_03_0_0_2" begin="00:00:07.700" end="00:00:09.100" style="ar">ماذا ستفعل الآن؟</p>
+    <p xml:id="EPISODE_2_03_0_0_3" begin="00:00:09.100" end="00:00:13.000" style="ar">في غياب والدتك، ألن تعود غرفتك كريهة الرائحة من جديد؟</p>
+    <p xml:id="EPISODE_2_03_0_0_4" begin="00:00:13.500" end="00:00:16.500" style="ar">حسنا، يمكنك وضع غسيلي مع غسيلك عندما تفعل ذلك.</p>
+    <p xml:id="EPISODE_2_03_0_0_5" begin="00:00:17.000" end="00:00:17.500" style="ar">ماذا؟</p>
+    <p xml:id="EPISODE_2_03_0_0_6" begin="00:00:18.000" end="00:00:19.300" style="ar">أن أضع غسيلك مع غسيلي؟</p>
+    <p xml:id="EPISODE_2_03_0_0_7" begin="00:00:19.900" end="00:00:22.400" style="ar">انسى ذلك، دعنا نلقي نظرة على الألبوم!</p>
+  </div></body>
+</tt>

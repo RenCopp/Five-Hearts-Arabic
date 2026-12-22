@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="OBJECT_201_0" begin="00:00:00.500" end="00:00:01.900" style="ar">مرحبا! مدير إيلمان!</p>
+    <p xml:id="OBJECT_201_1" begin="00:00:01.900" end="00:00:04.000" style="ar">أنا يومان، اليوم هو أول يوم عمل لي!</p>
+    <p xml:id="OBJECT_201_2" begin="00:00:04.500" end="00:00:06.500" style="ar">أوه! يومان!</p>
+    <p xml:id="OBJECT_201_3" begin="00:00:08.300" end="00:00:09.400" style="ar">... أنت طويل جدا، أليس كذلك؟</p>
+    <p xml:id="OBJECT_201_4" begin="00:00:09.800" end="00:00:10.800" style="ar">هل قمت بأداء خدمتك العسكرية؟</p>
+    <p xml:id="OBJECT_201_5" begin="00:00:11.000" end="00:00:12.500" style="ar">نعم لقد أكملته!</p>
+    <p xml:id="OBJECT_201_6" begin="00:00:13.000" end="00:00:16.500" style="ar">بالطبع، عليك أن تؤدي الخدمة العسكرية لتجري محادثة مناسبة.</p>
+    <p xml:id="OBJECT_201_7" begin="00:00:16.500" end="00:00:18.500" style="ar">كيف هي الشركة، هل تشعر بالرضا عنها؟</p>
+    <p xml:id="OBJECT_201_8" begin="00:00:18.500" end="00:00:20.100" style="ar">نعم! يبدو رائعا!</p>
+    <p xml:id="OBJECT_201_9" begin="00:00:21.200" end="00:00:23.700" style="ar">شركتنا لديها بعض الموظفات الجميلات أيضا~</p>
+    <p xml:id="OBJECT_201_10" begin="00:00:24.500" end="00:00:26.500" style="ar">أمم... نعم...</p>
+    <p xml:id="OBJECT_201_11" begin="00:00:27.500" end="00:00:28.200" style="ar">على أي حال...</p>
+    <p xml:id="OBJECT_201_12" begin="00:00:29.000" end="00:00:30.000" style="ar">اعتن بنفسك~!</p>
+    <p xml:id="OBJECT_201_13" begin="00:00:30.400" end="00:00:32.700" style="ar">ماذا...</p>
+  </div></body>
+</tt>

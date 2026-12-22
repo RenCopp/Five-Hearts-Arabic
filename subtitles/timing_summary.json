@@ -1,0 +1,19 @@
+{
+ "timed_rows": 4934,
+ "assets_with_subtitles": 500,
+ "cues_over_2_lines": 11,
+ "cues_over_42_chars_per_line": 465,
+ "cues_below_min_display": 2779,
+ "cues_bad_duration": 2,
+ "overlapping_cues": 31,
+ "max_chars": 107,
+ "chars_formula_violation": 9,
+ "skipped_non_numeric_time": [
+  {
+   "asset": "SELECT_4_21_2_1",
+   "pos": 16,
+   "show": 42.3,
+   "hide": "..."
+  }
+ ]
+}

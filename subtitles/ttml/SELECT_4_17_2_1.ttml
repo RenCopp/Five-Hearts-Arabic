@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_4_17_2_1_0" begin="00:00:00.200" end="00:00:02.500" style="ar">فقط حرك الدواسة مثل دراجة ثلاثية العجلات...</p>
+    <p xml:id="SELECT_4_17_2_1_1" begin="00:00:03.000" end="00:00:04.100" style="ar">عذرا للحظة...!</p>
+    <p xml:id="SELECT_4_17_2_1_2" begin="00:00:04.400" end="00:00:05.300" style="ar">بالتأكيد...</p>
+    <p xml:id="SELECT_4_17_2_1_3" begin="00:00:05.300" end="00:00:06.900" style="ar">سأتمسك من الخلف</p>
+    <p xml:id="SELECT_4_17_2_1_4" begin="00:00:06.900" end="00:00:08.100" style="ar">لذا فقط حرك الدواسة ببطء!</p>
+    <p xml:id="SELECT_4_17_2_1_5" begin="00:00:10.800" end="00:00:12.600" style="ar">أنت متمسك، أليس كذلك؟</p>
+    <p xml:id="SELECT_4_17_2_1_6" begin="00:00:13.300" end="00:00:14.000" style="ar">نعم!</p>
+    <p xml:id="SELECT_4_17_2_1_7" begin="00:00:14.300" end="00:00:15.300" style="ar">حقا؟</p>
+    <p xml:id="SELECT_4_17_2_1_8" begin="00:00:15.500" end="00:00:17.400" style="ar">نعم! حقا، لذا استمر!</p>
+    <p xml:id="SELECT_4_17_2_1_9" begin="00:00:20.600" end="00:00:21.200" style="ar">(صراخ سيونغ يي)</p>
+    <p xml:id="SELECT_4_17_2_1_10" begin="00:00:24.800" end="00:00:26.000" style="ar">سيونغ يي، هل أنت بخير؟؟</p>
+    <p xml:id="SELECT_4_17_2_1_11" begin="00:00:26.100" end="00:00:27.400" style="ar">نعم إنه ممتع!</p>
+  </div></body>
+</tt>

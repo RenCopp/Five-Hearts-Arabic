@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_6_10_2_0_0" begin="00:00:00.500" end="00:00:01.700" style="ar">انتظر ثانية!</p>
+    <p xml:id="EPISODE_6_10_2_0_1" begin="00:00:03.400" end="00:00:04.500" style="ar">لقد وجدته!</p>
+    <p xml:id="EPISODE_6_10_2_0_2" begin="00:00:07.200" end="00:00:10.800" style="ar">أوف، كادت تكون كارثة...! هل أنت بخير؟</p>
+    <p xml:id="EPISODE_6_10_2_0_3" begin="00:00:13.100" end="00:00:14.500" style="ar">شكرا...</p>
+    <p xml:id="EPISODE_6_10_2_0_4" begin="00:00:17.900" end="00:00:22.000" style="ar">إذن، بخصوص اعترافي... هل مازلت تفكر فيه؟</p>
+    <p xml:id="EPISODE_6_10_2_0_5" begin="00:00:23.000" end="00:00:26.500" style="ar">إذا كنت لا تزال تفكر، فهذا يعني أنك لا تكرهني، أليس كذلك؟</p>
+    <p xml:id="EPISODE_6_10_2_0_6" begin="00:00:27.400" end="00:00:30.000" style="ar">كيف يمكنني أن أكرهك يا مين جونغ؟</p>
+    <p xml:id="EPISODE_6_10_2_0_7" begin="00:00:31.300" end="00:00:32.800" style="ar">إذن هل تحبني؟</p>
+    <p xml:id="EPISODE_6_10_2_0_8" begin="00:00:34.400" end="00:00:35.900" style="ar">أحبك، ولكن...</p>
+    <p xml:id="EPISODE_6_10_2_0_9" begin="00:00:36.700" end="00:00:42.800" style="ar">أنت نجمة مشهورة، وأنا مجرد معجب. كيف يمكن لهذا أن ينجح...؟</p>
+    <p xml:id="EPISODE_6_10_2_0_10" begin="00:00:44.400" end="00:00:45.600" style="ar">*قبلة خفيفة*</p>
+  </div></body>
+</tt>

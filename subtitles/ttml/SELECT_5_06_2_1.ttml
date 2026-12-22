@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="SELECT_5_06_2_1_0" begin="00:00:00.600" end="00:00:01.600" style="ar">أون بي!</p>
+    <p xml:id="SELECT_5_06_2_1_1" begin="00:00:03.200" end="00:00:04.600" style="ar">استيقظي~</p>
+    <p xml:id="SELECT_5_06_2_1_2" begin="00:00:04.800" end="00:00:06.400" style="ar">همم...</p>
+    <p xml:id="SELECT_5_06_2_1_3" begin="00:00:09.000" end="00:00:10.300" style="ar">استيقظي.</p>
+    <p xml:id="SELECT_5_06_2_1_4" begin="00:00:10.700" end="00:00:13.000" style="ar">همم...</p>
+    <p xml:id="SELECT_5_06_2_1_5" begin="00:00:15.000" end="00:00:16.200" style="ar">أعلم أنك مستيقظة.</p>
+    <p xml:id="SELECT_5_06_2_1_6" begin="00:00:19.500" end="00:00:20.900" style="ar">كيف عرفت؟</p>
+    <p xml:id="SELECT_5_06_2_1_7" begin="00:00:21.300" end="00:00:22.500" style="ar">هل هذا واضح؟</p>
+    <p xml:id="SELECT_5_06_2_1_8" begin="00:00:22.600" end="00:00:23.700" style="ar">إنه واضح جدا.</p>
+    <p xml:id="SELECT_5_06_2_1_9" begin="00:00:23.800" end="00:00:26.500" style="ar">اخرجي، نحن على الشاطئ.</p>
+    <p xml:id="SELECT_5_06_2_1_10" begin="00:00:26.800" end="00:00:29.500" style="ar">وأخيرا، وقت لأكون وحدي...</p>
+    <p xml:id="SELECT_5_06_2_1_11" begin="00:00:29.500" end="00:00:30.700" style="ar">كم هو مزعج!</p>
+  </div></body>
+</tt>

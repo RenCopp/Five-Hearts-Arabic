@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling" xml:lang="ar">
+  <head><styling><style xml:id="ar" tts:direction="rtl" tts:unicodeBidi="normal" tts:textAlign="right"/></styling></head>
+  <body><div>
+    <p xml:id="EPISODE_3_12_1_0_0" begin="00:00:00.200" end="00:00:02.500" style="ar">هل تتذكر عندما كنا نستحم معا؟</p>
+    <p xml:id="EPISODE_3_12_1_0_1" begin="00:00:02.500" end="00:00:04.400" style="ar">كنا نضع في الماء</p>
+    <p xml:id="EPISODE_3_12_1_0_2" begin="00:00:04.400" end="00:00:06.700" style="ar">بطا مطاطيا ونصنع الفقاعات...</p>
+    <p xml:id="EPISODE_3_12_1_0_3" begin="00:00:07.300" end="00:00:10.300" style="ar">وبعد الاستحمام، كنت أرتدي زي القطة.</p>
+    <p xml:id="EPISODE_3_12_1_0_4" begin="00:00:10.300" end="00:00:11.500" style="ar">هل تتذكر؟</p>
+  </div></body>
+</tt>
