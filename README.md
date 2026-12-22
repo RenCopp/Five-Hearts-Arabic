@@ -1,154 +1,163 @@
-# Five Hearts Under One Roof — Arabic Localization (PC)
+# خمسة قلوب تحت سقف واحد — التعريب العربي الكامل (الحاسوب)
 
-Complete Modern Standard Arabic (MSA) localization of **Five Hearts Under One Roof** (Steam AppID 3021100) for Windows PC, delivered as data artifacts plus a playable **BepInEx 5 / Harmony runtime patch** that injects Arabic into the original game without modifying a single original game file.
+تعريب عربي كامل باللغة العربية الفصحى الحديثة للعبة **Five Hearts Under One Roof** (على Steam بالمعرّف 3021100) لنظام Windows، يُقدَّم على هيئة بيانات نصية كاملة مع **إضافة تشغيل (Runtime Patch) مبنية على BepInEx 5 وHarmony** تحقن العربية داخل اللعبة الأصلية دون تعديل أي ملف من ملفات اللعبة الأصلية.
 
-> Status: final, post-overhaul-review build. All English script/STRING rows are covered; every row was reviewed bilingually in the overhaul review and validated by `tools/validate.py`.
+> الحالة: البناء النهائي بعد المراجعة الشاملة ومراجعة الاختيارات. جميع صفوف الحوار والقوائم المترجمة مغطاة، وكل صف غير فارغ خضع لمراجعة ثنائية اللغة، واجتاز البناء أداة التحقق `tools/validate.py` دون أي أخطاء.
 
 ---
 
-## 1. Play the Arabic build
+## 1. تشغيل النسخة العربية
 
-### Option A — Windows Installer (recommended)
-Download **`FiveHeartsArabic-Setup-1.0.0.exe`** from the [Releases](../../releases/latest) page and run it.
-The installer auto-detects the Steam library that contains *Five Hearts Under One Roof* (via Steam registry + `libraryfolders.vdf`), offers English/Arabic wizard UI, and only adds files — original game files are never modified. It includes the BepInEx loader, the Arabic plugin (DLL + runtime data + Noto Sans Arabic fonts), documentation and an uninstaller (Windows *Apps & features*, or the Start Menu entry).
+### الخيار الأول — مثبّت Windows (موصى به)
+حمّل الملف **`FiveHeartsArabic-Setup-1.0.0.exe`** من صفحة [الإصدارات](../../releases/latest) ثم شغّله.
 
-Installer source: `installer/FiveHeartsArabic.iss` (Inno Setup 6); rebuild with:
+يقوم المثبّت تلقائيًا بالعثور على مكتبة Steam التي تحتوي على اللعبة (عبر سجلّ Steam وملف `libraryfolders.vdf`)، ويعرض واجهة معالج بالعربية والإنجليزية، ويكتفي بإضافة ملفات جديدة فقط — فلا تُعدَّل ملفات اللعبة الأصلية إطلاقًا. يتضمن المثبّت:
+- محمّل BepInEx 5.4.23.6 (نسخة x64).
+- إضافة العربية (DLL + بيانات التشغيل + خطوط Noto Sans Arabic).
+- ملفات التوثيق وأداة التراجع.
+- مثبّتًا قياسيًا لإلغاء التثبيت (من «التطبيقات والمزايا» في Windows أو من قائمة ابدأ).
+
+مصدر المثبّت: `installer/FiveHeartsArabic.iss` (باستخدام Inno Setup 6)، ويُعاد بناؤه بالأمر:
 ```powershell
 & "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" installer\FiveHeartsArabic.iss
 ```
-After installation, launch the game and pick **العربية** in **Settings → Language**, or use the forced-Arabic launch below.
 
-### Option B — Manual install from the repository / Player zip
-### Requirements
-- Windows x64, legitimate Steam copy of *Five Hearts Under One Roof* (default path used in docs: `D:\SteamLibrary\steamapps\common\Five Hearts Under One Roof`).
-- .NET Framework 4.7.2 runtime (present on Windows 10/11).
+بعد التثبيت شغّل اللعبة ثم اختر **العربية** من **الإعدادات ← اللغة**، أو استخدم التشغيل القسري للعربية الموضح أدناه.
 
-### Install (manual, one-time)
-From the repository root, with the game closed:
+### الخيار الثاني — التثبيت اليدوي من المستودع أو ملف اللاعبين المضغوط
+**المتطلبات:**
+- Windows x64 ونسخة أصلية من اللعبة على Steam (المسار الافتراضي في التوثيق: `D:\SteamLibrary\steamapps\common\Five Hearts Under One Roof`).
+- بيئة .NET Framework 4.7.2 (متوفرة افتراضيًا في Windows 10/11).
 
+**خطوات التثبيت اليدوي** (من جذر المستودع، مع إغلاق اللعبة):
 ```powershell
 $game = 'D:\SteamLibrary\steamapps\common\Five Hearts Under One Roof'
 
-# 1) BepInEx 5.4.23.6 loader (win x64) — only added files, originals untouched
+# 1) محمّل BepInEx 5.4.23.6 (win x64) — ملفات مضافة فقط، دون المساس بالملفات الأصلية
 Copy-Item .\plugin\vendor\bepinex\* $game -Recurse -Force
 
-# 2) Arabic plugin (DLL + 512 runtime script JSONs + 702 strings + Noto Sans Arabic fonts)
+# 2) إضافة العربية (DLL + 512 ملف سكربت تشغيلي + 702 نص واجهة + خطوط Noto Sans Arabic)
 robocopy .\plugin\dist "$game\BepInEx\plugins\FiveHeartsArabic" /MIR
-# robocopy exit code 1 means "files copied" (success)
+# رمز الخروج 1 من robocopy يعني نجاح النسخ
 ```
-The `FiveHearts-Arabic-Player.zip` release asset bundles the same manual layout (`BepInExLoader/`, `FiveHeartsArabic/`, docs, `rollback.ps1`).
+المرفق `FiveHearts-Arabic-Player.zip` في صفحة الإصدارات يحتوي على التخطيط نفسه للتثبيت اليدوي (`BepInExLoader/` و`FiveHeartsArabic/` والتوثيق وأداة `rollback.ps1`).
 
-### Launch
-- **Normal play:** start the game, open **Settings → Language** and choose **العربية** (the Arabic option is registered by the plugin). The language menu shows each language in its own script.
-- **Forced Arabic (verification / troubleshooting):**
+### التشغيل
+- **الطريقة العادية:** شغّل اللعبة، ثم **الإعدادات ← اللغة ← العربية** (تسجّل الإضافة خيار العربية تلقائيًا).
+- **التشغيل القسري للعربية (للفحص أو حل المشكلات):**
   ```powershell
   $env:FIVEHEARTS_FORCE_ARABIC = '1'
   Start-Process "$game\MilkGame.exe"
   ```
-  Remove the variable (`Remove-Item Env:FIVEHEARTS_FORCE_ARABIC`) to return to normal selection.
+  لإلغاء ذلك: `Remove-Item Env:FIVEHEARTS_FORCE_ARABIC`.
 
-### What the plugin does at runtime
-- Hooks Unity resource loading and serves Arabic from `plugin/data/` for every `Scripts/Story/*` script request and for the STRING table. Requests under `Scripts/ObjectPos/*` (hotspot coordinate tables) are never intercepted — `resources.assets` contains two TextAssets named `OBJECT_100` (story script at path 547 and hotspot table at path 622), and both must keep working.
-- Applies Arabic contextual shaping and right alignment on TextMeshPro components; registers **Noto Sans Arabic** as fallback font (bundled with the plugin, SIL OFL 1.1).
-- `SCRIPT.ENGLISH` carries the Arabic text in the runtime payload because the game's `GetScript()` falls back to `ENGLISH` for unknown language names; `ARABIC` keys are stripped from the runtime payloads.
-- The game's own built-in ARABIC fields in `resources.assets` are **not** edited. The original `resources.assets`, `Assembly-CSharp.dll`, bundles and videos remain byte-identical (see `reports/original_files_hashes.tsv`).
+### ما الذي تفعله الإضافة وقت التشغيل؟
+- تعترض تحميل الموارد في Unity وتقدّم النصوص العربية من `plugin/data/` لكل طلبات السكربتات `Scripts/Story/*` وجدول نصوص الواجهة `STRING`.
+- لا تعترض أبدًا طلبات `Scripts/ObjectPos/*` (جداول إحداثيات النقاط التفاعلية)؛ إذ يحتوي ملف `resources.assets` على أصلين نصّيين بالاسم نفسه `OBJECT_100` (سكربت القصة عند المسار 547 وجدول النقاط التفاعلية عند المسار 622)، ويجب أن يعمل الاثنان معًا.
+- تطبّق تشكيل الحروف العربية ومحاذاة النص إلى اليمين على مكوّنات TextMeshPro، وتسجّل خط **Noto Sans Arabic** كخط احتياطي (مرفق مع الإضافة برخصة SIL OFL 1.1).
+- يوضع النص العربي داخل الحقل `SCRIPT.ENGLISH` في بيانات التشغيل لأن دالة `GetScript()` في اللعبة تعود إلى الإنجليزية عند اللغات غير المعروفة، وتُحذف مفاتيح `ARABIC` من حِزم التشغيل.
+- **لا تُعدَّل** حقول اللغة العربية المدمجة أصلًا في `resources.assets`. تبقى الملفات الأصلية `resources.assets` و`Assembly-CSharp.dll` وحِزم الأصول والفيديوهات مطابقة تمامًا لبصماتها الأصلية (انظر `reports/original_files_hashes.tsv`).
 
-### Uninstall / rollback
-Original game files are never modified, so rollback only removes the added loader/plugin:
+### إلغاء التثبيت والتراجع
+لا تُعدَّل ملفات اللعبة الأصلية إطلاقًا، لذلك يقتصر التراجع على إزالة المحمّل والإضافة المضافين فقط:
 
 ```powershell
-.\tools\rollback.ps1 -WhatIf     # preview
-.\tools\rollback.ps1             # disable plugin (reversible; run again to re-enable)
-.\tools\rollback.ps1 -Full       # remove BepInEx loader + plugin completely
+.\tools\rollback.ps1 -WhatIf     # معاينة دون تنفيذ
+.\tools\rollback.ps1             # تعطيل الإضافة (قابل للعكس؛ شغّله مرة أخرى لإعادة التفعيل)
+.\tools\rollback.ps1 -Full       # إزالة محمّل BepInEx والإضافة بالكامل
 ```
-The script verifies SHA-256 hashes of the original game files against `reports/original_files_hashes.tsv` after rollback. See `reports/rollback.md`.
+يتحقق السكربت بعد التراجع من بصمات SHA-256 لملفات اللعبة الأصلية مقابل `reports/original_files_hashes.tsv`. التفاصيل في `reports/rollback.md`.
 
 ---
 
-## 2. Deliverables map
+## 2. خريطة المخرجات
 
-| Path | Contents |
+| المسار | المحتوى |
 |---|---|
-| `build/ar/scripts/*.json` | 512 localized script resources (game JSON format, `SCRIPT.ARABIC` populated) |
-| `build/ar/STRING.json` | Localized STRING resource (703 entries; index 5119 = `العربية`) |
-| `build/ar_final_dataset.json` | Single source of truth: 5,800 rows (5,099 script + 701 STRING) with `en`, `ar`, timing and metadata |
-| `plugin/dist/` | Ready-to-deploy plugin: `FiveHeartsArabic.dll`, `data/` (runtime scripts + strings), `fonts/` |
-| `plugin/src/`, `plugin/FiveHeartsArabic.csproj` | Plugin source (C# / Harmony) |
-| `plugin/vendor/` | BepInEx 5.4.23.6 win x64 loader (unmodified upstream) |
-| `glossary/glossary.csv` | 34-term authoritative glossary (semicolon-separated) |
-| `tm/tm.tmx` | TMX 1.4 translation memory (all bilingual non-empty rows) |
-| `lqa/lqa_report.csv` | LQA issue/bug list (`string_id;source;translation;issue_type;severity;comment`) |
-| `subtitles/srt/`, `subtitles/vtt/`, `subtitles/ttml/` | Subtitle exports per asset (500 assets with timed captions) |
-| `subtitles/subtitle_timing.csv`, `subtitles/timing_summary.json` | Timing table and summary metrics |
-| `pseudo/` | Pseudo-localized stress build (plugin-format data + metrics) |
-| `reports/style_guide.md` | Style guide and terminology documentation (incl. expressive-speech rules, MBTI wording, RTL scope) |
-| `reports/qa_report.md`, `reports/qa_metrics.json` | QA report, coverage, validation, LQA and subtitle metrics |
-| `reports/validate_report.txt` | Output of the final `tools/validate.py` run |
-| `reports/runtime_test.md` | In-game test log with evidence screenshots |
-| `reports/uat_plan.md`, `reports/uat_results.md` | UAT plan and results / participant feedback |
-| `reports/accessibility_audit.md` | Accessibility audit report |
-| `reports/signoff.md`, `reports/final_checklist.md` | Final sign-off checklist and approval record |
-| `reports/rollback.md`, `reports/original_files_hashes.tsv` | Rollback artifact documentation and original-file hashes |
-| `reports/screenshots/`, `reports/pseudo_screenshots/` | Evidence screenshots |
-| `tools/` | Reproducible pipeline: extraction, inventory, build, validation, review merge, subtitle/pseudo export, screenshots, rollback |
-| `work/`, `source/` | Working inputs, raw extracts, review chunks/fixes and logs (do not ship to players) |
+| `build/ar/scripts/*.json` | 512 ملف موارد سكربت مترجم بصيغة اللعبة (الحقل `SCRIPT.ARABIC` مملوء) |
+| `build/ar/STRING.json` | ملف نصوص الواجهة المترجم (703 مدخلات؛ المدخل 5119 = `العربية`) |
+| `build/ar_final_dataset.json` | المصدر الموحد النهائي: 5,800 صف (5,099 سكربت + 701 واجهة) مع الإنجليزية والعربية والتوقيتات |
+| `plugin/dist/` | الإضافة الجاهزة للنشر: `FiveHeartsArabic.dll` و`data/` (سكربتات التشغيل والنصوص) و`fonts/` |
+| `plugin/src/` و`plugin/FiveHeartsArabic.csproj` | الكود المصدري للإضافة (C# / Harmony) |
+| `plugin/vendor/` | محمّل BepInEx 5.4.23.6 win x64 (نسخة أصلية غير معدّلة) |
+| `glossary/glossary.csv` | المسرد المعتمد (34 مصطلحًا، مفصولة بفاصلة منقوطة) |
+| `tm/tm.tmx` | ذاكرة الترجمة TMX 1.4 لكل الصفوف الثنائية غير الفارغة |
+| `lqa/lqa_report.csv` | تقرير مشكلات الجودة (`string_id;source;translation;issue_type;severity;comment`) |
+| `subtitles/srt/` و`subtitles/vtt/` و`subtitles/ttml/` | ملفات الترجمة النصية لكل أصل (500 أصل يحتوي ترجمات مؤقتة) |
+| `subtitles/subtitle_timing.csv` و`subtitles/timing_summary.json` | جدول التوقيت وملخص المقاييس |
+| `pseudo/` | بناء اختبار التوسّع النصي (Pseudo-localization) بصيغة الإضافة + المقاييس |
+| `reports/style_guide.md` | دليل الأسلوب والمصطلحات (يشمل قواعد الكلام التعبيري وMBTI ونطاق RTL) |
+| `reports/qa_report.md` و`reports/qa_metrics.json` | تقرير ضمان الجودة والتغطية والتحقق والترجمات النصية |
+| `reports/validate_report.txt` | ناتج تشغيل `tools/validate.py` النهائي |
+| `reports/runtime_test.md` | سجل الاختبار داخل اللعبة مع صور الإثبات |
+| `reports/uat_plan.md` و`reports/uat_results.md` | خطة اختبار القبول ونتائجه وملاحظات المستخدم |
+| `reports/accessibility_audit.md` | تقرير تدقيق إمكانية الوصول |
+| `reports/signoff.md` و`reports/final_checklist.md` | قائمة الفحص النهائية وسجل الاعتماد |
+| `reports/rollback.md` و`reports/original_files_hashes.tsv` | توثيق أداة التراجع وبصمات ملفات اللعبة الأصلية |
+| `reports/screenshots/` و`reports/pseudo_screenshots/` | صور الإثبات |
+| `dist/` | المثبّت والحِزم المضغوطة النهائية (مرفقات الإصدار) |
+| `tools/` | خط الإنتاج الكامل: الاستخراج والجرد والبناء والتحقق ودمج المراجعة وتصدير الترجمات واختبار التوسّع واللقطات والتراجع والنشر |
+| `work/` و`source/` | المدخلات الخام وملفات العمل والمراجعة والسجلات (لا تُوزَّع للاعبين) |
 
 ---
 
-## 3. Rebuild from source
+## 3. إعادة البناء من المصدر
 
 ```powershell
-# 1) Rebuild data deliverables from work inputs (inventory + fixes + MBTI overrides)
+# 1) إعادة بناء مخرجات البيانات من مدخلات work
 py tools\build_final.py
 
-# 2) Rebuild plugin dist (DLL + data + fonts)
+# 2) إعادة بناء الإضافة (DLL + البيانات + الخطوط)
 cd plugin
 dotnet build FiveHeartsArabic.csproj -c Release -v minimal
 cd ..
 
-# 3) Validate deliverables, TMX, plugin data and policy rules
-py tools\validate.py | Tee-Object reports\validate_report.txt
+# 3) التحقق من المخرجات وTMX وبيانات الإضافة وقواعد السياسة اللغوية
+py tools\validate.py --out
 
-# 4) Optional: export subtitles / pseudo build
+# 4) اختياري: تصدير الترجمات النصية وبناء اختبار التوسّع
 py tools\export_subtitles.py
 py tools\make_pseudo.py
 
-# 5) Deploy to the game
+# 5) النشر إلى اللعبة
 robocopy plugin\dist "$game\BepInEx\plugins\FiveHeartsArabic" /MIR
+
+# 6) بناء المثبّت (Inno Setup 6)
+& "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe" installer\FiveHeartsArabic.iss
 ```
 
-### Overhaul review pipeline (already completed, reproducible)
+### خط المراجعة الشاملة (منفَّذ ويمكن إعادة إنتاجه)
 ```powershell
-py tools\make_review_chunks.py              # 8 script + 2 STRING chunks (every non-empty row)
-#   chunk fixes are written to work\review\fixes_<chunk>.json under the rules in
-#   work\review\REVIEW_GUIDE.md and REVIEW_ADDENDUM.md (+ fixes_manual.json)
-py tools\merge_review_fixes.py --dry-run    # validate proposals
-py tools\merge_review_fixes.py              # merge into work\lqa_fixes.json / work\lqa_string_fixes.json
+py tools\make_review_chunks.py              # 8 أجزاء سكربتات + جزأين للواجهة (كل صف غير فارغ)
+#   تُكتب اقتراحات المراجعة في work\review\fixes_<chunk>.json وفق قواعد
+#   work\review\REVIEW_GUIDE.md وREVIEW_ADDENDUM.md (+ fixes_manual.json)
+py tools\merge_review_fixes.py --dry-run    # التحقق من المقترحات
+py tools\merge_review_fixes.py              # دمجها في work\lqa_fixes.json وwork\lqa_string_fixes.json
 py tools\build_final.py
 ```
 
 ---
 
-## 4. Localization policy highlights
-- Modern Standard Arabic, neutral pan-Arab register; UTF-8 NFC.
-- **No diacritics/tashkeel/tatweel anywhere** in the delivered Arabic; Western digits `0-9`; Arabic punctuation `، ؛ ؟`; `...` kept for ellipses.
-- Glossary-governed names and terms (يومان، مال سوك، مين جونغ، مينغ مينغ، أون بي، سيونغ يي، غران، أوبا، المدير دونغ، شركة الحليب، فتيات الحليب / فرقة ميلك جيرلز، سوق الطماطم، جانجنام، نهر هان، نامسان، أمريكانو حار، أيدول).
-- MBTI: label `نمط الشخصية`; profile/chapter values show Arabic type meaning + Latin code, e.g. `الحرفي الواقعي (ISTP)`; bare Latin codes remain allowed in running dialogue.
-- Expressive speech is preserved: stutters keep the **same first letter as the following Arabic word** (`W-When` → `م-متى`), elongated vowels are kept with repeated vowel letters (`Aaaaah` → `آآآه`), interjections stay sounds, punctuation intensity and repeated words are kept.
-- RTL scope is **text-level only**: runtime Arabic shaping, Arabic font, right alignment per TMP component; no UI layout mirroring.
+## 4. أبرز قواعد التعريب
+- العربية الفصحى الحديثة بأسلوب محايد مناسب للحوار، بترميز UTF-8 وUnicode NFC.
+- **عدم استخدام أي تشكيل أو تطويل إطلاقًا** في النص العربي المُسلَّم؛ أرقام غربية `0-9`؛ علامات ترقيم عربية `، ؛ ؟`؛ والاعتماد على `...` للاستطراد.
+- الالتزام بالمسرد في أسماء الشخصيات والمصطلحات (يومان، مال سوك، مين جونغ، مينغ مينغ، أون بي، سيونغ يي، غران، أوبا، المدير دونغ، شركة الحليب، فتيات الحليب / فرقة ميلك جيرلز، سوق الطماطم، جانجنام، نهر هان، نامسان، أمريكانو حار، أيدول).
+- **MBTI:** التسمية `نمط الشخصية`، وتُعرض القيم في الملف الشخصي والاختيارات بمعناها العربي متبوعًا بالرمز اللاتيني بين قوسين مثل `الحرفي الواقعي (ISTP)`، ويبقى ذكر الرموز اللاتينية وحدها جائزًا داخل الحوار.
+- **الكلام التعبيري:** الحفاظ على التلعثم بحيث يطابق الحرف الأول من الكلمة العربية التالية (`W-When` ← `م-متى`)، والحفاظ على المدّ بتكرار حروف العلة (`Aaaaah` ← `آآآه`)، وبقاء التداخلات أصواتًا، والحفاظ على قوة الترقيم وتكرار الكلمات.
+- **نطاق RTL:** على مستوى النص فقط — تشكيل عربي وقت التشغيل وخط عربي ومحاذاة لليمين لكل مكوّن TMP، دون عكس تخطيط الواجهات.
 
-Full details: `reports/style_guide.md` and `glossary/glossary.csv`.
+بالتفصيل: `reports/style_guide.md` و`glossary/glossary.csv` و`reports/qa_report.md` (القسم 3.3 لمراجعة وضوح الاختيارات).
 
 ---
 
-## 5. Known limitations
-- **Baked English graphics:** chapter card `START CHAPTER`, house screen `SEARCHING HOUSE` and the opening FMV title art are images/video text hard-baked into the original assets; text injection cannot change them without repainting assets (out of scope; original files stay untouched).
-- **Game-authored subtitle timing:** the Arabic text follows the original English cue timing. Rows that exceed the QA line/length or display-time thresholds are counted and explained in `reports/qa_report.md`; the game's TMP wrapping handles display, and extending hold times would require modifying original script timing (not done).
-- **No layout mirroring** of background UI (by project decision).
-- **No OS-level screen-reader integration** is added by the patch (the original Unity game exposes no accessibility tree/ARIA surface); see `reports/accessibility_audit.md`.
+## 5. القيود المعروفة
+- **رسومات إنجليزية مدمجة:** شاشة `START CHAPTER` وشاشة `SEARCHING HOUSE` وعنوان الفيديو الافتتاحي نصوص مدمجة في الصور/الفيديو الأصلي، ولا يمكن تغييرها بحقن النصوص دون إعادة رسم الأصول (خارج النطاق؛ تبقى الملفات الأصلية دون تعديل).
+- **توقيت الترجمات النصية:** التوقيت مأخوذ من اللعبة الأصلية دون تعديل. الصفوف التي تتجاوز حدود الطول أو معدل القراءة مُحصاة ومفسّرة في `reports/qa_report.md`، ويعالجها التفاف النص في TMP تلقائيًا، ويمكن تمديد مدد العرض لاحقًا عبر بيانات التشغيل دون المساس بالملفات الأصلية.
+- **عدم عكس تخطيط الواجهات** (قرار نطاق المشروع: RTL على مستوى النص فقط).
+- **عدم دعم قارئ الشاشة على مستوى نظام التشغيل** (لعبة Unity الأصلية لا توفّر شجرة وصول/ARIA)، والتفاصيل في `reports/accessibility_audit.md`.
 
-## 6. Licenses and attribution
-- **BepInEx 5.4.23.6** — LGPL-2.1, unmodified upstream loader in `plugin/vendor/` (license inside the BepInEx distribution).
-- **Noto Sans Arabic** — SIL Open Font License 1.1; fonts + `OFL.txt` in `assets/fonts/` and `plugin/dist/fonts/`.
-- **Harmony (0Harmony.dll)** — shipped with BepInEx (MIT).
-- Game content © its respective rights holders; this repository contains only localization data, tooling and a runtime patch, and no original game executables or assets.
+## 6. التراخيص والإسناد
+- **BepInEx 5.4.23.6** — رخصة LGPL-2.1، نسخة أصلية غير معدّلة في `plugin/vendor/`.
+- **خطوط Noto Sans Arabic** — رخصة SIL Open Font License 1.1؛ الخطوط و`OFL.txt` في `assets/fonts/` و`plugin/dist/fonts/`.
+- **Harmony (0Harmony.dll)** — مرفق مع BepInEx (رخصة MIT).
+- محتوى اللعبة ملك لأصحاب حقوقه؛ يحتوي هذا المستودع على بيانات التعريب والأدوات والإضافة فقط، ولا يتضمن أي ملفات تنفيذية أو أصول أصلية من اللعبة. هذا تعريب غير رسمي وغير مرتبط بأصحاب اللعبة.

@@ -34,12 +34,12 @@ PrivilegesRequiredOverridesAllowed=dialog
 MinVersion=10.0
 UninstallDisplayName={#MyAppName}
 UninstallDisplayIcon={app}\MilkGame.exe
-ShowLanguageDialog=auto
+ShowLanguageDialog=yes
 LanguageDetectionMethod=locale
 
 [Languages]
-Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "arabic"; MessagesFile: "compiler:Languages\Arabic.isl"
+Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
