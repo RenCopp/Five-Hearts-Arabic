@@ -1,0 +1,11 @@
+{
+ "rows_nonempty": 5797,
+ "expansion_mean": 1.557,
+ "expansion_median": 1.458,
+ "expansion_min": 1.053,
+ "expansion_max": 5.0,
+ "script_files": 512,
+ "string_entries": 702,
+ "transform": "[ ... ] wrapping + tatweel insertion after every 2nd letter in Arabic words of 3+ letters; placeholders/tags/URLs preserved; empty rows stay empty",
+ "known_limitation": "Tatweel is used only in this disposable pseudo-loc stress build, never in the real localization (project no-tatweel rule)."
+}
