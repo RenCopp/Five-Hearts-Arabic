@@ -1,5 +1,25 @@
 # Runtime Test Log — Final Arabic Build (PC)
 
+## 0. v1.0.1 RTL punctuation/bracket fix verification (2026-12-24)
+
+Build under test: **Five Hearts Under One Roof — Arabic v1.0.1** (new `ArabicTextShaper` replacing `RTLSupport.FixRTL` + `Reverse`, plus two spacing fixes).
+- Plugin DLL SHA-256: `02BD09C9797E97716718D0E03BB09E930639781F0FD44E844B5B16F84F658E4A`
+- Dataset SHA-256: `92618C61689D2DD38B281F50E49F85353959A3956EE2BEE81A08FE3D00D703E0`
+- `plugin/dist/data/strings_ar.json` SHA-256: `3A964EFDDF09AB6F0FF6F878AF51E197184510C2DFE63993BBD27B9F6CB6FF6C`
+- Harness (`%TEMP%\opencode\proj2`) compared old vs new rendering output for all 5,797 non-empty rows: 338 rows changed (35 bracket rows, 189 ellipsis/question/exclamation rows, 32 digit rows, 22 Latin rows, 9 tilde rows, plus mixed lines); all reviewed, no regressions in the 5,459 unchanged rows.
+- `tools/validate.py --out`: `FAILS: 0`, `WARNINGS: 0`, `RESULT: PASS`; LQA report now 1,619 rows (minor 815, major 699, critical 78, dismissed 27).
+- Deployed with `robocopy plugin\dist "<game>\BepInEx\plugins\FiveHeartsArabic" /MIR` (exit 1 = success); deployed DLL hash matches `plugin\dist`.
+- In-game launch (forced Arabic, 2560×1440): BepInEx log:
+```
+[Info   :   BepInEx] Loading [Five Hearts Under One Roof - Arabic 1.0.1]
+[Info   :Five Hearts Under One Roof - Arabic] Bundled Arabic data loaded: strings_ar.json=38943 chars, runtime script files=512
+[Info   :Five Hearts Under One Roof - Arabic] Active language: Arabic [Arabic plugin active]
+[Info   :Five Hearts Under One Roof - Arabic] RTL shaping active (first text length=15, shaped length=15, activeMode=True).
+```
+- No exceptions or errors in the log. Screenshots captured on the 1.0.1 build: `reports/screenshots/rtl-fix-01-mainmenu.png` (startup FMV with Arabic `تخطي`), `reports/screenshots/rtl-fix-02-mainmenu.png` (chapter 3 map with Arabic title/labels and `25% 50% 75% 100%` progress values). Game was closed cleanly; original game files remain untouched.
+
+---
+
 Build under test: **Five Hearts Under One Roof — Arabic v1.0.0 (post-overhaul-review + final subtitle polish)**
 - Plugin DLL SHA-256: `768c4f026bb7fc32ae83e78465da4acd75c4f5488e8f10bf9e7dd87e09a50666`
 - Dataset SHA-256: `8641617ba7026350b3b62fdb464ec31416ac0825f406a60a7e2991a2a21d2fc3`

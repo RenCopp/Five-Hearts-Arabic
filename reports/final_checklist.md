@@ -1,6 +1,6 @@
 # Final Sign-off Checklist — Arabic Localization (PC)
 
-Build: **Five Hearts Under One Roof — Arabic patch v1.0.0 (post-overhaul-review)**, 2026-12-22
+Build: **Five Hearts Under One Roof - Arabic patch v1.0.1 (RTL punctuation/bracket fix)**, 2026-12-24 (initial sign-off v1.0.0: 2026-12-22)
 Evidence root: repository `FiveHearts-Arabic/` · Game: Steam AppID 3021100, Windows x64
 
 | # | Check (spec §Final Checklist) | Applicable check in this PC game | Status | Evidence |

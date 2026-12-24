@@ -21,7 +21,7 @@ namespace FiveHeartsArabic
     {
         public const string PluginGuid = "com.risot.fivehearts.arabic";
         public const string PluginName = "Five Hearts Under One Roof - Arabic";
-        public const string PluginVersion = "1.0.0";
+        public const string PluginVersion = "1.0.1";
 
         internal static ManualLogSource Log;
         internal static string PluginDir;

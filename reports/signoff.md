@@ -1,6 +1,6 @@
 # Final Sign-off — Five Hearts Under One Roof Arabic Localization (PC)
 
-Date: 2026-12-22 · Build: `v1.0.0` post-overhaul-review · Locale: `ar` (MSA) · Platform: Windows PC (Steam AppID 3021100)
+Date: 2026-12-24 · Build: `v1.0.1` (RTL punctuation/bracket fix; initial sign-off v1.0.0 on 2026-12-22) · Locale: `ar` (MSA) · Platform: Windows PC (Steam AppID 3021100)
 
 ## 1. Acceptance summary
 

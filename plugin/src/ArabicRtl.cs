@@ -8,15 +8,16 @@ namespace FiveHeartsArabic
 {
     /// <summary>
     /// Text-level RTL support (no layout mirroring):
-    ///  - Arabic input: RTLSupport.FixRTL (shaping, ligatures, lam-alef, number/tag preservation)
-    ///    then Reverse() to visual order, assigned with isRightToLeftText = true.
+    ///  - Arabic input: shape the letters in logical order (RTLTMPro GlyphFixer), reverse LTR
+    ///    runs (Latin words, numbers, LTR emoticons) and mirror bracket characters, then assign
+    ///    with isRightToLeftText = true so TMP lays the line out right-to-left. See
+    ///    ArabicTextShaper for the exact ordering rules.
     ///  - Non-Arabic input: passed through unchanged; if the component was previously flipped by
     ///    this plugin, isRightToLeftText is restored to false.
     /// RTLTMPro.RTLTextMeshPro components are skipped because they already do this themselves.
     /// </summary>
     internal static class ArabicRtl
     {
-        private static FastStringBuilder s_output;
         private static readonly HashSet<int> s_rtlInstances = new HashSet<int>();
         private static string s_lastInput;
         private static string s_lastShaped;
@@ -25,7 +26,6 @@ namespace FiveHeartsArabic
 
         public static void Reset()
         {
-            s_output = new FastStringBuilder(2048);
             s_rtlInstances.Clear();
             s_lastInput = null;
             s_lastShaped = null;
@@ -52,11 +52,7 @@ namespace FiveHeartsArabic
                 // a one-entry reference cache keeps that path allocation-free.
                 if (!ReferenceEquals(text, s_lastInput) || s_lastShaped == null)
                 {
-                    if (s_output == null) s_output = new FastStringBuilder(2048);
-                    s_output.Clear();
-                    RTLSupport.FixRTL(text, s_output, false /* farsi */, true /* fixTextTags */, true /* preserveNumbers */);
-                    s_output.Reverse();
-                    shaped = s_output.ToString();
+                    shaped = ArabicTextShaper.ToTmpRtl(text);
                     s_lastInput = text;
                     s_lastShaped = shaped;
                 }

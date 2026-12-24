@@ -3,7 +3,7 @@
 ;   ISCC.exe FiveHeartsArabic.iss
 
 #define MyAppName "Five Hearts Under One Roof - Arabic Localization"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppPublisher "FiveHearts Arabic Localization"
 #define MyAppURL "https://github.com/RenCopp/Five-Hearts-Arabic"
 

@@ -16,9 +16,9 @@
  "name_normalization_rows": 50,
  "string_fix_rows": 78,
  "ending_realigned_rows": 37,
- "lqa_issue_rows": 1617,
+ "lqa_issue_rows": 1619,
  "lqa_by_severity": {
-  "minor": 813,
+  "minor": 815,
   "major": 699,
   "critical": 78,
   "dismissed": 27
@@ -26,6 +26,7 @@
  "lqa_by_issue_type": {
   "mt_literal": 209,
   "mistranslation": 386,
+  "spacing": 2,
   "subtitle_length": 3,
   "omission": 28,
   "terminology": 52,

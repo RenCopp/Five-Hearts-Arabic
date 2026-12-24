@@ -6,7 +6,7 @@ Date: 2026-12-22 · Locale: `ar` (MSA) · Source: `en` · Platform: Windows PC (
 
 - **Validation result:** **PASS** (`tools/validate.py`, full log in `reports/validate_report.txt`).
 - **Coverage:** 5,099 script rows across 512 script assets (5,096 with English source, all localized; 3 empty source rows kept empty) and 701 STRING rows (all localized; resource has 703 entries including language label `5119` = `العربية` and the empty `61710` placeholder).
-- **LQA report:** 1,617 rows in `lqa/lqa_report.csv` — critical 78, major 699, minor 813, dismissed false positives 27.
+- **LQA report:** 1,619 rows in `lqa/lqa_report.csv` - critical 78, major 699, minor 815, dismissed false positives 27.
 - **Overhaul review:** 1,468 reviewed replacement rows merged from `work/review/fixes_*.json` (chunks + manual), all accepted after validation; **0 rejected** in the final merge; **0 protected MBTI overrides overwritten**; **0 stutter-rule violations remaining**.
 - **Runtime:** plugin rebuilt, deployed and verified in-game; rollback disable/re-enable tested; original game files match the SHA-256 baseline (`reports/original_files_hashes.tsv`).
 
@@ -68,6 +68,10 @@ All choice buttons were reviewed for standalone clarity after the user reported 
 6. **Grammar/orthography/mechanics** — hamza (أ/إ/آ), `شئ` → `شيء`, detached waw, spaces before punctuation, `أستطبع` typo, invalid conditionals, `لقد` stacking, broken pronouns and prepositions.
 7. **Omissions/additions** — dropped words/sentences restored, invented details removed.
 
+### 3.4 RTL punctuation, bracket and spacing fixes (build v1.0.1)
+
+User screenshots showed square brackets and mixed punctuation rendered in the wrong order (`[أحمق]` appeared as `]أحمق[`, `(...؟)` as `(؟...(`). Root cause was the game's bundled `RTLTMPro` ordering/mirroring (square brackets were never mirrored; parentheses/braces and neutral punctuation around ellipses, question marks, numbers and Latin runs were reordered inconsistently). The plugin now uses a deterministic `ArabicTextShaper`: `GlyphFixer.Fix` for contextual shaping in logical order, then Latin/digit runs and LTR emoticons reversed for TMP's right-to-left drawing, bracket pairs `() [] {} «»` mirrored, and neutral punctuation (`...؟`, `؟!`, `!`, `~`, `+`, `.`) kept in logical order. A harness compared old vs new output over all 5,797 non-empty rows: 338 rows changed (35 bracket rows, 189 ellipsis/exclamation/question rows, 32 digit rows, 22 Latin rows, 9 tilde rows, and related mixed lines); spot checks included `(...؟)`, `[أحمق]`, `أحمق (ISTP)؟`, `[مطلوب / سيونغ يي (23 سنة)]`, `20%`, `3، 2، 1!`, `~^^`, `:D`, `;(`, `:>` and `T.T`. Two spacing defects found during the punctuation audit were fixed in `work/lqa_fixes.json`: `ALBUM_2006#0` (missing space after `(طاقم الإنتاج)`) and `EPISODE_2_25_2_0#2` (`مينغ مينغ؟...المدير دونغ؟` → `مينغ مينغ؟... المدير دونغ؟`). Full deliverables were rebuilt and re-validated (`FAILS: 0`, `WARNINGS: 0`), and the plugin was redeployed and launched in-game (see `reports/runtime_test.md`).
+
 ## 4. LQA issue report
 
 `lqa/lqa_report.csv` documents every explicit fix (pre-review LQA fixes, the ENDING_5_16_7_1 subtitle realignment of 37 rows, canonical-name normalizations, the 16 MBTI STRING overrides, all overhaul-review replacements, and dismissed screening false positives).
@@ -76,7 +80,7 @@ All choice buttons were reviewed for standalone clarity after the user reported 
 |---|---:|
 | critical | 78 |
 | major | 699 |
-| minor | 813 |
+| minor | 815 |
 | dismissed | 27 |
 
 | Issue type | Rows |
@@ -97,6 +101,7 @@ All choice buttons were reviewed for standalone clarity after the user reported 
 | omission | 28 |
 | screening_false_positive | 27 |
 | spelling | 20 |
+| spacing | 2 |
 | interjection | 19 |
 | stutter_lost | 7 |
 | punctuation_mechanics | 6 |
