@@ -51,7 +51,7 @@ The authoritative table is `glossary/glossary.csv` (34 terms). Core entries:
 | Mingming | مينغ مينغ | Spaced; stage name / nickname |
 | Eun-bi | أون بي | Normalize `يون بي`, `إيونبي`, `اون بي` |
 | Seung-yi | سيونغ يي | Normalize `سونغ` → `سيونغ` |
-| Gran | غران (also `الجدة` when source says Grandma) | Stage name and kinship term |
+| Gran | غران | Character name (Korean 그란/동그란); never a kinship term. Literal `grandma`/할머니 lines keep `الجدة` / `جدتي` |
 | Oppa | أوبا | Never `أخ` |
 | Manager Dong | المدير دونغ | |
 | Milk Girls | فرقة ميلك جيرلز / فتيات الحليب | Never Latin, never `الفتيات الحليب` |

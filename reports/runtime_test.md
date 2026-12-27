@@ -1,6 +1,30 @@
 # Runtime Test Log — Final Arabic Build (PC)
 
-## 0. v1.0.1 RTL punctuation/bracket fix verification (2026-12-24)
+## 0. v1.0.2 Gran character-name correction + follow-up fixes verification (2026-12-27)
+
+Build under test: **Five Hearts Under One Roof — Arabic v1.0.2** (Gran character-name fixes, literal-grandma rows preserved, follow-up translation/grammar fixes; includes the v1.0.1 `ArabicTextShaper` RTL fix).
+- Plugin DLL SHA-256: `BC6D78E6380299C4D9B65C677A6718F5C3BD1EB83C97B90B94ACE41658A6193C`
+- Dataset SHA-256: `A43E8B5587106F89CEE6997BAF1978A521EDB577B05B47F9150E9F5C49D00539`
+- `plugin/dist/data/strings_ar.json` SHA-256: `3A964EFDDF09AB6F0FF6F878AF51E197184510C2DFE63993BBD27B9F6CB6FF6C` (unchanged: the literal-grandma speaker label `STRING#15` = `الجدة` was correctly preserved)
+- `tools/verify_gran.py` → `work/verify_gran.txt`: `A_gran_ok=33, B_gran_but_ar_grandma=0, C_granma_en_kr=7, D_granma_but_ar_gran=0, E_gran_ar_no_src=0, F_other=2` (the 2 "other" rows are unrelated Latin-word matches: `EPISODE_2_33_0_0#18` "Dang" → `دانغ` and `STRING#31443` "Hide in a Circle"). Verified against the Korean source column: every character-name Gran row is `غران` (incl. 10 corrected script rows + `SELECT_3_10_3_2#15/#19` unified to `دونغ غران`), and all 7 literal `grandma` rows (Korean 할머니) remain `الجدة`/`جدتي`.
+- `tools/validate.py --out`: `FAILS: 0`, `WARNINGS: 0`, `RESULT: PASS`; LQA report now 1,632 rows (critical 78, major 714, minor 813, dismissed false positives 27), including the 12 terminology rows and 10 follow-up fixes.
+- Deployed with `robocopy plugin\dist "<game>\BepInEx\plugins\FiveHeartsArabic" /MIR` (exit 1 = success); deployed DLL hash and `data/scripts/ALBUM_2305.json` hash match `plugin\dist`.
+- In-game launch (forced Arabic, 2560×1440): BepInEx log:
+```
+[Info   :   BepInEx] Loading [Five Hearts Under One Roof - Arabic 1.0.2]
+[Info   :Five Hearts Under One Roof - Arabic] Five Hearts Under One Roof - Arabic v1.0.2 loading from D:\SteamLibrary\steamapps\common\Five Hearts Under One Roof\BepInEx\plugins\FiveHeartsArabic
+[Info   :Five Hearts Under One Roof - Arabic] Bundled Arabic data loaded: strings_ar.json=38943 chars, runtime script files=512
+[Info   :Five Hearts Under One Roof - Arabic] Harmony patches applied (...)
+[Info   :Five Hearts Under One Roof - Arabic] Registered TextManager.kDICT_LANGUAGE_PAIR_TEXT["Arabic"] = 5119
+[Info   :Five Hearts Under One Roof - Arabic] Added Arabic to LocalizationSettings.m_List (languages=18).
+[Info   :Five Hearts Under One Roof - Arabic] STRING table substitution active (38943 chars).
+[Info   :Five Hearts Under One Roof - Arabic] RTL shaping active (first text length=15, shaped length=15, activeMode=True).
+```
+- No exceptions or errors in the 35-line log. Screenshot: `reports/screenshots/v102-01-mainmenu.png` (main menu in Arabic: القصة / الترتيب / الألبوم / الإعدادات / متابعة). Game closed cleanly; original game files remain untouched.
+
+---
+
+## 0.1. v1.0.1 RTL punctuation/bracket fix verification (2026-12-24)
 
 Build under test: **Five Hearts Under One Roof — Arabic v1.0.1** (new `ArabicTextShaper` replacing `RTLSupport.FixRTL` + `Reverse`, plus two spacing fixes).
 - Plugin DLL SHA-256: `02BD09C9797E97716718D0E03BB09E930639781F0FD44E844B5B16F84F658E4A`

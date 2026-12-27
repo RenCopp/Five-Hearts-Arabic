@@ -3,7 +3,7 @@
  "assets_with_subtitles": 500,
  "cues_over_2_lines": 11,
  "cues_over_42_chars_per_line": 465,
- "cues_below_min_display": 2779,
+ "cues_below_min_display": 2777,
  "cues_bad_duration": 2,
  "overlapping_cues": 31,
  "max_chars": 107,

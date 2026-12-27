@@ -1,12 +1,12 @@
 # QA Report — Arabic (MSA) Localization of Five Hearts Under One Roof (PC)
 
-Date: 2026-12-22 · Locale: `ar` (MSA) · Source: `en` · Platform: Windows PC (Steam AppID 3021100), BepInEx 5 runtime patch
+Date: 2026-12-27 (v1.0.2; initial report 2026-12-22) · Locale: `ar` (MSA) · Source: `en` · Platform: Windows PC (Steam AppID 3021100), BepInEx 5 runtime patch
 
 ## 1. Summary
 
 - **Validation result:** **PASS** (`tools/validate.py`, full log in `reports/validate_report.txt`).
 - **Coverage:** 5,099 script rows across 512 script assets (5,096 with English source, all localized; 3 empty source rows kept empty) and 701 STRING rows (all localized; resource has 703 entries including language label `5119` = `العربية` and the empty `61710` placeholder).
-- **LQA report:** 1,619 rows in `lqa/lqa_report.csv` - critical 78, major 699, minor 815, dismissed false positives 27.
+- **LQA report:** 1,632 rows in `lqa/lqa_report.csv` - critical 78, major 714, minor 813, dismissed false positives 27.
 - **Overhaul review:** 1,468 reviewed replacement rows merged from `work/review/fixes_*.json` (chunks + manual), all accepted after validation; **0 rejected** in the final merge; **0 protected MBTI overrides overwritten**; **0 stutter-rule violations remaining**.
 - **Runtime:** plugin rebuilt, deployed and verified in-game; rollback disable/re-enable tested; original game files match the SHA-256 baseline (`reports/original_files_hashes.tsv`).
 
@@ -18,7 +18,7 @@ Date: 2026-12-22 · Locale: `ar` (MSA) · Source: `en` · Platform: Windows PC (
 - Latin whitelist: only `MBTI`/MBTI type codes, `OnlyMilk`, and identical-to-source tokens (controller glyphs, autonyms).
 - Only allowed CJK: `ㅠㅠ` where the English source has it.
 - Tag/placeholder parity (`{0}`, `<tags>`, `[...]` segments), newline-count parity, no detached waw, no double spaces, no leading/trailing whitespace.
-- Glossary: 34 rows, all required terms present; forbidden variants (`يونام`, `يوماان`, `مالسوك`, `مينجونغ`, `جونج`, `مينغمينغ`, `مينجمينج`, `إيونبي`, `يونبي`, `اون بي`, `يون بي`, `سونغ`, `نهر الهان`, `اوبا`, `صنم`, `أصنام`, `معبود`) absent.
+- Glossary: 34 rows, all required terms present; forbidden variants (`يونام`, `يوماان`, `مالسوك`, `مينجونغ`, `جونج`, `مينغمينغ`, `مينجمينج`, `إيونبي`, `يونبي`, `اون بي`, `يون بي`, `سونغ`, `نهر الهان`, `اوبا`, `صنم`, `أصنام`, `معبود`, `دونج`) absent.
 - TMX: well-formed XML, unique `tuid`s, all bilingual non-empty rows match the dataset exactly.
 - LQA CSV: header `string_id;source;translation;issue_type;severity;comment`, all rows well-formed, non-dismissed translations match the final dataset.
 
@@ -72,6 +72,21 @@ All choice buttons were reviewed for standalone clarity after the user reported 
 
 User screenshots showed square brackets and mixed punctuation rendered in the wrong order (`[أحمق]` appeared as `]أحمق[`, `(...؟)` as `(؟...(`). Root cause was the game's bundled `RTLTMPro` ordering/mirroring (square brackets were never mirrored; parentheses/braces and neutral punctuation around ellipses, question marks, numbers and Latin runs were reordered inconsistently). The plugin now uses a deterministic `ArabicTextShaper`: `GlyphFixer.Fix` for contextual shaping in logical order, then Latin/digit runs and LTR emoticons reversed for TMP's right-to-left drawing, bracket pairs `() [] {} «»` mirrored, and neutral punctuation (`...؟`, `؟!`, `!`, `~`, `+`, `.`) kept in logical order. A harness compared old vs new output over all 5,797 non-empty rows: 338 rows changed (35 bracket rows, 189 ellipsis/exclamation/question rows, 32 digit rows, 22 Latin rows, 9 tilde rows, and related mixed lines); spot checks included `(...؟)`, `[أحمق]`, `أحمق (ISTP)؟`, `[مطلوب / سيونغ يي (23 سنة)]`, `20%`, `3، 2، 1!`, `~^^`, `:D`, `;(`, `:>` and `T.T`. Two spacing defects found during the punctuation audit were fixed in `work/lqa_fixes.json`: `ALBUM_2006#0` (missing space after `(طاقم الإنتاج)`) and `EPISODE_2_25_2_0#2` (`مينغ مينغ؟...المدير دونغ؟` → `مينغ مينغ؟... المدير دونغ؟`). Full deliverables were rebuilt and re-validated (`FAILS: 0`, `WARNINGS: 0`), and the plugin was redeployed and launched in-game (see `reports/runtime_test.md`).
 
+### 3.5 Gran character-name correction and follow-up fixes (build v1.0.2)
+
+The user reported that the character **Gran** (`غران`, Dong Gran) was wrongly translated in several places as `الجدة` ("grandma"). Every occurrence of `غران` / `الجدة` / `جدتي` in the final dataset was audited against the game's embedded **Korean source column** (in addition to English) to distinguish the character name (Korean 그란 / 동그란) from literal kinship "grandma" (Korean 할머니):
+
+- **Corrected to `غران` (character name) — 10 script rows + 2 transliteration variants:** `ALBUM_2006#45`, `ALBUM_2006#52`, `ALBUM_2305#19`, `ALBUM_2305#20`, `ALBUM_2305#21`, `ALBUM_2305#25`, `ALBUM_2305#37`, `ALBUM_2305#43`, `ALBUM_2306#1`, `OBJECT_501#0`; and `SELECT_3_10_3_2#15` / `#19` where the English variant "Dong Geu-ran" had been transliterated `دونغ جيو ران` instead of the glossary name `دونغ غران`. All 12 rows are logged as `mistranslation_terminology` / `terminology_inconsistency` (major) in `lqa/lqa_report.csv`.
+- **Deliberately left as literal kinship — 7 rows:** `ALBUM_2005#1`, `ALBUM_2005#5`, `ALBUM_2005#8` (`جدتي`), `EPISODE_1_03_0_0#7` (`الجدة!!`), `EPISODE_1_25_0_0#0`, `EPISODE_1_28_0_0#0`, and the separate speaker label `STRING#15` (`الجدة`). In all seven the Korean source says 할머니 and the English says "Grandma"/"grandma"; these are literal kinship uses, not the character name, and must not be replaced with `غران`. The glossary notes, `reports/terminology.md`, `reports/style_guide.md` and the validator were updated for this distinction, and `tools/verify_gran.py` cross-checks all rows against the Korean/English source (`work/verify_gran.txt`: 0 character-name rows mistranslated as kinship, 0 kinship rows replaced by the character name).
+- **Other mistakes corrected in the same audit — 10 rows:**
+  - `ENDING_9_09_1_0#2`, `ENDING_9_09_2_0#2`: `دونج` → `دونغ` in `[الرئيس دونغ جو باك]` (glossary normalization; `دونج` is now a validator-forbidden variant).
+  - `OBJECT_502#1`: `"المدير غران"` → `"المديرة غران"` on Gran's employee ID badge (feminine agreement, consistent with `SELECT_5_08_0_2`).
+  - `EPISODE_2_13_2_0#6`: wrong line copy-pasted from the alternate route (`هل تعملين هنا يا مينغ مينغ؟؟`) replaced with `لقد تعرفت عليك بالفعل بالأمس` ("I actually recognized you yesterday").
+  - `EPISODE_2_13_2_0#8`: `هل تعمل هنا مينغ مينغ؟؟` → `هل تعملين هنا يا مينغ مينغ؟؟` (Ming-Ming is addressed with the feminine form).
+  - `SELECT_8_01_0_3#4`: wrong line copy-pasted from the next subtitle replaced with `لقد كان سريعا!` ("That was fast!"), matching `SELECT_8_01_0_2#5`.
+  - `EPISODE_4_09_1_0#5`, `EPISODE_4_10_2_0#7`, `EPISODE_4_10_2_0#8`: `أليس هذه` → `أليست هذه` with `الغرفة`/`لعبة` (feminine agreement of the interrogative copula/predicate; the dinosaur-toy line now matches `EPISODE_4_09_1_0#9`).
+  - `SELECT_4_06_0_1#2`: `هل تحتاج إلى تناول شيء آخر؟` → `ألا تحتاج إلى تناول شيء آخر؟` (restored the negative rhetorical question "Don't you need…?", minor).
+
 ## 4. LQA issue report
 
 `lqa/lqa_report.csv` documents every explicit fix (pre-review LQA fixes, the ENDING_5_16_7_1 subtitle realignment of 37 rows, canonical-name normalizations, the 16 MBTI STRING overrides, all overhaul-review replacements, and dismissed screening false positives).
@@ -79,21 +94,21 @@ User screenshots showed square brackets and mixed punctuation rendered in the wr
 | Severity | Rows |
 |---|---:|
 | critical | 78 |
-| major | 699 |
-| minor | 815 |
+| major | 714 |
+| minor | 813 |
 | dismissed | 27 |
 
 | Issue type | Rows |
 |---|---:|
-| mistranslation | 386 |
+| mistranslation | 389 |
 | grammar | 230 |
-| mt_literal | 209 |
-| gender | 119 |
+| mt_literal | 208 |
+| gender | 116 |
 | fluency | 111 |
 | orthography | 84 |
 | punctuation | 83 |
-| terminology_inconsistency | 62 |
-| terminology | 52 |
+| terminology_inconsistency | 66 |
+| terminology | 50 |
 | subtitle_shift_realignment | 37 |
 | tone | 36 |
 | untranslated_latin | 30 |
@@ -101,8 +116,8 @@ User screenshots showed square brackets and mixed punctuation rendered in the wr
 | omission | 28 |
 | screening_false_positive | 27 |
 | spelling | 20 |
-| spacing | 2 |
 | interjection | 19 |
+| mistranslation_terminology | 12 |
 | stutter_lost | 7 |
 | punctuation_mechanics | 6 |
 | stutter | 5 |
@@ -112,12 +127,13 @@ User screenshots showed square brackets and mixed punctuation rendered in the wr
 | expressive_loss | 4 |
 | subtitle_length | 3 |
 | clarity | 3 |
-| mistranslation_terminology | 2 |
+| gender_agreement | 2 |
 | terminology_grammar | 2 |
-| awkward | 2 |
 | register | 2 |
 | consistency | 2 |
 | acrostic_consistency | 2 |
+| spacing | 2 |
+| awkward | 2 |
 | cjk_leftover | 1 |
 | mistranslation_tone | 1 |
 | elongation_loss | 1 |
@@ -134,7 +150,7 @@ Cue times are authored by the original game and are **not modified**; the QA thr
 | Assets with timed captions | 500 |
 | Captions exceeding 2 wrapped lines (42 chars/line) | 11 |
 | Captions with a line > 42 characters | 465 |
-| Captions with display time below `max(1.2, chars/13)` | 2779 |
+| Captions with display time below `max(1.2, chars/13)` | 2,777 (export tool, with floating-point tolerance; 58 additional rows sit exactly on the threshold — strict count 2,835 in `qa_metrics.json`) |
 | Captions > 84 characters total | 9 |
 | Non-positive authored durations (`hide <= show`) | 2 |
 | Cues starting before the previous cue ended (overlap) | 31 |

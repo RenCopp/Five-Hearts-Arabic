@@ -79,6 +79,7 @@ NAME_RULES = [
     ("يونام", "يومان", "Yuman variant يونام"),
     ("يوماان", "يومان", "Yuman variant يوماان"),
     ("نهر الهان", "نهر هان", "Han River variant نهر الهان"),
+    ("دونج", "دونغ", "Dong variant دونج"),
 ]
 
 def apply_names(s):
@@ -394,9 +395,9 @@ GLOSSARY = [
     ("Mingming", "مينغ مينغ", "Mīngh Mīngh", "Mingming, idol stage name / in-game nickname", "false", "Spaced form. Normalize مينغمينغ and مينجمينج."),
     ("Eun-bi", "أون بي", "Ūn Bī", "Character name (Go Eun-bi)", "false", "Normalize إيونبي, يونبي and اون بي."),
     ("Seung-yi", "سيونغ يي", "Siyūngh Yī", "Character name (Jo Seung-yi)", "false", "Normalize سونغ to سيونغ."),
-    ("Gran", "غران", "Ghirān", "Character name / stage name of Dong Gran", "false", "Grandmother character; also referred to as الجدة."),
+    ("Gran", "غران", "Ghirān", "Character name / stage name of Dong Gran (female supervisor)", "false", "Never translate the character name as الجدة/جدتي or any kinship term. Use غران in dialogue, narration, UI labels and all references to the character. Literal kinship 'grandma' (Korean 할머니, e.g. ALBUM_2005, EPISODE_1_03_0_0, EPISODE_1_25_0_0, STRING 15) stays الجدة/جدتي and is not the character name."),
     ("Oppa", "أوبا", "Ūbā", "Korean term of address (used by younger women)", "false", "No shadda (project diacritic policy); do not translate as أخ."),
-    ("Manager Dong", "المدير دونغ", "al-Mudīr Dūngh", "Gran's professional title", "false", "Used alongside الجدة."),
+    ("Manager Dong", "المدير دونغ", "al-Mudīr Dūngh", "Gran's professional title", "false", "Used alongside غران (المديرة غران for 'Manager Gran'); never substitute الجدة for the character. Normalize the spelling دونج to دونغ."),
     ("Milk Girls", "فرقة ميلك جيرلز / فتيات الحليب", "Firqat Mīlk Jīrlz / Fatayāt al-Ḥalīb", "Idol group name", "false", "Use فتيات الحليب in flowing dialogue and فرقة ميلك جيرلز for emphasis or clarity; never الفتيات الحليب or Latin Milk Girls."),
     ("Milk Corporation", "شركة الحليب", "Sharikat al-Ḥalīb", "Company where Yuman works", "false", "Do not leave Milk Corporation in Latin."),
     ("OnlyMilk", "OnlyMilk", "OnlyMilk", "Fan-community / platform brand name", "true", "Brand name kept in Latin by product convention; whitelisted in QA."),

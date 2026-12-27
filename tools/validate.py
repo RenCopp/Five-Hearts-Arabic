@@ -220,7 +220,7 @@ if missing_terms: fail(f"glossary missing required terms: {sorted(missing_terms)
 print("glossary rows:", len(gl) - 1)
 
 forbidden = ["يونام", "يوماان", "مالسوك", "مينجونغ", "جونج", "مينغمينغ", "مينجمينج", "إيونبي", "يونبي", "اون بي",
-             "سونغ", "نهر الهان", "اوبا", "يون بي", "صنم", "أصنام", "معبود"]
+             "سونغ", "نهر الهان", "اوبا", "يون بي", "صنم", "أصنام", "معبود", "دونج"]
 texts = [(key_of(r), (r.get("ar") or "")) for r in ds if (r.get("ar") or "").strip()]
 for probe in forbidden:
     hits = [(k, ar) for k, ar in texts if probe in ar]
